@@ -1283,7 +1283,9 @@ export function createEngine(data: AppData, opts: EngineOptions = {}) {
       hits.push({ card, score, ...(print ? { print } : {}), ...(byText || toolAsItem ? { loose: true } : {}), matched: [...matched], effects: [...effectNames.keys()].filter(Boolean), effectsEn: [...effectNames.values()].filter(Boolean), ...(note ? { note, noteEn } : {}) });
     }
     // 「最新のカード」で新しい絵柄だけ追加された前からあるカード（print あり）は、新しく出たカードの後ろに
-    hits.sort((a, b) => Number(!!a.print) - Number(!!b.print) || b.score - a.score || order(a.card) - order(b.card));
+    // 実装予定のカード（次の新パック）は先頭に
+    const rank = (h: Hit) => (h.print ? 2 : latestCond && h.card.upcoming ? 0 : 1);
+    hits.sort((a, b) => rank(a) - rank(b) || b.score - a.score || order(a.card) - order(b.card));
     return hits.slice(0, limit);
   }
 

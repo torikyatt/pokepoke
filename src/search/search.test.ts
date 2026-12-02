@@ -214,7 +214,7 @@ describe("その他の検索", () => {
     expect(engine.parse("ワザのダメージを上げる").map((c) => ("tag" in c ? c.tag : c.kind))).toContain("damage.boost");
   });
   it("例の「トラッシュの枚数で変わる」は、トラッシュの枚数で変わるカードだけ（「変わる」で広いタグに広がらない）", () => {
-    expect(ids("トラッシュの枚数で変わる").sort()).toEqual(["b2-069", "b2a-053", "b3b-060", "b4-055"]);
+    expect(ids("トラッシュの枚数で変わる").sort()).toEqual(["b2-069", "b2a-053", "b3b-060", "b4-055", "c2-x08"]); // c2-x08: ロトム「ジャンクスパーク」（銀海の伝説）
   });
   it("1つの言葉が親子のタグに当たるときは両方使う（相手の手札を減らすサポート）", () => {
     expect(ids("相手の手札を減らすサポート").length).toBeGreaterThanOrEqual(5);
@@ -363,7 +363,7 @@ describe("雑なローマ字で日本語を探す", () => {
     const hits = engine.search("psychic", Infinity);
     expect(hits[0].card.id).toBe("b4-150");
     expect(hits.length).toBeGreaterThan(100);
-    expect(hits.slice(1).every((h) => h.card.type === "psychic" || h.card.typeRefs.includes("psychic"))).toBe(true);
+    expect(hits.slice(1).every((h) => h.card.type === "psychic" || h.card.type2 === "psychic" || h.card.typeRefs.includes("psychic"))).toBe(true);
   });
   it("英語の検索はそのまま", () => {
     expect(engine.parse("fire energy acceleration").map((c) => c.id)).toEqual(expect.arrayContaining(["type:fire", "tag:energy.accel"]));
@@ -830,5 +830,16 @@ describe("検索ログから（11月）", () => {
   it("「ポケモンをトラッシュ」→ 自分のベンチ（ポケモン）をトラッシュ。「ポケモンをトラッシュから」は回収のまま", () => {
     expect(engine.explain("ポケモンをトラッシュ").conds.map((c) => c.id)).toContain("tag:drawback.discard_bench");
     expect(engine.explain("ポケモンをトラッシュから手札に戻せるカード").conds.map((c) => c.id)).not.toContain("tag:drawback.discard_bench");
+  });
+});
+
+describe("銀海の伝説（実装予定）", () => {
+  it("「最新のカード」の先頭に実装予定のカード、番号未定の仮ID", () => {
+    const hits = engine.search("最新のカード", 9999);
+    const up = data.cards.filter((c) => c.id.startsWith("c2-"));
+    expect(up.length).toBe(21);
+    expect(hits.slice(0, up.length).every((h) => h.card.upcoming)).toBe(true);
+    expect(engine.explain("銀海の伝説").conds.map((c) => c.id)).toEqual(["set:c2"]);
+    expect(engine.search("ルギアex", 50).some((h) => h.card.id === "c2-x01")).toBe(true);
   });
 });

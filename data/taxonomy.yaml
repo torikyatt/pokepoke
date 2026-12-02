@@ -126,6 +126,7 @@
         - '[Dd]raws? cards until'
         - 'then draws that many cards'
         - '[Dd]raw a card for each'
+        - '[Ee]ach player draws (a card|\d+ cards)'
       exclude:
         - '^Your opponent shuffles their hand'
         - 'opponent shuffle their hand'

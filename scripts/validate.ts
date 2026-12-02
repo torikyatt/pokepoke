@@ -27,7 +27,8 @@ for (const c of cards) {
     if (!c.stage) errors.push(`${at}: 進化段階なし`);
     if (!c.hp) errors.push(`${at}: HPなし`);
     if (!c.attacks.length && !c.ability) errors.push(`${at}: ワザも特性もない`);
-    if (c.stage !== "basic" && !c.evolvesFrom.length) errors.push(`${at}: 進化元が見つからない (${c.evolvesFromName})`);
+    // 実装前のカードは、進化元がまだ公開されていないことがある（ドラパルトのドロンチ）
+    if (c.stage !== "basic" && !c.evolvesFrom.length) (c.upcoming && !c.upcoming.released ? warns : errors).push(`${at}: 進化元が見つからない (${c.evolvesFromName})`);
     if (!nameJaOf(c)) warns.push(`${at}: 日本語名なし`);
     for (const a of c.attacks) {
       if (a.damage === undefined && !a.textEn && !a.unknown) warns.push(`${at}: ワザ「${a.nameEn}」にダメージも効果もない`);

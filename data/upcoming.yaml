@@ -5,10 +5,351 @@
 #     日付の無いもの（プロモなど）は、同じ英語名のカードが元データに出たら外れる
 #   ・パックの date（実装日）・available（プロモ・スペシャルパックの配布開始日）を過ぎたら、元データに入るまで先行公開の情報のまま「実装済み」にする
 #     （デッキに入れられる。アプリは読み込むときにも日付を見るので、日付が来ればデータを作り直さなくても実装済みになる）
-#   ・カードIDは「パックの記号-番号」（例: c1-001）。実装されるまでデッキ・リストには入れられない
+#   ・カードIDは「パックの記号-番号」（例: c1-001）。番号が未公開のときは「c2-x01」のように x を付ける（画面では「番号未定」）。実装されるまでデッキ・リストには入れられない
 # エネルギー: G 草 / R 炎 / W 水 / L 雷 / P 超 / F 闘 / D 悪 / M 鋼 / N ドラゴン / C 無色
 # ダメージ: 「100+」「60×」のように書くと、変動するダメージ
 
-sets: []
+sets:
+  - code: c2
+    nameEn: Legend of the Silver Ocean
+    nameJa: 銀海の伝説
+    date: '2026-12-16'
+    source: https://www.inside-games.jp/article/2026/12/02/191979.html
 
-cards: []
+# 2026/12/2 の発表（紹介映像）で公開された21枚。日本語の画像・文字は公式の発表画像（9枚）、ほかは英語の画像（Serebii）から
+cards:
+  - id: c2-x01
+    set: c2
+    rarity: "◊◊◊◊"
+    image: https://www.serebii.net/tcgpocket/legendofthesilverocean/lugiaex.jpg
+    nameEn: "Lugia ex"
+    nameJa: "ルギアex"
+    type: [colorless]
+    stage: basic
+    rule: ex
+    hp: 150
+    weakness: lightning
+    retreat: 2
+    attacks:
+      - cost: CCC
+        damage: 50
+        nameEn: "Cutting Wind"
+        nameJa: "カッターウインド"
+      - cost: CCCC
+        damage: 200
+        nameEn: "Sea Guardian's Storm"
+        nameJa: "わだつみのあらし"
+        textEn: "Discard all Energy from this Pokémon."
+        textJa: "このポケモンからエネルギーをすべてトラッシュ。"
+  - id: c2-x02
+    set: c2
+    rarity: "◊◊◊◊"
+    image: https://www.serebii.net/tcgpocket/legendofthesilverocean/megadelphoxex.jpg
+    nameEn: "Mega Delphox ex"
+    nameJa: "メガマフォクシーex"
+    type: [fire, psychic]
+    stage: stage2
+    evolvesFrom: Braixen
+    rule: mega_ex
+    hp: 210
+    weakness: water
+    retreat: 1
+    attacks:
+      - cost: RRC
+        damage: 110
+        nameEn: "Mystic Flare"
+        nameJa: "ミスティックフレア"
+        textEn: "Your opponent's Active Pokémon is now Burned and Confused."
+        textJa: "相手のバトルポケモンをやけどとこんらんにする。"
+  - id: c2-x03
+    set: c2
+    rarity: "◊◊◊◊"
+    image: https://www.serebii.net/tcgpocket/legendofthesilverocean/megastarmieex.jpg
+    nameEn: "Mega Starmie ex"
+    nameJa: "メガスターミーex"
+    type: [water]
+    stage: stage1
+    evolvesFrom: Staryu
+    rule: mega_ex
+    hp: 190
+    weakness: lightning
+    retreat: 1
+    attacks:
+      - cost: WWW
+        damage: 150
+        nameEn: "Galaxy Knuckle"
+        textEn: "This Pokémon also does 20 damage to itself."
+  - id: c2-x04
+    set: c2
+    rarity: "◊◊◊◊"
+    image: https://www.serebii.net/tcgpocket/legendofthesilverocean/piplupex.jpg
+    nameEn: "Piplup ex"
+    nameJa: "ポッチャマex"
+    type: [water]
+    stage: basic
+    rule: ex
+    hp: 120
+    weakness: lightning
+    retreat: 1
+    attacks:
+      - cost: W
+        damage: 40
+        nameEn: "Bratty Bubble"
+        nameJa: "わんぱくバブル"
+        textEn: "Take a [W] Energy from your Energy Zone and attach it to 1 of your Benched Pokémon."
+        textJa: "自分のエネルギーゾーンから水エネルギーを1個出し、ベンチポケモンにつける。"
+  - id: c2-x05
+    set: c2
+    rarity: "☆"
+    image: https://www.serebii.net/tcgpocket/legendofthesilverocean/bellossom.jpg
+    nameEn: "Bellossom"
+    nameJa: "キレイハナ"
+    type: [grass]
+    stage: stage2
+    evolvesFrom: Gloom
+    hp: 130
+    weakness: fire
+    retreat: 1
+    attacks:
+      - cost: GG
+        nameEn: "Petal Blizzard"
+        nameJa: "はなふぶき"
+        textEn: "This attack does 40 damage to each of your opponent's Pokémon."
+        textJa: "相手のポケモン全員に40ダメージ。"
+  - id: c2-x06
+    set: c2
+    rarity: "☆"
+    image: https://www.serebii.net/tcgpocket/legendofthesilverocean/dragapult.jpg
+    nameEn: "Dragapult"
+    nameJa: "ドラパルト"
+    type: [dragon]
+    stage: stage2
+    evolvesFrom: Drakloak
+    hp: 150
+    retreat: 1
+    attacks:
+      - cost: RPC
+        nameEn: "Dragon Darts"
+        nameJa: "ドラゴンアロー"
+        textEn: "This attack does 60 damage to 2 of your opponent's Pokémon."
+        textJa: "相手のポケモン2匹に60ダメージ。"
+  - id: c2-x07
+    set: c2
+    rarity: "◊◊◊"
+    image: https://www.serebii.net/tcgpocket/legendofthesilverocean/alolanraichu.jpg
+    nameEn: "Alolan Raichu"
+    nameJa: "アローラライチュウ"
+    type: [lightning]
+    stage: stage1
+    evolvesFrom: Pikachu
+    hp: 110
+    weakness: fighting
+    retreat: 2
+    attacks:
+      - cost: LLL
+        damage: 80
+        nameEn: "Zip-Zap Surfing"
+        nameJa: "ビリビリサーフ"
+        textEn: "During this turn, if this Pokémon moved from your Bench to the Active Spot, your opponent's Active Pokémon is now Paralyzed."
+        textJa: "この番、このポケモンがベンチからバトル場に出ていたなら、相手のバトルポケモンをマヒにする。"
+  - id: c2-x08
+    set: c2
+    rarity: "◊◊"
+    image: https://www.serebii.net/tcgpocket/legendofthesilverocean/rotom.jpg
+    nameEn: "Rotom"
+    nameJa: "ロトム"
+    type: [lightning]
+    stage: basic
+    hp: 70
+    weakness: fighting
+    retreat: 1
+    attacks:
+      - cost: LL
+        damage: "10+"
+        nameEn: "Junk Spark"
+        nameJa: "ジャンクスパーク"
+        textEn: "This attack does 10 more damage for each Item card in your discard pile."
+        textJa: "自分のトラッシュにあるグッズの枚数×10ダメージ追加。"
+  - id: c2-x09
+    set: c2
+    rarity: "◊"
+    image: https://www.serebii.net/tcgpocket/legendofthesilverocean/sandygast.jpg
+    nameEn: "Sandygast"
+    nameJa: "スナバァ"
+    type: [fighting]
+    stage: basic
+    hp: 80
+    weakness: grass
+    retreat: 2
+    attacks:
+      - cost: FCC
+        damage: 50
+        nameEn: "Hook"
+        nameJa: "ひっかける"
+  - id: c2-x10
+    set: c2
+    rarity: "◊◊◊"
+    image: https://www.serebii.net/tcgpocket/legendofthesilverocean/kingdra.jpg
+    nameEn: "Kingdra"
+    nameJa: "キングドラ"
+    type: [water]
+    stage: stage2
+    evolvesFrom: Seadra
+    hp: 150
+    weakness: lightning
+    retreat: 1
+    attacks:
+      - cost: W
+        damage: "30×"
+        nameEn: "Aqua Burst"
+        textEn: "This attack does 30 damage for each [W] Energy attached to this Pokémon."
+  - id: c2-x11
+    set: c2
+    rarity: "◊◊"
+    image: https://www.serebii.net/tcgpocket/legendofthesilverocean/relicanth.jpg
+    nameEn: "Relicanth"
+    nameJa: "ジーランス"
+    type: [fighting]
+    stage: basic
+    hp: 90
+    weakness: grass
+    retreat: 1
+    attacks:
+      - cost: CCC
+        damage: 50
+        nameEn: "Dive"
+        textEn: "Flip a coin. If heads, during your opponent's next turn, prevent all damage from—and effects of—attacks done to this Pokémon."
+  - id: c2-x12
+    set: c2
+    rarity: "◊◊"
+    image: https://www.serebii.net/tcgpocket/legendofthesilverocean/eelektrik.jpg
+    nameEn: "Eelektrik"
+    nameJa: "シビビール"
+    type: [lightning]
+    stage: stage1
+    evolvesFrom: Tynamo
+    hp: 80
+    weakness: fighting
+    retreat: 1
+    attacks:
+      - cost: L
+        damage: 30
+        nameEn: "Static Shock"
+  - id: c2-x13
+    set: c2
+    rarity: "◊"
+    image: https://www.serebii.net/tcgpocket/legendofthesilverocean/frillish.jpg
+    nameEn: "Frillish"
+    nameJa: "プルリル"
+    type: [psychic]
+    stage: basic
+    hp: 60
+    weakness: darkness
+    retreat: 1
+    attacks:
+      - cost: CC
+        damage: 30
+        nameEn: "Rain Splash"
+  - id: c2-x14
+    set: c2
+    rarity: "◊"
+    image: https://www.serebii.net/tcgpocket/legendofthesilverocean/sinistea.jpg
+    nameEn: "Sinistea"
+    nameJa: "ヤバチャ"
+    type: [psychic]
+    stage: basic
+    hp: 30
+    weakness: darkness
+    retreat: 1
+    attacks:
+      - cost: C
+        nameEn: "Dual Draw"
+        textEn: "Each player draws a card."
+  - id: c2-x15
+    set: c2
+    rarity: "◊"
+    image: https://www.serebii.net/tcgpocket/legendofthesilverocean/mareanie.jpg
+    nameEn: "Mareanie"
+    nameJa: "ヒドイデ"
+    type: [water]
+    stage: basic
+    hp: 60
+    weakness: lightning
+    retreat: 1
+    attacks:
+      - cost: W
+        damage: 20
+        nameEn: "Peck"
+  - id: c2-x16
+    set: c2
+    rarity: "◊"
+    image: https://www.serebii.net/tcgpocket/legendofthesilverocean/oranguru.jpg
+    nameEn: "Oranguru"
+    nameJa: "ヤレユータン"
+    type: [colorless]
+    stage: basic
+    hp: 100
+    weakness: fighting
+    retreat: 2
+    attacks:
+      - cost: CC
+        damage: 50
+        nameEn: "Whap Down"
+  - id: c2-x17
+    set: c2
+    rarity: "◊"
+    image: https://www.serebii.net/tcgpocket/legendofthesilverocean/venonat.jpg
+    nameEn: "Venonat"
+    nameJa: "コンパン"
+    type: [grass]
+    stage: basic
+    hp: 60
+    weakness: fire
+    retreat: 1
+    attacks:
+      - cost: CC
+        damage: 30
+        nameEn: "Beam"
+  - id: c2-x18
+    set: c2
+    rarity: "◊"
+    image: https://www.serebii.net/tcgpocket/legendofthesilverocean/wimpod.jpg
+    nameEn: "Wimpod"
+    nameJa: "コソクムシ"
+    type: [grass]
+    stage: basic
+    hp: 70
+    weakness: fire
+    retreat: 2
+    attacks:
+      - cost: GC
+        damage: 40
+        nameEn: "Ram"
+  - id: c2-x19
+    set: c2
+    rarity: "◊◊"
+    image: https://www.serebii.net/tcgpocket/legendofthesilverocean/youngexpeditioner.jpg
+    nameEn: "Young Expeditioner"
+    nameJa: "若手調査員"
+    kind: supporter
+    text:
+      textEn: "During your opponent's next turn, all of your Basic Pokémon take −20 damage from attacks from your opponent's Pokémon."
+      textJa: "次の相手の番、自分のたねポケモン全員が、相手のポケモンから受けるワザのダメージを-20する。"
+  - id: c2-x20
+    set: c2
+    rarity: "◊◊"
+    image: https://www.serebii.net/tcgpocket/legendofthesilverocean/silverfeather.jpg
+    nameEn: "Silver Feather"
+    nameJa: "ぎんいろのはね"
+    kind: item
+    text:
+      textEn: "Attach 2 [W] Energy from your discard pile to your Active Lugia ex."
+  - id: c2-x21
+    set: c2
+    rarity: "◊◊"
+    image: https://www.serebii.net/tcgpocket/legendofthesilverocean/sunkentemple.jpg
+    nameEn: "Sunken Temple"
+    nameJa: "しずんだ神殿"
+    kind: stadium
+    text:
+      textEn: "Prevent all damage done to Benched Pokémon (both yours and your opponent's) by the opponent's attacks and Abilities."

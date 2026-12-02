@@ -711,5 +711,37 @@
   "en": "Move all [ P ] Energy from 1 of your Benched [ P ] Pokémon to your Mega Mewtwo Y ex in the Active Spot.",
   "ja": "自分のベンチの超ポケモン1匹から超エネルギーをすべて、バトル場の「メガミュウツーYex」につけ替える。",
   "official": true
+ },
+ "f67546d35f29": {
+  "en": "Galaxy Knuckle",
+  "ja": "ギャラクシーナックル"
+ },
+ "609f2e733bab": {
+  "en": "Aqua Burst",
+  "ja": "アクアバースト"
+ },
+ "2c538a7c5e74": {
+  "en": "This attack does 30 damage for each [W] Energy attached to this Pokémon.",
+  "ja": "このポケモンの水エネルギーの数×30ダメージ。"
+ },
+ "7d7d354d702f": {
+  "en": "Dual Draw",
+  "ja": "ダブルドロー"
+ },
+ "8992b0cf1ee7": {
+  "en": "Each player draws a card.",
+  "ja": "おたがいのプレイヤーは、それぞれ自分の山札を1枚引く。"
+ },
+ "429ebdfa3d74": {
+  "en": "Whap Down",
+  "ja": "たたきつける"
+ },
+ "3096ba97d891": {
+  "en": "Attach 2 [W] Energy from your discard pile to your Active Lugia ex.",
+  "ja": "自分のトラッシュから水エネルギーを2個、バトル場の「ルギアex」につける。"
+ },
+ "723b396da674": {
+  "en": "Prevent all damage done to Benched Pokémon (both yours and your opponent's) by the opponent's attacks and Abilities.",
+  "ja": "おたがいのベンチポケモンは、相手のワザや特性のダメージを受けない。"
  }
 }

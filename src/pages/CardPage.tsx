@@ -172,7 +172,7 @@ export function CardDetail({ id, keepOpen, actions, fav }: { id: string; keepOpe
                   <PrintLine p={p} />
                   {lang === "ja" && p.how && p.how.includes("|") && <div className="mt-0.5 truncate text-[10px] font-bold text-muted">{p.how.split(/[|｜]/).slice(1).join(" / ")}</div>}
                 </div>
-                <span className="shrink-0 text-[10px] font-bold text-muted">{p.id.toUpperCase()}</span>
+                <span className="shrink-0 text-[10px] font-bold text-muted">{/-x\d+$/.test(p.id) ? t("番号未定", "No. TBA") : p.id.toUpperCase()}</span>
               </li>
             ))}
           </ul>
