@@ -340,6 +340,19 @@ describe("進化ライン", () => {
     const top = lineOf("Charizard").at(-1)!;
     for (const n of ["Charizard ex", "Mega Charizard X ex", "Mega Charizard Y ex"]) expect(top.has(n)).toBe(true);
   });
+  it("ex は進化前のポケモンとは別（ピカチュウex はライチュウに、ポッチャマex はポッタイシに進化できない）", () => {
+    expect(lineOf("Pikachu ex").map((l) => [...l].join())).toEqual(["Pikachu ex"]);
+    expect(lineOf("Piplup ex").map((l) => [...l].join())).toEqual(["Piplup ex"]);
+    expect(lineOf("Pikachu")[0].has("Pikachu ex")).toBe(false);
+    expect(lineOf("Raichu")[0].has("Pikachu ex")).toBe(false);
+    expect(lineOf("Prinplup")[0].has("Piplup ex")).toBe(false);
+  });
+  it("イーブイex は特性「ブイブイしんか」でイーブイから進化するポケモンに進化できる", () => {
+    const line = lineOf("Eevee ex");
+    expect(line[0].has("Eevee")).toBe(true);
+    for (const n of ["Vaporeon", "Jolteon", "Flareon", "Umbreon"]) expect(line[1].has(n)).toBe(true);
+    expect(lineOf("Vaporeon")[0].has("Eevee ex")).toBe(true);
+  });
   it("別のポケモン（シャワーズとサンダース）は同じ段に並べない", () => {
     expect(lineOf("Vaporeon").at(-1)!.has("Jolteon")).toBe(false);
   });

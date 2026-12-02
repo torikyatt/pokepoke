@@ -170,6 +170,17 @@ for (const c of added) {
   }
 }
 
+// 特性で別のポケモンとして進化できるもの（イーブイex「ブイブイしんか」: イーブイから進化するポケモンに進化できる）
+for (const c of all) {
+  const m = c.ability?.textEn?.match(/can evolve into any Pokémon that evolves from ([A-Z][\w'.-]*(?: [A-Z][\w'.-]*)*)/);
+  if (!m) continue;
+  for (const p of all) {
+    if (!p.evolvesFromName || nameKey(p.evolvesFromName) !== nameKey(m[1])) continue;
+    c.evolvesTo.push(p.id);
+    p.evolvesFrom.push(c.id);
+  }
+}
+
 // 実装前のカードどうしは両方から結ぶので、重なりを除く
 for (const c of all) {
   c.evolvesFrom = [...new Set(c.evolvesFrom)];

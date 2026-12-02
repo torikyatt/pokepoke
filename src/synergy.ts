@@ -542,9 +542,13 @@ export function createSynergy(data: AppData) {
   function evolutionLine(x: AppCard): { label: string; stage?: AppCard["stage"]; fossil?: true; cards: AppCard[] }[] {
     const sorted = (ids: Iterable<string>) =>
       [...new Set(ids)].map((id) => byId.get(id)!).filter(Boolean).sort((a, b) => a.order - b.order || a.id.localeCompare(b.id, "en", { numeric: true }));
-    // 同じ段には、同じポケモンの ex・メガシンカex・リージョンフォームも並べる（ルカリオ と メガルカリオex、リザードン と リザードンex）
+    // 同じ段には、同じポケモンの ex・メガシンカex・リージョンフォームも並べる（ルカリオ と メガルカリオex、リザードン と リザードンex）。
+    // ただし進化のしかたが同じものだけ: 同じポケモンから進化し、同じポケモンに進化できる
+    // （ピカチュウex はライチュウに進化できないので、ピカチュウの段に並べない。イーブイex は特性でブイズに進化できるので並べる）
     const sp = species(x.nameEn);
-    const same = data.cards.filter((c) => c.kind === x.kind && c.stage === x.stage && (c.nameEn === x.nameEn || species(c.nameEn) === sp)).map((c) => c.id);
+    const names = (ids: string[]) => [...new Set(ids.map((id) => byId.get(id)?.nameEn ?? ""))].sort().join("|");
+    const sameWay = (c: AppCard) => names(c.evolvesFrom) === names(x.evolvesFrom) && names(c.evolvesTo) === names(x.evolvesTo);
+    const same = data.cards.filter((c) => c.kind === x.kind && c.stage === x.stage && (c.nameEn === x.nameEn || (species(c.nameEn) === sp && sameWay(c)))).map((c) => c.id);
     const prev1 = sorted(same.flatMap((id) => byId.get(id)!.evolvesFrom));
     const prev2 = sorted(prev1.flatMap((c) => c.evolvesFrom));
     const next1 = sorted(same.flatMap((id) => byId.get(id)!.evolvesTo));
