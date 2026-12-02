@@ -338,7 +338,8 @@ export function createEngine(data: AppData, opts: EngineOptions = {}) {
   };
   const usage = data.meta?.usage ?? {};
   // 最新のカード: いちばん新しいパック（プロモ・スペシャルパックのような小さいものは除く）と、その発売日以降に出たカード
-  // （スペシャルパック）、いちばん新しいプロモ（プロモC など）、それに実装予定のカード（scripts/lib/latest.ts と同じ決め方）
+  // （スペシャルパック）、いちばん新しいプロモ（プロモC など）（scripts/lib/latest.ts と同じ決め方）。
+  // 実装予定のカード（次の新パック）があるあいだは、それだけ
   const latest = (() => {
     const setDate = new Map(data.sets.map((s) => [s.code, s.released]));
     const count = new Map<string, number>();
@@ -353,7 +354,10 @@ export function createEngine(data: AppData, opts: EngineOptions = {}) {
       const p = c.prints.find((p) => isNew(p.set) && p.thumb);
       if (p) prints.set(c.id, p.id);
     }
-    return { ids: new Set(data.cards.filter((c) => c.upcoming || c.sets.some(isNew)).map((c) => c.id)), prints };
+    // 実装予定のカード（次の新パック）があれば、それだけ
+    const upcoming = data.cards.filter((c) => c.upcoming);
+    if (upcoming.length) return { ids: new Set(upcoming.map((c) => c.id)), prints: new Map<string, string>() };
+    return { ids: new Set(data.cards.filter((c) => c.sets.some(isNew)).map((c) => c.id)), prints };
   })();
   const LATEST: Cond = { id: "latest", kind: "latest", label: "最新のカード", en: "Newest cards", weight: 1 };
   // パック名（カード名と同じ名前のものは除く）。日本語はひらがなで打っても当たるよう normalize した形で
