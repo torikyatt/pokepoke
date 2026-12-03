@@ -413,3 +413,23 @@ describe("名前指定の理由", () => {
     expect(partnersOf(nidoF.id).find((p) => p.card.nameJa === "ニドラン♂")!.reasons).toContain("効果で「ニドラン♂」を名指し");
   });
 });
+
+describe("付ける相手が決まったトラッシュのエネ加速・ベンチに出すカード", () => {
+  const syn2 = createSynergy(data);
+  const ps = (id: string) => syn2.partners(data.cards.find((c) => c.id === id)!);
+  it("ルギアex: ハクリュー（ドラゴンにだけ）・ルザミーネ・オーリム博士は下のほうに、ぎんいろのはねがいちばん上", () => {
+    const p = ps("c2-x01");
+    expect(p[0].card.nameEn).toBe("Silver Feather");
+    const dragonair = p.find((x) => x.card.nameEn === "Dragonair");
+    if (dragonair) {
+      expect(dragonair.score).toBeLessThan(1);
+      expect(dragonair.reasons[0]).toContain("ドラゴンポケモンに付ける");
+    }
+    // 弱い結びつきからの「どちらも〇〇と相性がいい」も出さない
+    expect(p.some((x) => x.reasons.some((r) => r.includes("ルザミーネ")))).toBe(false);
+  });
+  it("相手のベンチに出すカード（ポケモンの笛・ロケット団のボス）・別のタイプを出すカードは、自分の雷ポケモンを数えるピカチュウexと結ばない", () => {
+    const names = ps("a1-096").filter((x) => x.reasons.includes("ベンチを埋められる")).map((x) => x.card.nameEn);
+    for (const n of ["Pokémon Flute", "Team Rocket's Boss", "Starly"]) expect(names).not.toContain(n);
+  });
+});

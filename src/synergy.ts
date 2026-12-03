@@ -148,6 +148,15 @@ export function createSynergy(data: AppData) {
     return true;
   };
 
+  const LETTER: Record<string, EnergyType> = { G: "grass", R: "fire", W: "water", L: "lightning", P: "psychic", F: "fighting", D: "darkness", M: "metal", N: "dragon", C: "colorless" };
+  /** 自分のベンチの、そのタイプのポケモンの数で強くなるなら、そのタイプ（「for each of your Benched [L] Pokémon」） */
+  const benchType = (c: AppCard): EnergyType | undefined => {
+    for (const e of [c.ability, ...c.attacks, c.text]) {
+      const m = e?.textEn?.match(/for each of your Benched \[\s*([A-Z])\s*\] Pokémon/);
+      if (m) return LETTER[m[1]];
+    }
+    return undefined;
+  };
   /** supplier の供給 s（効く相手 sel）が receiver に届くか */
   function reaches(sel: Selector, supplier: AppCard, receiver: AppCard, s: string): boolean {
     if (receiver.id === supplier.id || receiver.nameEn === supplier.nameEn) return false;
@@ -163,6 +172,15 @@ export function createSynergy(data: AppData) {
     if (sel.preHpMax !== undefined && !receiver.evolvesFrom.some((id) => (byId.get(id)?.hp ?? 999) <= sel.preHpMax!)) return false;
     if (sel.hpMax !== undefined && !(receiver.hp !== undefined && receiver.hp <= sel.hpMax)) return false;
     if (sel.rules?.length && !sel.rules.includes(receiver.rule)) return false;
+    // 自分のベンチの「〇タイプのポケモン」の数で強くなるカード（ピカチュウex）には、そのタイプのポケモンをベンチに出せるカードだけ
+    // （ムックル「ムックルをベンチに出す」は、雷ポケモンを数えるピカチュウexには効かない。何でも出せるミツハニーは結ぶ）
+    if (s === "supply.bench.fill") {
+      const t = benchType(receiver);
+      // ベンチに出すポケモンの名前（「Put 1 random Starly」「cards from among Silcoon and Cascoon」）。自分と同じ名前は refs に入らないので文から読む
+      const m = [supplier.ability, ...supplier.attacks, supplier.text].map((e) => e?.textEn?.match(/[Pp]ut \d+ random (?:cards from among )?(.+?) from your deck onto your Bench/)?.[1]).find(Boolean);
+      const put = m ? m.split(/,? (?:and|or) |, /).flatMap((n) => data.cards.filter((c) => c.nameEn === n.trim())) : [];
+      if (t && put.length && !put.some((c) => typesOf(c).includes(t))) return false;
+    }
     // 山札からポケモンを持ってくる効果は、対象が絞られているもの（HP50以下のたね・メガシンカex・2進化・ロケット団など）だけ結ぶ
     if (s === "supply.search.pokemon" && !specificSearch(sel)) return false;
     // エネのタイプの照合は canPay（無色の要求は他のタイプで代われる／タイプ指定の要求は無色では代われない）
@@ -190,6 +208,29 @@ export function createSynergy(data: AppData) {
     return true;
   }
 
+  /**
+   * トラッシュのエネを使うカード（user）が、トラッシュにエネを送るカード（giver）にエネを付けられるか。
+   * ハクリュー（ドラゴンにだけ）・ルザミーネ（ウルトラビーストにだけ）・オーリム博士（古代にだけ）は、
+   * 付ける相手が決まっているので、それ以外のポケモン（ルギアex など）がエネを送っても、そのポケモン自身は助からない。
+   * 付けるのでなく、トラッシュのエネを数えて強くなるカードなどは、誰が送っても助かる
+   */
+  const trashBack = (user: AppCard, giver: AppCard): { ok: boolean; to?: [string, string] } => {
+    const sels = user.supplies["supply.energy.many"] ?? [];
+    if (!sels.length) return { ok: true };
+    if (sels.some((sel) => !sel.self && reaches(sel, user, giver, "supply.energy.many"))) return { ok: true };
+    const sel = sels[0];
+    if (sel.self) return { ok: false, to: ["自分", "itself"] };
+    const g = sel.groups?.[0];
+    if (g && GROUP_REF[g]) return { ok: false, to: GROUP_REF[g] };
+    const t = sel.types?.[0];
+    if (t) return { ok: false, to: [`${TYPE_JA[t]}ポケモン`, `${TYPE_EN[t]} Pokémon`] };
+    const names = [...new Set((sel.ids ?? []).map((id) => byId.get(id)).filter((c): c is AppCard => !!c))];
+    if (names.length) return { ok: false, to: [[...new Set(names.map((c) => c.nameJa))].slice(0, 2).join("・"), [...new Set(names.map((c) => c.nameEn))].slice(0, 2).join(", ")] };
+    return { ok: false };
+  };
+  /** トラッシュのエネを使う相手が、送った側には付けられないときは弱く結ぶ */
+  const TRASH_ELSEWHERE = 0.25;
+
   // 要求・供給ごとに、それを持つカードの一覧
   const requirers = new Map<string, AppCard[]>();
   const suppliers = new Map<string, AppCard[]>();
@@ -205,7 +246,7 @@ export function createSynergy(data: AppData) {
     r = new Set<string>();
     for (const [s, sels] of Object.entries(c.supplies)) {
       const set = new Set<string>();
-      for (const y of requirers.get(s) ?? []) if (sels.some((sel) => reaches(sel, c, y, s))) set.add(y.id);
+      for (const y of requirers.get(s) ?? []) if (sels.some((sel) => reaches(sel, c, y, s)) && (s !== "supply.trash.energy" || trashBack(y, c).ok)) set.add(y.id);
       if (s === "supply.energy.many") for (const y of data.cards) if (y.kind === "pokemon" && sels.some((sel) => !sel.self && (sel.types?.length || sel.ids?.length) && reaches(sel, c, y, s))) set.add(y.id);
       if (set.size <= 150) for (const id of set) r.add(id);
     }
@@ -374,32 +415,35 @@ export function createSynergy(data: AppData) {
     for (const [s, sels] of Object.entries(x.supplies)) {
       for (const y of requirers.get(s) ?? []) {
         const ok = sels.filter((sel) => reaches(sel, x, y, s));
-        if (ok.length) pushRule(y, weightOf(s, ok, y, x) * stuckFactor(s, y), SUPPLY[s]?.need ?? s, SUPPLY[s]?.needEn ?? s);
+        if (!ok.length) continue;
+        const back = s === "supply.trash.energy" ? trashBack(y, x) : { ok: true };
+        if (back.ok) pushRule(y, weightOf(s, ok, y, x) * stuckFactor(s, y), SUPPLY[s]?.need ?? s, SUPPLY[s]?.needEn ?? s);
+        else pushRule(y, weightOf(s, ok, y, x) * TRASH_ELSEWHERE, back.to ? `トラッシュのエネを${back.to[0]}に付ける` : SUPPLY[s].need, back.to ? `Attaches discarded Energy to ${back.to[1]}` : SUPPLY[s].needEn);
       }
     }
     // 要求 ← 供給（相手が x を助ける）
     for (const r of Object.keys(x.requires)) {
       for (const y of suppliers.get(r) ?? []) {
         const ok = y.supplies[r].filter((sel) => reaches(sel, y, x, r));
-        if (ok.length) pushRule(y, weightOf(r, ok, x, y) * stuckFactor(r, y), SUPPLY[r]?.give ?? r, SUPPLY[r]?.giveEn ?? r);
+        if (!ok.length) continue;
+        const back = r === "supply.trash.energy" ? trashBack(x, y) : { ok: true };
+        pushRule(y, weightOf(r, ok, x, y) * stuckFactor(r, y) * (back.ok ? 1 : TRASH_ELSEWHERE), SUPPLY[r]?.give ?? r, SUPPLY[r]?.giveEn ?? r);
       }
     }
 
     // 場にためたエネ（レアコイルのボルトチャージなど）は、同じタイプのポケモンと、無色エネを多く使うワザでも生きる
     const usesType = (c: AppCard, t: string) => c.kind === "pokemon" && c.type === t && c.attacks.some((a) => (a.cost[c.type!] ?? 0) > 0);
-    // 無色エネを多く使うワザに回せるのは、タイプが無色のポケモンだけと見る（他のタイプは自分のタイプのエネが要る）
-    const colorlessHeavy = (c: AppCard) => c.kind === "pokemon" && c.type === "colorless" && c.attacks.some((a) => (a.cost.colorless ?? 0) >= 2);
+    // （ためたエネは、ためたポケモンに付いたまま。集めるカード（場のエネを集められる）が無いと、無色のワザを使うほかのポケモンには回らないので、
+    //   「無色エネを多く使う」だけでは結ばない）
     const bankOf = (c: AppCard) => c.supplies["supply.energy.bank"]?.[0]?.etypes ?? [];
     for (const t of bankOf(x)) {
       for (const c of data.cards) {
         if (usesType(c, t)) pushRule(c, 0.6, `${TYPE_JA[t]}タイプ（ためた${TYPE_JA[t]}エネを使える）`, `${TYPE_EN[t]} type (uses the stored ${TYPE_EN[t]} Energy)`);
-        else if (colorlessHeavy(c)) pushRule(c, 0.4, "無色エネを多く使う", "Uses lots of Colorless Energy");
       }
     }
     for (const b of suppliers.get("supply.energy.bank") ?? []) {
       const ts = bankOf(b);
       if (x.type && ts.includes(x.type) && usesType(x, x.type)) pushRule(b, 0.6, `${TYPE_JA[x.type]}エネを場にためられる`, `Stores ${TYPE_EN[x.type]} Energy on the field`);
-      else if (colorlessHeavy(x)) pushRule(b, 0.4, "無色コストに回せるエネをためられる", "Stores Energy usable for Colorless costs");
     }
 
     // 状態異常の重ねがけ: どく・やけどは重なり、ねむり・マヒ・こんらんは上書きされる（同時に最大3つ）。

@@ -624,8 +624,15 @@
       supplies: [supply.bench.fill]
       match:
         - 'from your (deck|discard pile) onto your Bench'
-        - 'onto your opponent.s Bench'
-        - 'onto their Bench'
+      children:
+        # ポケモンの笛・ロケット団のボス: 相手のベンチに出す（自分のベンチの数で強くなるカードとは結ばない）
+        - id: field.bench_fill.opp
+          ja: 相手のベンチに出す
+          en: Put onto opponent's Bench
+          supplies: []
+          match:
+            - 'onto your opponent.s Bench'
+            - 'onto their Bench'
     - id: field.copy
       ja: ワザ・効果をコピー
       en: Copy attacks or effects

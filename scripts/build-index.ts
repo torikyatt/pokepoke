@@ -34,11 +34,14 @@ const CODE: Record<string, EnergyType> = {
   G: "grass", R: "fire", W: "water", L: "lightning", P: "psychic", F: "fighting", D: "darkness", M: "metal", N: "dragon",
 };
 const byId = new Map(cards.map((c) => [c.id, c]));
-// タグ → 供給（親タグの供給も受け継ぐ）／要求（そのタグ自身のものだけ）
+// タグ → 供給（親タグの供給も受け継ぐ。子タグに supplies: [] と書けば受け継がない）／要求（そのタグ自身のものだけ）
 const taxById = new Map(tax.map((x) => [x.id, x]));
 const suppliesOfTag = (id: string) => {
   const out: string[] = [];
-  for (let x = taxById.get(id); x; x = x.parent ? taxById.get(x.parent) : undefined) out.push(...(x.supplies ?? []));
+  for (let x = taxById.get(id); x; x = x.parent ? taxById.get(x.parent) : undefined) {
+    out.push(...(x.supplies ?? []));
+    if (x.supplies) break;
+  }
   return out;
 };
 const requiresOfTag = (id: string) => taxById.get(id)?.requires ?? [];
