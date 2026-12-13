@@ -1,0 +1,20 @@
+# プロモの配布イベント（手で書く）。Game8 に載っていないプロモの入手方法と、配布している期間
+#   ・prints: 収録ID → 入手方法（「|」の後ろはカードページの収録の下に出る補足）
+#   ・from〜until（日本時間の日付。until の日まで）のあいだは「最新のカード」にも、その絵柄で出す
+events:
+  - nameJa: ウィンターホリデーテーマプロモカードイベント
+    nameEn: Winter Holiday-themed Promo Card Event
+    from: '2026-11-26'
+    until: '2026-12-26'
+    source: https://pokemoncard.io/article/pocket-add-holiday-promos-featuring-stantler-alcremie-delibird
+    prints:
+      pc-010: ウィンターホリデーイベントで入手|ミッション5個達成（〜12/26）
+      pc-011: ウィンターホリデーイベントで入手|ミッション10個達成（〜12/26）
+      pc-012: ウィンターホリデーイベントで入手|ミッション15個達成（〜12/26）
+  - nameJa: プレミアムパス（2026年12月）
+    nameEn: Premium Pass (December 2026)
+    from: '2026-12-01'
+    until: '2026-12-31'
+    source: https://miketendo64.com/2026/12/01/ptcgp-mega-dragonite-ex-013-p-c/
+    prints:
+      pc-013: プレミアムパスの特典で入手|12月中にログイン（〜2027/1/1 14:59）

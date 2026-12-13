@@ -17,7 +17,7 @@ import { RouteContext, useHash, useRoute } from "./router.ts";
 import { createEngine } from "./search/engine.ts";
 import { createSynergy } from "./synergy.ts";
 import { cardName, siteTitle, useLang, useT } from "./i18n.ts";
-import { useSettings } from "./store.ts";
+import { remapCardIds, useSettings } from "./store.ts";
 
 // iPhone の Safari は viewport の user-scalable=no を無視するので、2本指の拡大（ジェスチャー）も止める
 document.addEventListener("gesturestart", (e) => e.preventDefault());
@@ -156,7 +156,13 @@ function App() {
     loadData()
       .then((data) => {
         const synergy = createSynergy(data);
-        setCtx({ data, engine: createEngine(data, { partners: synergy.partners }), synergy, byId: new Map(data.cards.map((c) => [c.id, c])) });
+        const byId = new Map(data.cards.map((c) => [c.id, c]));
+        // なくなったカードID（ほかのカードにまとまったもの）は、それを収録しているカードへ（保存したデッキ・共有されたデッキが読めるように）
+        const alias = new Map<string, string>();
+        for (const c of data.cards) for (const p of c.prints) if (!byId.has(p.id)) alias.set(p.id, c.id);
+        remapCardIds(alias, new Set(byId.keys()));
+        for (const [id, to] of alias) byId.set(id, byId.get(to)!);
+        setCtx({ data, engine: createEngine(data, { partners: synergy.partners }), synergy, byId });
       })
       .catch((e) => setError(String(e)));
   }, []);

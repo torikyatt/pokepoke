@@ -106238,7 +106238,7 @@
  },
  {
   "id": "b4-019",
-  "nameEn": "Teal MaskOgerpon",
+  "nameEn": "Teal Mask Ogerpon",
   "kind": "pokemon",
   "evolvesFrom": [],
   "evolvesTo": [],
@@ -106269,6 +106269,24 @@
     "rarity": "◊◊◊",
     "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b4/019.webp",
     "released": "2026-07-30",
+    "builderNr": 1980
+   },
+   {
+    "id": "b4b-027",
+    "set": "b4b",
+    "setName": "Deluxe Pack: Mega",
+    "rarity": "◊◊◊",
+    "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b4b/027.webp",
+    "released": "2026-09-30",
+    "builderNr": 1980
+   },
+   {
+    "id": "b4b-257",
+    "set": "b4b",
+    "setName": "Deluxe Pack: Mega",
+    "rarity": "◊◊◊",
+    "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b4b/257.webp",
+    "released": "2026-09-30",
     "builderNr": 1980
    }
   ],
@@ -106436,7 +106454,7 @@
   "attacks": [
    {
     "nameEn": "Bursting Tail",
-    "textEn": "Discard Fire[R] Energy from this Pokémon. Your opponent's Active Pokémon is now Burned.",
+    "textEn": "Discard a [R] Energy from this Pokémon. Your opponent's Active Pokémon is now Burned.",
     "tags": [],
     "cost": {
      "fire": 2
@@ -117099,60 +117117,6 @@
   "nameJa": "ゲームセンター"
  },
  {
-  "id": "b4b-027",
-  "nameEn": "Teal Mask Ogerpon",
-  "kind": "pokemon",
-  "evolvesFrom": [],
-  "evolvesTo": [],
-  "rule": "normal",
-  "groups": [],
-  "attacks": [
-   {
-    "nameEn": "Ogre’s Whip",
-    "textEn": "This attack does damage to your opponent's Active Pokémon equal to this Pokémon's remaining HP.",
-    "tags": [],
-    "cost": {
-     "grass": 2,
-     "colorless": 1
-    },
-    "costTotal": 3,
-    "costTyped": 2,
-    "damageVariable": false,
-    "nameJa": "オーガウィップ",
-    "textJa": "このポケモンの残りHPぶん、相手のバトルポケモンにダメージを与える。",
-    "jaSource": "official"
-   }
-  ],
-  "prints": [
-   {
-    "id": "b4b-027",
-    "set": "b4b",
-    "setName": "Deluxe Pack: Mega",
-    "rarity": "◊◊◊",
-    "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b4b/027.webp",
-    "released": "2026-09-30",
-    "builderNr": 1980
-   },
-   {
-    "id": "b4b-257",
-    "set": "b4b",
-    "setName": "Deluxe Pack: Mega",
-    "rarity": "◊◊◊",
-    "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b4b/257.webp",
-    "released": "2026-09-30",
-    "builderNr": 1980
-   }
-  ],
-  "tags": [],
-  "type": "grass",
-  "stage": "basic",
-  "points": 1,
-  "hp": 90,
-  "weakness": "fire",
-  "retreat": 1,
-  "nameJa": "オーガポン（みどりのめん）"
- },
- {
   "id": "c1-001",
   "nameEn": "Bulbasaur",
   "kind": "pokemon",
@@ -117197,9 +117161,9 @@
     "set": "sp1",
     "setName": "First Partners",
     "rarity": "☆",
-    "image": "https://serebii.net/tcgpocket/firstpartners/1.jpg",
+    "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/001.webp",
     "released": "2026-10-29",
-    "prelim": true
+    "builderNr": 2178
    }
   ],
   "tags": [],
@@ -118014,9 +117978,9 @@
     "set": "sp1",
     "setName": "First Partners",
     "rarity": "☆",
-    "image": "https://serebii.net/tcgpocket/firstpartners/2.jpg",
+    "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/002.webp",
     "released": "2026-10-29",
-    "prelim": true
+    "builderNr": 2193
    }
   ],
   "tags": [],
@@ -118760,9 +118724,9 @@
     "set": "sp1",
     "setName": "First Partners",
     "rarity": "☆",
-    "image": "https://serebii.net/tcgpocket/firstpartners/3.jpg",
+    "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/003.webp",
     "released": "2026-10-29",
-    "prelim": true
+    "builderNr": 2206
    }
   ],
   "tags": [],
@@ -119340,9 +119304,9 @@
     "set": "sp1",
     "setName": "First Partners",
     "rarity": "☆",
-    "image": "https://serebii.net/tcgpocket/firstpartners/18.jpg",
+    "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/018.webp",
     "released": "2026-10-29",
-    "prelim": true
+    "builderNr": 2217
    }
   ],
   "tags": [],
@@ -125333,7 +125297,7 @@
   "type": "colorless",
   "stage": "basic",
   "points": 1,
-  "hp": 60,
+  "hp": 50,
   "weakness": "fighting",
   "retreat": 1,
   "nameJa": "プリン"
@@ -137371,6 +137335,1161 @@
   "nameJa": "ゲノムコンバーターY"
  },
  {
+  "id": "sp1-004",
+  "nameEn": "Chikorita",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [
+   "a4-009"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Razor Leaf",
+    "textEn": "",
+    "tags": [],
+    "cost": {
+     "grass": 1,
+     "colorless": 1
+    },
+    "costTotal": 2,
+    "costTyped": 1,
+    "damage": 40,
+    "damageVariable": false,
+    "nameJa": "はっぱカッター",
+    "jaSource": "official"
+   }
+  ],
+  "prints": [
+   {
+    "id": "sp1-004",
+    "set": "sp1",
+    "setName": "First Partners",
+    "rarity": "☆",
+    "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/004.webp",
+    "released": "2026-10-29",
+    "builderNr": 2388
+   }
+  ],
+  "tags": [],
+  "type": "grass",
+  "stage": "basic",
+  "points": 1,
+  "hp": 60,
+  "weakness": "fire",
+  "retreat": 1,
+  "nameJa": "チコリータ"
+ },
+ {
+  "id": "sp1-005",
+  "nameEn": "Cyndaquil",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [
+   "a4-028",
+   "b4-025"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Tackle",
+    "textEn": "",
+    "tags": [],
+    "cost": {
+     "fire": 1
+    },
+    "costTotal": 1,
+    "costTyped": 1,
+    "damage": 20,
+    "damageVariable": false,
+    "nameJa": "たいあたり",
+    "jaSource": "official"
+   }
+  ],
+  "prints": [
+   {
+    "id": "sp1-005",
+    "set": "sp1",
+    "setName": "First Partners",
+    "rarity": "☆",
+    "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/005.webp",
+    "released": "2026-10-29",
+    "builderNr": 2389
+   }
+  ],
+  "tags": [],
+  "type": "fire",
+  "stage": "basic",
+  "points": 1,
+  "hp": 60,
+  "weakness": "water",
+  "retreat": 1,
+  "nameJa": "ヒノアラシ"
+ },
+ {
+  "id": "sp1-006",
+  "nameEn": "Totodile",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [
+   "a4-047"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Bite",
+    "textEn": "",
+    "tags": [],
+    "cost": {
+     "water": 2,
+     "colorless": 1
+    },
+    "costTotal": 3,
+    "costTyped": 2,
+    "damage": 60,
+    "damageVariable": false,
+    "nameJa": "かみつく",
+    "jaSource": "official"
+   }
+  ],
+  "prints": [
+   {
+    "id": "sp1-006",
+    "set": "sp1",
+    "setName": "First Partners",
+    "rarity": "☆",
+    "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/006.webp",
+    "released": "2026-10-29",
+    "builderNr": 2390
+   }
+  ],
+  "tags": [],
+  "type": "water",
+  "stage": "basic",
+  "points": 1,
+  "hp": 70,
+  "weakness": "lightning",
+  "retreat": 2,
+  "nameJa": "ワニノコ"
+ },
+ {
+  "id": "sp1-007",
+  "nameEn": "Treecko",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [
+   "b3-006"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Pound",
+    "textEn": "",
+    "tags": [],
+    "cost": {
+     "grass": 1,
+     "colorless": 1
+    },
+    "costTotal": 2,
+    "costTyped": 1,
+    "damage": 40,
+    "damageVariable": false,
+    "nameJa": "はたく",
+    "jaSource": "official"
+   }
+  ],
+  "prints": [
+   {
+    "id": "sp1-007",
+    "set": "sp1",
+    "setName": "First Partners",
+    "rarity": "☆",
+    "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/007.webp",
+    "released": "2026-10-29",
+    "builderNr": 2391
+   }
+  ],
+  "tags": [],
+  "type": "grass",
+  "stage": "basic",
+  "points": 1,
+  "hp": 60,
+  "weakness": "fire",
+  "retreat": 1,
+  "nameJa": "キモリ"
+ },
+ {
+  "id": "sp1-008",
+  "nameEn": "Torchic",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [
+   "b1-034"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Peck",
+    "textEn": "",
+    "tags": [],
+    "cost": {
+     "fire": 1,
+     "colorless": 1
+    },
+    "costTotal": 2,
+    "costTyped": 1,
+    "damage": 40,
+    "damageVariable": false,
+    "nameJa": "つつく",
+    "jaSource": "official"
+   }
+  ],
+  "prints": [
+   {
+    "id": "sp1-008",
+    "set": "sp1",
+    "setName": "First Partners",
+    "rarity": "☆",
+    "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/008.webp",
+    "released": "2026-10-29",
+    "builderNr": 2392
+   }
+  ],
+  "tags": [],
+  "type": "fire",
+  "stage": "basic",
+  "points": 1,
+  "hp": 60,
+  "weakness": "water",
+  "retreat": 1,
+  "nameJa": "アチャモ"
+ },
+ {
+  "id": "sp1-009",
+  "nameEn": "Mudkip",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [
+   "b2-034"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Mud-Slap",
+    "textEn": "",
+    "tags": [],
+    "cost": {
+     "water": 1,
+     "colorless": 1
+    },
+    "costTotal": 2,
+    "costTyped": 1,
+    "damage": 40,
+    "damageVariable": false,
+    "nameJa": "どろかけ",
+    "jaSource": "official"
+   }
+  ],
+  "prints": [
+   {
+    "id": "sp1-009",
+    "set": "sp1",
+    "setName": "First Partners",
+    "rarity": "☆",
+    "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/009.webp",
+    "released": "2026-10-29",
+    "builderNr": 2393
+   }
+  ],
+  "tags": [],
+  "type": "water",
+  "stage": "basic",
+  "points": 1,
+  "hp": 60,
+  "weakness": "lightning",
+  "retreat": 1,
+  "nameJa": "ミズゴロウ"
+ },
+ {
+  "id": "sp1-010",
+  "nameEn": "Turtwig",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [
+   "a2-011"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Razor Leaf",
+    "textEn": "",
+    "tags": [],
+    "cost": {
+     "grass": 2,
+     "colorless": 1
+    },
+    "costTotal": 3,
+    "costTyped": 2,
+    "damage": 60,
+    "damageVariable": false,
+    "nameJa": "はっぱカッター",
+    "jaSource": "official"
+   }
+  ],
+  "prints": [
+   {
+    "id": "sp1-010",
+    "set": "sp1",
+    "setName": "First Partners",
+    "rarity": "☆",
+    "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/010.webp",
+    "released": "2026-10-29",
+    "builderNr": 2394
+   }
+  ],
+  "tags": [],
+  "type": "grass",
+  "stage": "basic",
+  "points": 1,
+  "hp": 70,
+  "weakness": "fire",
+  "retreat": 2,
+  "nameJa": "ナエトル"
+ },
+ {
+  "id": "sp1-011",
+  "nameEn": "Chimchar",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [
+   "a2-028"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Fury Swipes",
+    "textEn": "Flip 3 coins. This attack does 10 damage for each heads.",
+    "tags": [],
+    "cost": {
+     "fire": 1
+    },
+    "costTotal": 1,
+    "costTyped": 1,
+    "damage": 10,
+    "damageVariable": true,
+    "nameJa": "みだれひっかき",
+    "textJa": "コインを3回投げ、オモテの数×10ダメージ。",
+    "jaSource": "official"
+   }
+  ],
+  "prints": [
+   {
+    "id": "sp1-011",
+    "set": "sp1",
+    "setName": "First Partners",
+    "rarity": "☆",
+    "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/011.webp",
+    "released": "2026-10-29",
+    "builderNr": 2395
+   }
+  ],
+  "tags": [],
+  "type": "fire",
+  "stage": "basic",
+  "points": 1,
+  "hp": 60,
+  "weakness": "water",
+  "retreat": 1,
+  "nameJa": "ヒコザル"
+ },
+ {
+  "id": "sp1-012",
+  "nameEn": "Piplup",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [
+   "a2-036",
+   "b2b-019"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Peck",
+    "textEn": "",
+    "tags": [],
+    "cost": {
+     "water": 1
+    },
+    "costTotal": 1,
+    "costTyped": 1,
+    "damage": 20,
+    "damageVariable": false,
+    "nameJa": "つつく",
+    "jaSource": "official"
+   }
+  ],
+  "prints": [
+   {
+    "id": "sp1-012",
+    "set": "sp1",
+    "setName": "First Partners",
+    "rarity": "☆",
+    "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/012.webp",
+    "released": "2026-10-29",
+    "builderNr": 2396
+   }
+  ],
+  "tags": [],
+  "type": "water",
+  "stage": "basic",
+  "points": 1,
+  "hp": 60,
+  "weakness": "lightning",
+  "retreat": 1,
+  "nameJa": "ポッチャマ"
+ },
+ {
+  "id": "sp1-013",
+  "nameEn": "Snivy",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [
+   "a1a-005",
+   "b4a-004"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Vine Whip",
+    "textEn": "",
+    "tags": [],
+    "cost": {
+     "grass": 1
+    },
+    "costTotal": 1,
+    "costTyped": 1,
+    "damage": 20,
+    "damageVariable": false,
+    "nameJa": "つるのムチ",
+    "jaSource": "official"
+   }
+  ],
+  "prints": [
+   {
+    "id": "sp1-013",
+    "set": "sp1",
+    "setName": "First Partners",
+    "rarity": "☆",
+    "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/013.webp",
+    "released": "2026-10-29",
+    "builderNr": 2397
+   }
+  ],
+  "tags": [],
+  "type": "grass",
+  "stage": "basic",
+  "points": 1,
+  "hp": 60,
+  "weakness": "fire",
+  "retreat": 1,
+  "nameJa": "ツタージャ"
+ },
+ {
+  "id": "sp1-014",
+  "nameEn": "Tepig",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [
+   "b3-027"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Ember",
+    "textEn": "Discard a [R] Energy from this Pokémon.",
+    "tags": [],
+    "cost": {
+     "fire": 1
+    },
+    "costTotal": 1,
+    "costTyped": 1,
+    "damage": 30,
+    "damageVariable": false,
+    "nameJa": "ひのこ",
+    "textJa": "このポケモンから炎エネルギーを1個トラッシュ。",
+    "jaSource": "official"
+   }
+  ],
+  "prints": [
+   {
+    "id": "sp1-014",
+    "set": "sp1",
+    "setName": "First Partners",
+    "rarity": "☆",
+    "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/014.webp",
+    "released": "2026-10-29",
+    "builderNr": 2398
+   }
+  ],
+  "tags": [],
+  "type": "fire",
+  "stage": "basic",
+  "points": 1,
+  "hp": 70,
+  "weakness": "water",
+  "retreat": 2,
+  "nameJa": "ポカブ"
+ },
+ {
+  "id": "sp1-015",
+  "nameEn": "Oshawott",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [
+   "b4-043"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Razor Shell",
+    "textEn": "Flip a coin. If heads, this attack does 30 more damage.",
+    "tags": [],
+    "cost": {
+     "water": 1,
+     "colorless": 1
+    },
+    "costTotal": 2,
+    "costTyped": 1,
+    "damage": 20,
+    "damageVariable": true,
+    "nameJa": "シェルブレード",
+    "textJa": "コインを1回投げオモテなら、30ダメージ追加。",
+    "jaSource": "official"
+   }
+  ],
+  "prints": [
+   {
+    "id": "sp1-015",
+    "set": "sp1",
+    "setName": "First Partners",
+    "rarity": "☆",
+    "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/015.webp",
+    "released": "2026-10-29",
+    "builderNr": 2399
+   }
+  ],
+  "tags": [],
+  "type": "water",
+  "stage": "basic",
+  "points": 1,
+  "hp": 60,
+  "weakness": "lightning",
+  "retreat": 1,
+  "nameJa": "ミジュマル"
+ },
+ {
+  "id": "sp1-016",
+  "nameEn": "Chespin",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [
+   "b2-009"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Pin Missile",
+    "textEn": "Flip 4 coins. This attack does 20 damage for each heads.",
+    "tags": [],
+    "cost": {
+     "grass": 1,
+     "colorless": 1
+    },
+    "costTotal": 2,
+    "costTyped": 1,
+    "damage": 20,
+    "damageVariable": true,
+    "nameJa": "ミサイルばり",
+    "textJa": "コインを4回投げ、オモテの数×20ダメージ。",
+    "jaSource": "official"
+   }
+  ],
+  "prints": [
+   {
+    "id": "sp1-016",
+    "set": "sp1",
+    "setName": "First Partners",
+    "rarity": "☆",
+    "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/016.webp",
+    "released": "2026-10-29",
+    "builderNr": 2400
+   }
+  ],
+  "tags": [],
+  "type": "grass",
+  "stage": "basic",
+  "points": 1,
+  "hp": 60,
+  "weakness": "fire",
+  "retreat": 1,
+  "nameJa": "ハリマロン"
+ },
+ {
+  "id": "sp1-017",
+  "nameEn": "Fennekin",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [
+   "b4a-011"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Scratch",
+    "textEn": "",
+    "tags": [],
+    "cost": {
+     "fire": 1
+    },
+    "costTotal": 1,
+    "costTyped": 1,
+    "damage": 20,
+    "damageVariable": false,
+    "nameJa": "ひっかく",
+    "jaSource": "official"
+   }
+  ],
+  "prints": [
+   {
+    "id": "sp1-017",
+    "set": "sp1",
+    "setName": "First Partners",
+    "rarity": "☆",
+    "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/017.webp",
+    "released": "2026-10-29",
+    "builderNr": 2306
+   }
+  ],
+  "tags": [],
+  "type": "fire",
+  "stage": "basic",
+  "points": 1,
+  "hp": 60,
+  "weakness": "water",
+  "retreat": 1,
+  "nameJa": "フォッコ"
+ },
+ {
+  "id": "sp1-019",
+  "nameEn": "Rowlet",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [
+   "a3-011",
+   "a3a-004"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Tackle",
+    "textEn": "",
+    "tags": [],
+    "cost": {
+     "grass": 1,
+     "colorless": 1
+    },
+    "costTotal": 2,
+    "costTyped": 1,
+    "damage": 40,
+    "damageVariable": false,
+    "nameJa": "たいあたり",
+    "jaSource": "official"
+   }
+  ],
+  "prints": [
+   {
+    "id": "sp1-019",
+    "set": "sp1",
+    "setName": "First Partners",
+    "rarity": "☆",
+    "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/019.webp",
+    "released": "2026-10-29",
+    "builderNr": 2401
+   }
+  ],
+  "tags": [],
+  "type": "grass",
+  "stage": "basic",
+  "points": 1,
+  "hp": 60,
+  "weakness": "fire",
+  "retreat": 1,
+  "nameJa": "モクロー"
+ },
+ {
+  "id": "sp1-020",
+  "nameEn": "Litten",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [
+   "a3-032",
+   "a3b-012"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Fire Fang",
+    "textEn": "Your opponent's Active Pokémon is now Burned.",
+    "tags": [],
+    "cost": {
+     "fire": 2,
+     "colorless": 1
+    },
+    "costTotal": 3,
+    "costTyped": 2,
+    "damage": 40,
+    "damageVariable": false,
+    "nameJa": "ほのおのキバ",
+    "textJa": "相手のバトルポケモンをやけどにする。",
+    "jaSource": "official"
+   }
+  ],
+  "prints": [
+   {
+    "id": "sp1-020",
+    "set": "sp1",
+    "setName": "First Partners",
+    "rarity": "☆",
+    "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/020.webp",
+    "released": "2026-10-29",
+    "builderNr": 2402
+   }
+  ],
+  "tags": [],
+  "type": "fire",
+  "stage": "basic",
+  "points": 1,
+  "hp": 60,
+  "weakness": "water",
+  "retreat": 1,
+  "nameJa": "ニャビー"
+ },
+ {
+  "id": "sp1-021",
+  "nameEn": "Popplio",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [
+   "a3-047",
+   "a3b-023"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Disarming Voice",
+    "textEn": "Your opponent's Active Pokémon is now Confused.",
+    "tags": [],
+    "cost": {
+     "water": 1,
+     "colorless": 1
+    },
+    "costTotal": 2,
+    "costTyped": 1,
+    "damage": 30,
+    "damageVariable": false,
+    "nameJa": "チャームボイス",
+    "textJa": "相手のバトルポケモンをこんらんにする。",
+    "jaSource": "official"
+   }
+  ],
+  "prints": [
+   {
+    "id": "sp1-021",
+    "set": "sp1",
+    "setName": "First Partners",
+    "rarity": "☆",
+    "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/021.webp",
+    "released": "2026-10-29",
+    "builderNr": 2403
+   }
+  ],
+  "tags": [],
+  "type": "water",
+  "stage": "basic",
+  "points": 1,
+  "hp": 60,
+  "weakness": "lightning",
+  "retreat": 1,
+  "nameJa": "アシマリ"
+ },
+ {
+  "id": "sp1-022",
+  "nameEn": "Grookey",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [
+   "b1-026"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Branch Poke",
+    "textEn": "",
+    "tags": [],
+    "cost": {
+     "grass": 1,
+     "colorless": 1
+    },
+    "costTotal": 2,
+    "costTyped": 1,
+    "damage": 40,
+    "damageVariable": false,
+    "nameJa": "えだづき",
+    "jaSource": "official"
+   }
+  ],
+  "prints": [
+   {
+    "id": "sp1-022",
+    "set": "sp1",
+    "setName": "First Partners",
+    "rarity": "☆",
+    "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/022.webp",
+    "released": "2026-10-29",
+    "builderNr": 2404
+   }
+  ],
+  "tags": [],
+  "type": "grass",
+  "stage": "basic",
+  "points": 1,
+  "hp": 60,
+  "weakness": "fire",
+  "retreat": 1,
+  "nameJa": "サルノリ"
+ },
+ {
+  "id": "sp1-023",
+  "nameEn": "Scorbunny",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [
+   "b2-025",
+   "c1-023"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Double Kick",
+    "textEn": "Flip 2 coins. This attack does 40 damage for each heads.",
+    "tags": [],
+    "cost": {
+     "fire": 1,
+     "colorless": 1
+    },
+    "costTotal": 2,
+    "costTyped": 1,
+    "damage": 40,
+    "damageVariable": true,
+    "nameJa": "にどげり",
+    "textJa": "コインを2回投げ、オモテの数×40ダメージ。",
+    "jaSource": "official"
+   }
+  ],
+  "prints": [
+   {
+    "id": "sp1-023",
+    "set": "sp1",
+    "setName": "First Partners",
+    "rarity": "☆",
+    "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/023.webp",
+    "released": "2026-10-29",
+    "builderNr": 2405
+   }
+  ],
+  "tags": [],
+  "type": "fire",
+  "stage": "basic",
+  "points": 1,
+  "hp": 60,
+  "weakness": "water",
+  "retreat": 1,
+  "nameJa": "ヒバニー"
+ },
+ {
+  "id": "sp1-024",
+  "nameEn": "Sobble",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [
+   "b3-049"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Water Gun",
+    "textEn": "",
+    "tags": [],
+    "cost": {
+     "water": 1,
+     "colorless": 1
+    },
+    "costTotal": 2,
+    "costTyped": 1,
+    "damage": 40,
+    "damageVariable": false,
+    "nameJa": "みずでっぽう",
+    "jaSource": "official"
+   }
+  ],
+  "prints": [
+   {
+    "id": "sp1-024",
+    "set": "sp1",
+    "setName": "First Partners",
+    "rarity": "☆",
+    "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/024.webp",
+    "released": "2026-10-29",
+    "builderNr": 2406
+   }
+  ],
+  "tags": [],
+  "type": "water",
+  "stage": "basic",
+  "points": 1,
+  "hp": 60,
+  "weakness": "lightning",
+  "retreat": 1,
+  "nameJa": "メッソン"
+ },
+ {
+  "id": "sp1-025",
+  "nameEn": "Sprigatito",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [
+   "a2b-006",
+   "pb-069"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Leafage",
+    "textEn": "",
+    "tags": [],
+    "cost": {
+     "grass": 1,
+     "colorless": 1
+    },
+    "costTotal": 2,
+    "costTyped": 1,
+    "damage": 40,
+    "damageVariable": false,
+    "nameJa": "このは",
+    "jaSource": "official"
+   }
+  ],
+  "prints": [
+   {
+    "id": "sp1-025",
+    "set": "sp1",
+    "setName": "First Partners",
+    "rarity": "☆",
+    "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/025.webp",
+    "released": "2026-10-29",
+    "builderNr": 2407
+   }
+  ],
+  "tags": [],
+  "type": "grass",
+  "stage": "basic",
+  "points": 1,
+  "hp": 60,
+  "weakness": "fire",
+  "retreat": 1,
+  "nameJa": "ニャオハ"
+ },
+ {
+  "id": "sp1-026",
+  "nameEn": "Fuecoco",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [
+   "b2a-017"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Flamethrower",
+    "textEn": "Discard a [R] Energy from this Pokémon.",
+    "tags": [],
+    "cost": {
+     "fire": 1,
+     "colorless": 1
+    },
+    "costTotal": 2,
+    "costTyped": 1,
+    "damage": 50,
+    "damageVariable": false,
+    "nameJa": "かえんほうしゃ",
+    "textJa": "このポケモンから炎エネルギーを1個トラッシュ。",
+    "jaSource": "official"
+   }
+  ],
+  "prints": [
+   {
+    "id": "sp1-026",
+    "set": "sp1",
+    "setName": "First Partners",
+    "rarity": "☆",
+    "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/026.webp",
+    "released": "2026-10-29",
+    "builderNr": 2408
+   }
+  ],
+  "tags": [],
+  "type": "fire",
+  "stage": "basic",
+  "points": 1,
+  "hp": 70,
+  "weakness": "water",
+  "retreat": 2,
+  "nameJa": "ホゲータ"
+ },
+ {
+  "id": "sp1-027",
+  "nameEn": "Quaxly",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [
+   "b2a-023"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Wing Attack",
+    "textEn": "",
+    "tags": [],
+    "cost": {
+     "water": 1,
+     "colorless": 1
+    },
+    "costTotal": 2,
+    "costTyped": 1,
+    "damage": 40,
+    "damageVariable": false,
+    "nameJa": "つばさでうつ",
+    "jaSource": "official"
+   }
+  ],
+  "prints": [
+   {
+    "id": "sp1-027",
+    "set": "sp1",
+    "setName": "First Partners",
+    "rarity": "☆",
+    "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/027.webp",
+    "released": "2026-10-29",
+    "builderNr": 2409
+   }
+  ],
+  "tags": [],
+  "type": "water",
+  "stage": "basic",
+  "points": 1,
+  "hp": 60,
+  "weakness": "lightning",
+  "retreat": 1,
+  "nameJa": "クワッス"
+ },
+ {
+  "id": "sp1-028",
+  "nameEn": "Mew",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Psychic",
+    "textEn": "This attack does 20 more damage for each Energy attached to your opponent's Active Pokémon.",
+    "tags": [],
+    "cost": {
+     "psychic": 1,
+     "colorless": 1
+    },
+    "costTotal": 2,
+    "costTyped": 1,
+    "damage": 30,
+    "damageVariable": true,
+    "nameJa": "サイコキネシス",
+    "textJa": "相手のバトルポケモンのエネルギーの数×20ダメージ追加。",
+    "jaSource": "official"
+   }
+  ],
+  "prints": [
+   {
+    "id": "sp1-028",
+    "set": "sp1",
+    "setName": "First Partners",
+    "rarity": "???",
+    "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/028.webp",
+    "released": "2026-10-29",
+    "builderNr": 2410
+   },
+   {
+    "id": "sp1-029",
+    "set": "sp1",
+    "setName": "First Partners",
+    "rarity": "???",
+    "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/029.webp",
+    "released": "2026-10-29",
+    "builderNr": 2410
+   },
+   {
+    "id": "sp1-030",
+    "set": "sp1",
+    "setName": "First Partners",
+    "rarity": "???",
+    "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/030.webp",
+    "released": "2026-10-29",
+    "builderNr": 2410
+   }
+  ],
+  "tags": [],
+  "type": "psychic",
+  "stage": "basic",
+  "points": 1,
+  "hp": 70,
+  "weakness": "darkness",
+  "retreat": 1,
+  "nameJa": "ミュウ"
+ },
+ {
   "id": "c2-x01",
   "nameEn": "Lugia ex",
   "nameJa": "ルギアex",
@@ -138393,1254 +139512,5 @@
    "textJa": "おたがいのベンチポケモンは、相手のワザや特性のダメージを受けない。",
    "jaSource": "machine"
   }
- },
- {
-  "id": "sp1-004",
-  "nameEn": "Chikorita",
-  "nameJa": "チコリータ",
-  "kind": "pokemon",
-  "evolvesFrom": [],
-  "evolvesTo": [
-   "a4-009"
-  ],
-  "rule": "normal",
-  "groups": [],
-  "attacks": [
-   {
-    "nameEn": "Razor Leaf",
-    "nameJa": "はっぱカッター",
-    "textEn": "",
-    "jaSource": "official",
-    "tags": [],
-    "cost": {
-     "grass": 1,
-     "colorless": 1
-    },
-    "costTotal": 2,
-    "costTyped": 1,
-    "damage": 40,
-    "damageVariable": false
-   }
-  ],
-  "prints": [
-   {
-    "id": "sp1-004",
-    "set": "sp1",
-    "setName": "First Partners",
-    "rarity": "☆",
-    "image": "https://serebii.net/tcgpocket/firstpartners/4.jpg",
-    "released": "2026-10-29"
-   }
-  ],
-  "tags": [],
-  "upcoming": {
-   "date": "2026-10-29",
-   "source": "https://serebii.net/tcgpocket/firstpartners/",
-   "released": true
-  },
-  "type": "grass",
-  "stage": "basic",
-  "points": 1,
-  "hp": 60,
-  "weakness": "fire",
-  "retreat": 1
- },
- {
-  "id": "sp1-005",
-  "nameEn": "Cyndaquil",
-  "nameJa": "ヒノアラシ",
-  "kind": "pokemon",
-  "evolvesFrom": [],
-  "evolvesTo": [
-   "a4-028",
-   "b4-025"
-  ],
-  "rule": "normal",
-  "groups": [],
-  "attacks": [
-   {
-    "nameEn": "Tackle",
-    "textEn": "",
-    "tags": [],
-    "cost": {
-     "fire": 1
-    },
-    "costTotal": 1,
-    "costTyped": 1,
-    "damage": 20,
-    "damageVariable": false,
-    "nameJa": "たいあたり",
-    "jaSource": "official"
-   }
-  ],
-  "prints": [
-   {
-    "id": "sp1-005",
-    "set": "sp1",
-    "setName": "First Partners",
-    "rarity": "☆",
-    "image": "https://serebii.net/tcgpocket/firstpartners/5.jpg",
-    "released": "2026-10-29"
-   }
-  ],
-  "tags": [],
-  "upcoming": {
-   "date": "2026-10-29",
-   "source": "https://serebii.net/tcgpocket/firstpartners/",
-   "released": true
-  },
-  "type": "fire",
-  "stage": "basic",
-  "points": 1,
-  "hp": 60,
-  "weakness": "water",
-  "retreat": 1
- },
- {
-  "id": "sp1-006",
-  "nameEn": "Totodile",
-  "nameJa": "ワニノコ",
-  "kind": "pokemon",
-  "evolvesFrom": [],
-  "evolvesTo": [
-   "a4-047"
-  ],
-  "rule": "normal",
-  "groups": [],
-  "attacks": [
-   {
-    "nameEn": "Bite",
-    "textEn": "",
-    "tags": [],
-    "cost": {
-     "water": 2,
-     "colorless": 1
-    },
-    "costTotal": 3,
-    "costTyped": 2,
-    "damage": 60,
-    "damageVariable": false,
-    "nameJa": "かみつく",
-    "jaSource": "official"
-   }
-  ],
-  "prints": [
-   {
-    "id": "sp1-006",
-    "set": "sp1",
-    "setName": "First Partners",
-    "rarity": "☆",
-    "image": "https://serebii.net/tcgpocket/firstpartners/6.jpg",
-    "released": "2026-10-29"
-   }
-  ],
-  "tags": [],
-  "upcoming": {
-   "date": "2026-10-29",
-   "source": "https://serebii.net/tcgpocket/firstpartners/",
-   "released": true
-  },
-  "type": "water",
-  "stage": "basic",
-  "points": 1,
-  "hp": 70,
-  "weakness": "lightning",
-  "retreat": 2
- },
- {
-  "id": "sp1-007",
-  "nameEn": "Treecko",
-  "nameJa": "キモリ",
-  "kind": "pokemon",
-  "evolvesFrom": [],
-  "evolvesTo": [
-   "b3-006"
-  ],
-  "rule": "normal",
-  "groups": [],
-  "attacks": [
-   {
-    "nameEn": "Pound",
-    "textEn": "",
-    "tags": [],
-    "cost": {
-     "grass": 1,
-     "colorless": 1
-    },
-    "costTotal": 2,
-    "costTyped": 1,
-    "damage": 40,
-    "damageVariable": false,
-    "nameJa": "はたく",
-    "jaSource": "official"
-   }
-  ],
-  "prints": [
-   {
-    "id": "sp1-007",
-    "set": "sp1",
-    "setName": "First Partners",
-    "rarity": "☆",
-    "image": "https://serebii.net/tcgpocket/firstpartners/7.jpg",
-    "released": "2026-10-29"
-   }
-  ],
-  "tags": [],
-  "upcoming": {
-   "date": "2026-10-29",
-   "source": "https://serebii.net/tcgpocket/firstpartners/",
-   "released": true
-  },
-  "type": "grass",
-  "stage": "basic",
-  "points": 1,
-  "hp": 60,
-  "weakness": "fire",
-  "retreat": 1
- },
- {
-  "id": "sp1-008",
-  "nameEn": "Torchic",
-  "nameJa": "アチャモ",
-  "kind": "pokemon",
-  "evolvesFrom": [],
-  "evolvesTo": [
-   "b1-034"
-  ],
-  "rule": "normal",
-  "groups": [],
-  "attacks": [
-   {
-    "nameEn": "Peck",
-    "textEn": "",
-    "tags": [],
-    "cost": {
-     "fire": 1,
-     "colorless": 1
-    },
-    "costTotal": 2,
-    "costTyped": 1,
-    "damage": 40,
-    "damageVariable": false,
-    "nameJa": "つつく",
-    "jaSource": "official"
-   }
-  ],
-  "prints": [
-   {
-    "id": "sp1-008",
-    "set": "sp1",
-    "setName": "First Partners",
-    "rarity": "☆",
-    "image": "https://serebii.net/tcgpocket/firstpartners/8.jpg",
-    "released": "2026-10-29"
-   }
-  ],
-  "tags": [],
-  "upcoming": {
-   "date": "2026-10-29",
-   "source": "https://serebii.net/tcgpocket/firstpartners/",
-   "released": true
-  },
-  "type": "fire",
-  "stage": "basic",
-  "points": 1,
-  "hp": 60,
-  "weakness": "water",
-  "retreat": 1
- },
- {
-  "id": "sp1-009",
-  "nameEn": "Mudkip",
-  "nameJa": "ミズゴロウ",
-  "kind": "pokemon",
-  "evolvesFrom": [],
-  "evolvesTo": [
-   "b2-034"
-  ],
-  "rule": "normal",
-  "groups": [],
-  "attacks": [
-   {
-    "nameEn": "Mud-Slap",
-    "textEn": "",
-    "tags": [],
-    "cost": {
-     "water": 1,
-     "colorless": 1
-    },
-    "costTotal": 2,
-    "costTyped": 1,
-    "damage": 40,
-    "damageVariable": false,
-    "nameJa": "どろかけ",
-    "jaSource": "official"
-   }
-  ],
-  "prints": [
-   {
-    "id": "sp1-009",
-    "set": "sp1",
-    "setName": "First Partners",
-    "rarity": "☆",
-    "image": "https://serebii.net/tcgpocket/firstpartners/9.jpg",
-    "released": "2026-10-29"
-   }
-  ],
-  "tags": [],
-  "upcoming": {
-   "date": "2026-10-29",
-   "source": "https://serebii.net/tcgpocket/firstpartners/",
-   "released": true
-  },
-  "type": "water",
-  "stage": "basic",
-  "points": 1,
-  "hp": 60,
-  "weakness": "lightning",
-  "retreat": 1
- },
- {
-  "id": "sp1-010",
-  "nameEn": "Turtwig",
-  "nameJa": "ナエトル",
-  "kind": "pokemon",
-  "evolvesFrom": [],
-  "evolvesTo": [
-   "a2-011"
-  ],
-  "rule": "normal",
-  "groups": [],
-  "attacks": [
-   {
-    "nameEn": "Razor Leaf",
-    "textEn": "",
-    "tags": [],
-    "cost": {
-     "grass": 2,
-     "colorless": 1
-    },
-    "costTotal": 3,
-    "costTyped": 2,
-    "damage": 60,
-    "damageVariable": false,
-    "nameJa": "はっぱカッター",
-    "jaSource": "official"
-   }
-  ],
-  "prints": [
-   {
-    "id": "sp1-010",
-    "set": "sp1",
-    "setName": "First Partners",
-    "rarity": "☆",
-    "image": "https://serebii.net/tcgpocket/firstpartners/10.jpg",
-    "released": "2026-10-29"
-   }
-  ],
-  "tags": [],
-  "upcoming": {
-   "date": "2026-10-29",
-   "source": "https://serebii.net/tcgpocket/firstpartners/",
-   "released": true
-  },
-  "type": "grass",
-  "stage": "basic",
-  "points": 1,
-  "hp": 70,
-  "weakness": "fire",
-  "retreat": 2
- },
- {
-  "id": "sp1-011",
-  "nameEn": "Chimchar",
-  "nameJa": "ヒコザル",
-  "kind": "pokemon",
-  "evolvesFrom": [],
-  "evolvesTo": [
-   "a2-028"
-  ],
-  "rule": "normal",
-  "groups": [],
-  "attacks": [
-   {
-    "nameEn": "Fury Swipes",
-    "textEn": "Flip 3 coins. This attack does 10 damage for each heads.",
-    "tags": [],
-    "cost": {
-     "fire": 1
-    },
-    "costTotal": 1,
-    "costTyped": 1,
-    "damage": 10,
-    "damageVariable": true,
-    "nameJa": "みだれひっかき",
-    "textJa": "コインを3回投げ、オモテの数×10ダメージ。",
-    "jaSource": "official"
-   }
-  ],
-  "prints": [
-   {
-    "id": "sp1-011",
-    "set": "sp1",
-    "setName": "First Partners",
-    "rarity": "☆",
-    "image": "https://serebii.net/tcgpocket/firstpartners/11.jpg",
-    "released": "2026-10-29"
-   }
-  ],
-  "tags": [],
-  "upcoming": {
-   "date": "2026-10-29",
-   "source": "https://serebii.net/tcgpocket/firstpartners/",
-   "released": true
-  },
-  "type": "fire",
-  "stage": "basic",
-  "points": 1,
-  "hp": 60,
-  "weakness": "water",
-  "retreat": 1
- },
- {
-  "id": "sp1-012",
-  "nameEn": "Piplup",
-  "nameJa": "ポッチャマ",
-  "kind": "pokemon",
-  "evolvesFrom": [],
-  "evolvesTo": [
-   "a2-036",
-   "b2b-019"
-  ],
-  "rule": "normal",
-  "groups": [],
-  "attacks": [
-   {
-    "nameEn": "Peck",
-    "nameJa": "つつく",
-    "textEn": "",
-    "jaSource": "official",
-    "tags": [],
-    "cost": {
-     "water": 1
-    },
-    "costTotal": 1,
-    "costTyped": 1,
-    "damage": 20,
-    "damageVariable": false
-   }
-  ],
-  "prints": [
-   {
-    "id": "sp1-012",
-    "set": "sp1",
-    "setName": "First Partners",
-    "rarity": "☆",
-    "image": "https://serebii.net/tcgpocket/firstpartners/12.jpg",
-    "released": "2026-10-29"
-   }
-  ],
-  "tags": [],
-  "upcoming": {
-   "date": "2026-10-29",
-   "source": "https://serebii.net/tcgpocket/firstpartners/",
-   "released": true
-  },
-  "type": "water",
-  "stage": "basic",
-  "points": 1,
-  "hp": 60,
-  "weakness": "lightning",
-  "retreat": 1
- },
- {
-  "id": "sp1-013",
-  "nameEn": "Snivy",
-  "nameJa": "ツタージャ",
-  "kind": "pokemon",
-  "evolvesFrom": [],
-  "evolvesTo": [
-   "a1a-005",
-   "b4a-004"
-  ],
-  "rule": "normal",
-  "groups": [],
-  "attacks": [
-   {
-    "nameEn": "Vine Whip",
-    "textEn": "",
-    "tags": [],
-    "cost": {
-     "grass": 1
-    },
-    "costTotal": 1,
-    "costTyped": 1,
-    "damage": 20,
-    "damageVariable": false,
-    "nameJa": "つるのムチ",
-    "jaSource": "official"
-   }
-  ],
-  "prints": [
-   {
-    "id": "sp1-013",
-    "set": "sp1",
-    "setName": "First Partners",
-    "rarity": "☆",
-    "image": "https://serebii.net/tcgpocket/firstpartners/13.jpg",
-    "released": "2026-10-29"
-   }
-  ],
-  "tags": [],
-  "upcoming": {
-   "date": "2026-10-29",
-   "source": "https://serebii.net/tcgpocket/firstpartners/",
-   "released": true
-  },
-  "type": "grass",
-  "stage": "basic",
-  "points": 1,
-  "hp": 60,
-  "weakness": "fire",
-  "retreat": 1
- },
- {
-  "id": "sp1-014",
-  "nameEn": "Tepig",
-  "nameJa": "ポカブ",
-  "kind": "pokemon",
-  "evolvesFrom": [],
-  "evolvesTo": [
-   "b3-027"
-  ],
-  "rule": "normal",
-  "groups": [],
-  "attacks": [
-   {
-    "nameEn": "Ember",
-    "textEn": "Discard a [R] Energy from this Pokémon.",
-    "tags": [],
-    "cost": {
-     "fire": 1
-    },
-    "costTotal": 1,
-    "costTyped": 1,
-    "damage": 30,
-    "damageVariable": false,
-    "nameJa": "ひのこ",
-    "textJa": "このポケモンから炎エネルギーを1個トラッシュ。",
-    "jaSource": "official"
-   }
-  ],
-  "prints": [
-   {
-    "id": "sp1-014",
-    "set": "sp1",
-    "setName": "First Partners",
-    "rarity": "☆",
-    "image": "https://serebii.net/tcgpocket/firstpartners/14.jpg",
-    "released": "2026-10-29"
-   }
-  ],
-  "tags": [],
-  "upcoming": {
-   "date": "2026-10-29",
-   "source": "https://serebii.net/tcgpocket/firstpartners/",
-   "released": true
-  },
-  "type": "fire",
-  "stage": "basic",
-  "points": 1,
-  "hp": 70,
-  "weakness": "water",
-  "retreat": 2
- },
- {
-  "id": "sp1-015",
-  "nameEn": "Oshawott",
-  "nameJa": "ミジュマル",
-  "kind": "pokemon",
-  "evolvesFrom": [],
-  "evolvesTo": [
-   "b4-043"
-  ],
-  "rule": "normal",
-  "groups": [],
-  "attacks": [
-   {
-    "nameEn": "Razor Shell",
-    "textEn": "Flip a coin. If heads, this attack does 30 more damage.",
-    "tags": [],
-    "cost": {
-     "water": 1,
-     "colorless": 1
-    },
-    "costTotal": 2,
-    "costTyped": 1,
-    "damage": 20,
-    "damageVariable": true,
-    "nameJa": "シェルブレード",
-    "textJa": "コインを1回投げオモテなら、30ダメージ追加。",
-    "jaSource": "official"
-   }
-  ],
-  "prints": [
-   {
-    "id": "sp1-015",
-    "set": "sp1",
-    "setName": "First Partners",
-    "rarity": "☆",
-    "image": "https://serebii.net/tcgpocket/firstpartners/15.jpg",
-    "released": "2026-10-29"
-   }
-  ],
-  "tags": [],
-  "upcoming": {
-   "date": "2026-10-29",
-   "source": "https://serebii.net/tcgpocket/firstpartners/",
-   "released": true
-  },
-  "type": "water",
-  "stage": "basic",
-  "points": 1,
-  "hp": 60,
-  "weakness": "lightning",
-  "retreat": 1
- },
- {
-  "id": "sp1-016",
-  "nameEn": "Chespin",
-  "nameJa": "ハリマロン",
-  "kind": "pokemon",
-  "evolvesFrom": [],
-  "evolvesTo": [
-   "b2-009"
-  ],
-  "rule": "normal",
-  "groups": [],
-  "attacks": [
-   {
-    "nameEn": "Pin Missile",
-    "textEn": "Flip 4 coins. This attack does 20 damage for each heads.",
-    "tags": [],
-    "cost": {
-     "grass": 1,
-     "colorless": 1
-    },
-    "costTotal": 2,
-    "costTyped": 1,
-    "damage": 20,
-    "damageVariable": true,
-    "nameJa": "ミサイルばり",
-    "textJa": "コインを4回投げ、オモテの数×20ダメージ。",
-    "jaSource": "official"
-   }
-  ],
-  "prints": [
-   {
-    "id": "sp1-016",
-    "set": "sp1",
-    "setName": "First Partners",
-    "rarity": "☆",
-    "image": "https://serebii.net/tcgpocket/firstpartners/16.jpg",
-    "released": "2026-10-29"
-   }
-  ],
-  "tags": [],
-  "upcoming": {
-   "date": "2026-10-29",
-   "source": "https://serebii.net/tcgpocket/firstpartners/",
-   "released": true
-  },
-  "type": "grass",
-  "stage": "basic",
-  "points": 1,
-  "hp": 60,
-  "weakness": "fire",
-  "retreat": 1
- },
- {
-  "id": "sp1-017",
-  "nameEn": "Fennekin",
-  "nameJa": "フォッコ",
-  "kind": "pokemon",
-  "evolvesFrom": [],
-  "evolvesTo": [
-   "b4a-011"
-  ],
-  "rule": "normal",
-  "groups": [],
-  "attacks": [
-   {
-    "nameEn": "Scratch",
-    "textEn": "",
-    "tags": [],
-    "cost": {
-     "fire": 1
-    },
-    "costTotal": 1,
-    "costTyped": 1,
-    "damage": 20,
-    "damageVariable": false,
-    "nameJa": "ひっかく",
-    "jaSource": "official"
-   }
-  ],
-  "prints": [
-   {
-    "id": "sp1-017",
-    "set": "sp1",
-    "setName": "First Partners",
-    "rarity": "☆",
-    "image": "https://serebii.net/tcgpocket/firstpartners/17.jpg",
-    "released": "2026-10-29"
-   }
-  ],
-  "tags": [],
-  "upcoming": {
-   "date": "2026-10-29",
-   "source": "https://serebii.net/tcgpocket/firstpartners/",
-   "released": true
-  },
-  "type": "fire",
-  "stage": "basic",
-  "points": 1,
-  "hp": 60,
-  "weakness": "water",
-  "retreat": 1
- },
- {
-  "id": "sp1-019",
-  "nameEn": "Rowlet",
-  "nameJa": "モクロー",
-  "kind": "pokemon",
-  "evolvesFrom": [],
-  "evolvesTo": [
-   "a3-011",
-   "a3a-004"
-  ],
-  "rule": "normal",
-  "groups": [],
-  "attacks": [
-   {
-    "nameEn": "Tackle",
-    "textEn": "",
-    "tags": [],
-    "cost": {
-     "grass": 1,
-     "colorless": 1
-    },
-    "costTotal": 2,
-    "costTyped": 1,
-    "damage": 40,
-    "damageVariable": false,
-    "nameJa": "たいあたり",
-    "jaSource": "official"
-   }
-  ],
-  "prints": [
-   {
-    "id": "sp1-019",
-    "set": "sp1",
-    "setName": "First Partners",
-    "rarity": "☆",
-    "image": "https://serebii.net/tcgpocket/firstpartners/19.jpg",
-    "released": "2026-10-29"
-   }
-  ],
-  "tags": [],
-  "upcoming": {
-   "date": "2026-10-29",
-   "source": "https://serebii.net/tcgpocket/firstpartners/",
-   "released": true
-  },
-  "type": "grass",
-  "stage": "basic",
-  "points": 1,
-  "hp": 60,
-  "weakness": "fire",
-  "retreat": 1
- },
- {
-  "id": "sp1-020",
-  "nameEn": "Litten",
-  "nameJa": "ニャビー",
-  "kind": "pokemon",
-  "evolvesFrom": [],
-  "evolvesTo": [
-   "a3-032",
-   "a3b-012"
-  ],
-  "rule": "normal",
-  "groups": [],
-  "attacks": [
-   {
-    "nameEn": "Fire Fang",
-    "textEn": "Your opponent's Active Pokémon is now Burned.",
-    "tags": [],
-    "cost": {
-     "fire": 2,
-     "colorless": 1
-    },
-    "costTotal": 3,
-    "costTyped": 2,
-    "damage": 40,
-    "damageVariable": false,
-    "nameJa": "ほのおのキバ",
-    "textJa": "相手のバトルポケモンをやけどにする。",
-    "jaSource": "official"
-   }
-  ],
-  "prints": [
-   {
-    "id": "sp1-020",
-    "set": "sp1",
-    "setName": "First Partners",
-    "rarity": "☆",
-    "image": "https://serebii.net/tcgpocket/firstpartners/20.jpg",
-    "released": "2026-10-29"
-   }
-  ],
-  "tags": [],
-  "upcoming": {
-   "date": "2026-10-29",
-   "source": "https://serebii.net/tcgpocket/firstpartners/",
-   "released": true
-  },
-  "type": "fire",
-  "stage": "basic",
-  "points": 1,
-  "hp": 60,
-  "weakness": "water",
-  "retreat": 1
- },
- {
-  "id": "sp1-021",
-  "nameEn": "Popplio",
-  "nameJa": "アシマリ",
-  "kind": "pokemon",
-  "evolvesFrom": [],
-  "evolvesTo": [
-   "a3-047",
-   "a3b-023"
-  ],
-  "rule": "normal",
-  "groups": [],
-  "attacks": [
-   {
-    "nameEn": "Disarming Voice",
-    "textEn": "Your opponent's Active Pokémon is now Confused.",
-    "tags": [],
-    "cost": {
-     "water": 1,
-     "colorless": 1
-    },
-    "costTotal": 2,
-    "costTyped": 1,
-    "damage": 30,
-    "damageVariable": false,
-    "nameJa": "チャームボイス",
-    "textJa": "相手のバトルポケモンをこんらんにする。",
-    "jaSource": "official"
-   }
-  ],
-  "prints": [
-   {
-    "id": "sp1-021",
-    "set": "sp1",
-    "setName": "First Partners",
-    "rarity": "☆",
-    "image": "https://serebii.net/tcgpocket/firstpartners/21.jpg",
-    "released": "2026-10-29"
-   }
-  ],
-  "tags": [],
-  "upcoming": {
-   "date": "2026-10-29",
-   "source": "https://serebii.net/tcgpocket/firstpartners/",
-   "released": true
-  },
-  "type": "water",
-  "stage": "basic",
-  "points": 1,
-  "hp": 60,
-  "weakness": "lightning",
-  "retreat": 1
- },
- {
-  "id": "sp1-022",
-  "nameEn": "Grookey",
-  "nameJa": "サルノリ",
-  "kind": "pokemon",
-  "evolvesFrom": [],
-  "evolvesTo": [
-   "b1-026"
-  ],
-  "rule": "normal",
-  "groups": [],
-  "attacks": [
-   {
-    "nameEn": "Branch Poke",
-    "textEn": "",
-    "tags": [],
-    "cost": {
-     "grass": 1,
-     "colorless": 1
-    },
-    "costTotal": 2,
-    "costTyped": 1,
-    "damage": 40,
-    "damageVariable": false,
-    "nameJa": "えだづき",
-    "jaSource": "official"
-   }
-  ],
-  "prints": [
-   {
-    "id": "sp1-022",
-    "set": "sp1",
-    "setName": "First Partners",
-    "rarity": "☆",
-    "image": "https://serebii.net/tcgpocket/firstpartners/22.jpg",
-    "released": "2026-10-29"
-   }
-  ],
-  "tags": [],
-  "upcoming": {
-   "date": "2026-10-29",
-   "source": "https://serebii.net/tcgpocket/firstpartners/",
-   "released": true
-  },
-  "type": "grass",
-  "stage": "basic",
-  "points": 1,
-  "hp": 60,
-  "weakness": "fire",
-  "retreat": 1
- },
- {
-  "id": "sp1-023",
-  "nameEn": "Scorbunny",
-  "nameJa": "ヒバニー",
-  "kind": "pokemon",
-  "evolvesFrom": [],
-  "evolvesTo": [
-   "b2-025",
-   "c1-023"
-  ],
-  "rule": "normal",
-  "groups": [],
-  "attacks": [
-   {
-    "nameEn": "Double Kick",
-    "textEn": "Flip 2 coins. This attack does 40 damage for each heads.",
-    "tags": [],
-    "cost": {
-     "fire": 1,
-     "colorless": 1
-    },
-    "costTotal": 2,
-    "costTyped": 1,
-    "damage": 40,
-    "damageVariable": true,
-    "nameJa": "にどげり",
-    "textJa": "コインを2回投げ、オモテの数×40ダメージ。",
-    "jaSource": "official"
-   }
-  ],
-  "prints": [
-   {
-    "id": "sp1-023",
-    "set": "sp1",
-    "setName": "First Partners",
-    "rarity": "☆",
-    "image": "https://serebii.net/tcgpocket/firstpartners/23.jpg",
-    "released": "2026-10-29"
-   }
-  ],
-  "tags": [],
-  "upcoming": {
-   "date": "2026-10-29",
-   "source": "https://serebii.net/tcgpocket/firstpartners/",
-   "released": true
-  },
-  "type": "fire",
-  "stage": "basic",
-  "points": 1,
-  "hp": 60,
-  "weakness": "water",
-  "retreat": 1
- },
- {
-  "id": "sp1-024",
-  "nameEn": "Sobble",
-  "nameJa": "メッソン",
-  "kind": "pokemon",
-  "evolvesFrom": [],
-  "evolvesTo": [
-   "b3-049"
-  ],
-  "rule": "normal",
-  "groups": [],
-  "attacks": [
-   {
-    "nameEn": "Water Gun",
-    "textEn": "",
-    "tags": [],
-    "cost": {
-     "water": 1,
-     "colorless": 1
-    },
-    "costTotal": 2,
-    "costTyped": 1,
-    "damage": 40,
-    "damageVariable": false,
-    "nameJa": "みずでっぽう",
-    "jaSource": "official"
-   }
-  ],
-  "prints": [
-   {
-    "id": "sp1-024",
-    "set": "sp1",
-    "setName": "First Partners",
-    "rarity": "☆",
-    "image": "https://serebii.net/tcgpocket/firstpartners/24.jpg",
-    "released": "2026-10-29"
-   }
-  ],
-  "tags": [],
-  "upcoming": {
-   "date": "2026-10-29",
-   "source": "https://serebii.net/tcgpocket/firstpartners/",
-   "released": true
-  },
-  "type": "water",
-  "stage": "basic",
-  "points": 1,
-  "hp": 60,
-  "weakness": "lightning",
-  "retreat": 1
- },
- {
-  "id": "sp1-025",
-  "nameEn": "Sprigatito",
-  "nameJa": "ニャオハ",
-  "kind": "pokemon",
-  "evolvesFrom": [],
-  "evolvesTo": [
-   "a2b-006",
-   "pb-069"
-  ],
-  "rule": "normal",
-  "groups": [],
-  "attacks": [
-   {
-    "nameEn": "Leafage",
-    "textEn": "",
-    "tags": [],
-    "cost": {
-     "grass": 1,
-     "colorless": 1
-    },
-    "costTotal": 2,
-    "costTyped": 1,
-    "damage": 40,
-    "damageVariable": false,
-    "nameJa": "このは",
-    "jaSource": "official"
-   }
-  ],
-  "prints": [
-   {
-    "id": "sp1-025",
-    "set": "sp1",
-    "setName": "First Partners",
-    "rarity": "☆",
-    "image": "https://serebii.net/tcgpocket/firstpartners/25.jpg",
-    "released": "2026-10-29"
-   }
-  ],
-  "tags": [],
-  "upcoming": {
-   "date": "2026-10-29",
-   "source": "https://serebii.net/tcgpocket/firstpartners/",
-   "released": true
-  },
-  "type": "grass",
-  "stage": "basic",
-  "points": 1,
-  "hp": 60,
-  "weakness": "fire",
-  "retreat": 1
- },
- {
-  "id": "sp1-026",
-  "nameEn": "Fuecoco",
-  "nameJa": "ホゲータ",
-  "kind": "pokemon",
-  "evolvesFrom": [],
-  "evolvesTo": [
-   "b2a-017"
-  ],
-  "rule": "normal",
-  "groups": [],
-  "attacks": [
-   {
-    "nameEn": "Flamethrower",
-    "nameJa": "かえんほうしゃ",
-    "textEn": "Discard a [R] Energy from this Pokémon.",
-    "tags": [],
-    "cost": {
-     "fire": 1,
-     "colorless": 1
-    },
-    "costTotal": 2,
-    "costTyped": 1,
-    "damage": 50,
-    "damageVariable": false,
-    "textJa": "このポケモンから炎エネルギーを1個トラッシュ。",
-    "jaSource": "official"
-   }
-  ],
-  "prints": [
-   {
-    "id": "sp1-026",
-    "set": "sp1",
-    "setName": "First Partners",
-    "rarity": "☆",
-    "image": "https://serebii.net/tcgpocket/firstpartners/26.jpg",
-    "released": "2026-10-29"
-   }
-  ],
-  "tags": [],
-  "upcoming": {
-   "date": "2026-10-29",
-   "source": "https://serebii.net/tcgpocket/firstpartners/",
-   "released": true
-  },
-  "type": "fire",
-  "stage": "basic",
-  "points": 1,
-  "hp": 70,
-  "weakness": "water",
-  "retreat": 2
- },
- {
-  "id": "sp1-027",
-  "nameEn": "Quaxly",
-  "nameJa": "クワッス",
-  "kind": "pokemon",
-  "evolvesFrom": [],
-  "evolvesTo": [
-   "b2a-023"
-  ],
-  "rule": "normal",
-  "groups": [],
-  "attacks": [
-   {
-    "nameEn": "Wing Attack",
-    "textEn": "",
-    "tags": [],
-    "cost": {
-     "water": 1,
-     "colorless": 1
-    },
-    "costTotal": 2,
-    "costTyped": 1,
-    "damage": 40,
-    "damageVariable": false,
-    "nameJa": "つばさでうつ",
-    "jaSource": "official"
-   }
-  ],
-  "prints": [
-   {
-    "id": "sp1-027",
-    "set": "sp1",
-    "setName": "First Partners",
-    "rarity": "☆",
-    "image": "https://serebii.net/tcgpocket/firstpartners/27.jpg",
-    "released": "2026-10-29"
-   }
-  ],
-  "tags": [],
-  "upcoming": {
-   "date": "2026-10-29",
-   "source": "https://serebii.net/tcgpocket/firstpartners/",
-   "released": true
-  },
-  "type": "water",
-  "stage": "basic",
-  "points": 1,
-  "hp": 60,
-  "weakness": "lightning",
-  "retreat": 1
- },
- {
-  "id": "sp1-028",
-  "nameEn": "Mew",
-  "nameJa": "ミュウ",
-  "kind": "pokemon",
-  "evolvesFrom": [],
-  "evolvesTo": [],
-  "rule": "normal",
-  "groups": [],
-  "attacks": [
-   {
-    "nameEn": "Psychic",
-    "textEn": "This attack does 20 more damage for each Energy attached to your opponent's Active Pokémon.",
-    "tags": [],
-    "cost": {
-     "psychic": 1,
-     "colorless": 1
-    },
-    "costTotal": 2,
-    "costTyped": 1,
-    "damage": 30,
-    "damageVariable": true,
-    "nameJa": "サイコキネシス",
-    "textJa": "相手のバトルポケモンのエネルギーの数×20ダメージ追加。",
-    "jaSource": "official"
-   }
-  ],
-  "prints": [
-   {
-    "id": "sp1-028",
-    "set": "sp1",
-    "setName": "First Partners",
-    "rarity": "☆",
-    "image": "https://serebii.net/tcgpocket/firstpartners/28.jpg",
-    "released": "2026-10-29"
-   },
-   {
-    "id": "sp1-029",
-    "set": "sp1",
-    "setName": "First Partners",
-    "rarity": "☆",
-    "image": "https://serebii.net/tcgpocket/firstpartners/29.jpg",
-    "released": "2026-10-29"
-   },
-   {
-    "id": "sp1-030",
-    "set": "sp1",
-    "setName": "First Partners",
-    "rarity": "☆",
-    "image": "https://serebii.net/tcgpocket/firstpartners/30.jpg",
-    "released": "2026-10-29"
-   }
-  ],
-  "tags": [],
-  "upcoming": {
-   "date": "2026-10-29",
-   "source": "https://serebii.net/tcgpocket/firstpartners/",
-   "released": true
-  },
-  "type": "psychic",
-  "stage": "basic",
-  "points": 1,
-  "hp": 70,
-  "weakness": "darkness",
-  "retreat": 1
  }
 ]

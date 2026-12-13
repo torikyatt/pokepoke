@@ -7,6 +7,7 @@ import { join } from "node:path";
 import sharp from "sharp";
 import { jaImageIndex } from "./lib/game8.ts";
 import { jaImageFile } from "./lib/ja-images.ts";
+import { load as loadYaml } from "js-yaml";
 import { latestSets } from "./lib/latest.ts";
 import { orderedPrints } from "./lib/prints.ts";
 import type { Card } from "./lib/types.ts";
@@ -47,11 +48,16 @@ const g8Print = (() => {
     return file && existsSync(file) ? file : undefined;
   };
 })();
+// 配布イベントのプロモ（data/promo-events.yaml）の絵柄も（「最新のカード」でその絵柄を見せる）
+const eventPrints = new Set(
+  ((loadYaml(readFileSync(join(ROOT, "data/promo-events.yaml"), "utf8")) as { events?: { prints: Record<string, string> }[] })?.events ?? []).flatMap((e) => Object.keys(e.prints)),
+);
 const printIds: string[] = [];
 for (const c of cards) {
-  if (c.upcoming || latest.has(c.prints[0].set)) continue;
+  if (c.upcoming) continue;
+  const oldCard = !latest.has(c.prints[0].set);
   for (const p of c.prints) {
-    if (p.id === c.id || !latest.has(p.set)) continue;
+    if (p.id === c.id || !((oldCard && latest.has(p.set)) || eventPrints.has(p.id))) continue;
     const manual = join(ROOT, "public/cards-ja/manual", `${p.id}.webp`);
     const en = p.prelim ? prelimFile(p) : p.image;
     const file = ja ? (existsSync(manual) ? manual : g8Print(c, p) ?? en) : en;

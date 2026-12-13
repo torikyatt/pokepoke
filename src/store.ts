@@ -260,3 +260,16 @@ try {
 } catch {
   /* noop */
 }
+
+/**
+ * なくなったカードID（元データの名前の誤記が直って、別のカードと1枚にまとまったときなど）を、今のカードIDに置き換える。
+ * alias: 収録ID → それを収録しているカードのID（カードIDと違うものだけ）
+ */
+export function remapCardIds(alias: Map<string, string>, known: Set<string>) {
+  const fix = (id: string) => (known.has(id) ? id : (alias.get(id) ?? id));
+  const decks = useDecks.getState().decks;
+  if (decks.some((d) => d.cards.some((id) => fix(id) !== id)))
+    useDecks.setState({ decks: decks.map((d) => (d.cards.some((id) => fix(id) !== id) ? { ...d, cards: d.cards.map(fix) } : d)) });
+  const fav = useFavorites.getState().ids;
+  if (fav.some((id) => fix(id) !== id)) useFavorites.setState({ ids: [...new Set(fav.map(fix))] });
+}

@@ -56,7 +56,7 @@
   },
   {
    "id": "b4-019",
-   "nameEn": "Teal MaskOgerpon",
+   "nameEn": "Teal Mask Ogerpon",
    "nameJa": "オーガポン（みどりのめん）",
    "reason": "Game8に合う行が無い: ワザ「Ogre’s Whip」"
   },
@@ -83,12 +83,6 @@
    "nameEn": "Oinkologne",
    "nameJa": "パフュートン",
    "reason": "Game8に合う行が無い: ワザ「Sitdown Splash」"
-  },
-  {
-   "id": "b4b-027",
-   "nameEn": "Teal Mask Ogerpon",
-   "nameJa": "オーガポン（みどりのめん）",
-   "reason": "Game8に合う行が無い: ワザ「Ogre’s Whip」"
   },
   {
    "id": "pa-053",
@@ -130,6 +124,150 @@
    "id": "pc-009",
    "nameEn": "Genome Converter Y",
    "reason": "Game8に該当カードが見つからない"
+  },
+  {
+   "id": "sp1-004",
+   "nameEn": "Chikorita",
+   "nameJa": "チコリータ",
+   "reason": "Game8に合う行が無い: ワザ「Razor Leaf」"
+  },
+  {
+   "id": "sp1-005",
+   "nameEn": "Cyndaquil",
+   "nameJa": "ヒノアラシ",
+   "reason": "Game8に合う行が無い: ワザ「Tackle」"
+  },
+  {
+   "id": "sp1-006",
+   "nameEn": "Totodile",
+   "nameJa": "ワニノコ",
+   "reason": "Game8に合う行が無い: ワザ「Bite」"
+  },
+  {
+   "id": "sp1-007",
+   "nameEn": "Treecko",
+   "nameJa": "キモリ",
+   "reason": "Game8に合う行が無い: ワザ「Pound」"
+  },
+  {
+   "id": "sp1-008",
+   "nameEn": "Torchic",
+   "nameJa": "アチャモ",
+   "reason": "Game8に合う行が無い: ワザ「Peck」"
+  },
+  {
+   "id": "sp1-009",
+   "nameEn": "Mudkip",
+   "nameJa": "ミズゴロウ",
+   "reason": "Game8に合う行が無い: ワザ「Mud-Slap」"
+  },
+  {
+   "id": "sp1-010",
+   "nameEn": "Turtwig",
+   "nameJa": "ナエトル",
+   "reason": "Game8に合う行が無い: ワザ「Razor Leaf」"
+  },
+  {
+   "id": "sp1-011",
+   "nameEn": "Chimchar",
+   "nameJa": "ヒコザル",
+   "reason": "Game8に合う行が無い: ワザ「Fury Swipes」"
+  },
+  {
+   "id": "sp1-012",
+   "nameEn": "Piplup",
+   "nameJa": "ポッチャマ",
+   "reason": "Game8に合う行が無い: ワザ「Peck」"
+  },
+  {
+   "id": "sp1-013",
+   "nameEn": "Snivy",
+   "nameJa": "ツタージャ",
+   "reason": "Game8に合う行が無い: ワザ「Vine Whip」"
+  },
+  {
+   "id": "sp1-014",
+   "nameEn": "Tepig",
+   "nameJa": "ポカブ",
+   "reason": "Game8に合う行が無い: ワザ「Ember」"
+  },
+  {
+   "id": "sp1-015",
+   "nameEn": "Oshawott",
+   "nameJa": "ミジュマル",
+   "reason": "Game8に合う行が無い: ワザ「Razor Shell」"
+  },
+  {
+   "id": "sp1-016",
+   "nameEn": "Chespin",
+   "nameJa": "ハリマロン",
+   "reason": "Game8に合う行が無い: ワザ「Pin Missile」"
+  },
+  {
+   "id": "sp1-017",
+   "nameEn": "Fennekin",
+   "nameJa": "フォッコ",
+   "reason": "Game8に合う行が無い: ワザ「Scratch」"
+  },
+  {
+   "id": "sp1-019",
+   "nameEn": "Rowlet",
+   "nameJa": "モクロー",
+   "reason": "Game8に合う行が無い: ワザ「Tackle」"
+  },
+  {
+   "id": "sp1-020",
+   "nameEn": "Litten",
+   "nameJa": "ニャビー",
+   "reason": "Game8に合う行が無い: ワザ「Fire Fang」"
+  },
+  {
+   "id": "sp1-021",
+   "nameEn": "Popplio",
+   "nameJa": "アシマリ",
+   "reason": "Game8に合う行が無い: ワザ「Disarming Voice」"
+  },
+  {
+   "id": "sp1-022",
+   "nameEn": "Grookey",
+   "nameJa": "サルノリ",
+   "reason": "Game8に合う行が無い: ワザ「Branch Poke」"
+  },
+  {
+   "id": "sp1-023",
+   "nameEn": "Scorbunny",
+   "nameJa": "ヒバニー",
+   "reason": "Game8に合う行が無い: ワザ「Double Kick」"
+  },
+  {
+   "id": "sp1-024",
+   "nameEn": "Sobble",
+   "nameJa": "メッソン",
+   "reason": "Game8に合う行が無い: ワザ「Water Gun」"
+  },
+  {
+   "id": "sp1-025",
+   "nameEn": "Sprigatito",
+   "nameJa": "ニャオハ",
+   "reason": "Game8に合う行が無い: ワザ「Leafage」"
+  },
+  {
+   "id": "sp1-026",
+   "nameEn": "Fuecoco",
+   "nameJa": "ホゲータ",
+   "reason": "Game8に合う行が無い: ワザ「Flamethrower」"
+  },
+  {
+   "id": "sp1-027",
+   "nameEn": "Quaxly",
+   "nameJa": "クワッス",
+   "reason": "Game8に合う行が無い: ワザ「Wing Attack」"
+  },
+  {
+   "id": "sp1-028",
+   "nameEn": "Mew",
+   "nameJa": "ミュウ",
+   "reason": "Game8に合う行が無い: ワザ「Psychic」"
   }
  ],
  "ambiguous": [
@@ -165,10 +303,6 @@
   {
    "g8Id": 1614811,
    "title": "コイル(PROMO-A-024/P-A)"
-  },
-  {
-   "g8Id": 1675198,
-   "title": "ニャオハ(PROMO-A-052/P-A)"
   },
   {
    "g8Id": 1808511,

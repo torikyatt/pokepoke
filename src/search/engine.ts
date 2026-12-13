@@ -354,10 +354,18 @@ export function createEngine(data: AppData, opts: EngineOptions = {}) {
       const p = c.prints.find((p) => isNew(p.set) && p.thumb);
       if (p) prints.set(c.id, p.id);
     }
-    // 実装予定のカード（次の新パック）があれば、それだけ
+    // いま配っているプロモ（ウィンターホリデーのイベントなど。data/promo-events.yaml）は、その絵柄で
+    const today = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
+    const events = new Map<string, string>();
+    for (const c of data.cards) {
+      const p = c.prints.find((p) => p.from && p.until && p.from <= today && today <= p.until);
+      if (p) events.set(c.id, p.id !== c.id && p.thumb ? p.id : "");
+    }
+    // 実装予定のカード（次の新パック）があれば、それと、いま配っているプロモだけ
     const upcoming = data.cards.filter((c) => c.upcoming);
-    if (upcoming.length) return { ids: new Set(upcoming.map((c) => c.id)), prints: new Map<string, string>() };
-    return { ids: new Set(data.cards.filter((c) => c.sets.some(isNew)).map((c) => c.id)), prints };
+    if (upcoming.length) return { ids: new Set([...upcoming.map((c) => c.id), ...events.keys()]), prints: new Map([...events].filter(([, p]) => p)) };
+    for (const [id, p] of events) if (p) prints.set(id, p);
+    return { ids: new Set([...data.cards.filter((c) => c.sets.some(isNew)).map((c) => c.id), ...events.keys()]), prints };
   })();
   const LATEST: Cond = { id: "latest", kind: "latest", label: "最新のカード", en: "Newest cards", weight: 1 };
   // パック名（カード名と同じ名前のものは除く）。日本語はひらがなで打っても当たるよう normalize した形で

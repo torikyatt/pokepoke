@@ -11169,7 +11169,8 @@
   "evolvesFrom": [
    "a1a-004",
    "b4a-003",
-   "pa-027"
+   "pa-027",
+   "sp1-013"
   ],
   "evolvesTo": [
    "a1a-006",
@@ -14783,7 +14784,8 @@
   "nameEn": "Grotle",
   "kind": "pokemon",
   "evolvesFrom": [
-   "pa-035"
+   "pa-035",
+   "sp1-010"
   ],
   "evolvesTo": [
    "a2-012"
@@ -15503,7 +15505,8 @@
   "nameEn": "Monferno",
   "kind": "pokemon",
   "evolvesFrom": [
-   "pa-040"
+   "pa-040",
+   "sp1-011"
   ],
   "evolvesTo": [
    "a2-029"
@@ -15905,7 +15908,8 @@
   "evolvesFrom": [
    "pa-034",
    "b2b-018",
-   "b3b-019"
+   "b3b-019",
+   "sp1-012"
   ],
   "evolvesTo": [
    "a2-037",
@@ -25709,7 +25713,8 @@
   "kind": "pokemon",
   "evolvesFrom": [
    "pa-052",
-   "b2a-001"
+   "b2a-001",
+   "sp1-025"
   ],
   "evolvesTo": [
    "a2b-007",
@@ -29522,7 +29527,8 @@
   "evolvesFrom": [
    "a3-009",
    "a3-010",
-   "a3a-003"
+   "a3a-003",
+   "sp1-019"
   ],
   "evolvesTo": [
    "a3-012",
@@ -30630,7 +30636,8 @@
   "evolvesFrom": [
    "a3-030",
    "a3-031",
-   "a3b-011"
+   "a3b-011",
+   "sp1-020"
   ],
   "evolvesTo": [
    "a3-033",
@@ -31373,7 +31380,8 @@
   "evolvesFrom": [
    "a3-045",
    "a3-046",
-   "a3b-022"
+   "a3b-022",
+   "sp1-021"
   ],
   "evolvesTo": [
    "a3-048",
@@ -36766,7 +36774,8 @@
   "evolvesFrom": [
    "a3-009",
    "a3-010",
-   "a3a-003"
+   "a3a-003",
+   "sp1-019"
   ],
   "evolvesTo": [
    "a3-012",
@@ -40390,7 +40399,8 @@
   "evolvesFrom": [
    "a3-030",
    "a3-031",
-   "a3b-011"
+   "a3b-011",
+   "sp1-020"
   ],
   "evolvesTo": [
    "a3-033",
@@ -40910,7 +40920,8 @@
   "evolvesFrom": [
    "a3-045",
    "a3-046",
-   "a3b-022"
+   "a3b-022",
+   "sp1-021"
   ],
   "evolvesTo": [
    "a3-048",
@@ -43584,7 +43595,8 @@
   "nameEn": "Bayleef",
   "kind": "pokemon",
   "evolvesFrom": [
-   "a4-008"
+   "a4-008",
+   "sp1-004"
   ],
   "evolvesTo": [
    "a4-010"
@@ -44595,7 +44607,8 @@
   "kind": "pokemon",
   "evolvesFrom": [
    "a4-027",
-   "b4-024"
+   "b4-024",
+   "sp1-005"
   ],
   "evolvesTo": [
    "a4-029",
@@ -45645,7 +45658,8 @@
   "nameEn": "Croconaw",
   "kind": "pokemon",
   "evolvesFrom": [
-   "a4-046"
+   "a4-046",
+   "sp1-006"
   ],
   "evolvesTo": [
    "a4-048"
@@ -55308,7 +55322,8 @@
   "nameEn": "Thwackey",
   "kind": "pokemon",
   "evolvesFrom": [
-   "b1-025"
+   "b1-025",
+   "sp1-022"
   ],
   "evolvesTo": [
    "b1-027"
@@ -55632,7 +55647,8 @@
   "nameEn": "Combusken",
   "kind": "pokemon",
   "evolvesFrom": [
-   "pb-007"
+   "pb-007",
+   "sp1-008"
   ],
   "evolvesTo": [
    "b1-035",
@@ -68568,7 +68584,8 @@
   "nameEn": "Quilladin",
   "kind": "pokemon",
   "evolvesFrom": [
-   "b2-008"
+   "b2-008",
+   "sp1-016"
   ],
   "evolvesTo": [
    "b2-010"
@@ -69394,7 +69411,8 @@
   "kind": "pokemon",
   "evolvesFrom": [
    "b2-024",
-   "c1-022"
+   "c1-022",
+   "sp1-023"
   ],
   "evolvesTo": [
    "pb-031",
@@ -69788,7 +69806,8 @@
   "kind": "pokemon",
   "evolvesFrom": [
    "b2-033",
-   "pb-026"
+   "pb-026",
+   "sp1-009"
   ],
   "evolvesTo": [
    "b2-035",
@@ -76658,7 +76677,8 @@
   "nameEn": "Crocalor",
   "kind": "pokemon",
   "evolvesFrom": [
-   "b2a-016"
+   "b2a-016",
+   "sp1-026"
   ],
   "evolvesTo": [
    "b2a-018"
@@ -76921,7 +76941,8 @@
   "nameEn": "Quaxwell",
   "kind": "pokemon",
   "evolvesFrom": [
-   "pb-033"
+   "pb-033",
+   "sp1-027"
   ],
   "evolvesTo": [
    "b2a-024"
@@ -81064,7 +81085,8 @@
   "evolvesFrom": [
    "pa-034",
    "b2b-018",
-   "b3b-019"
+   "b3b-019",
+   "sp1-012"
   ],
   "evolvesTo": [
    "a2-037",
@@ -83756,7 +83778,8 @@
   "nameEn": "Grovyle",
   "kind": "pokemon",
   "evolvesFrom": [
-   "pb-061"
+   "pb-061",
+   "sp1-007"
   ],
   "evolvesTo": [
    "b3-007",
@@ -84696,7 +84719,8 @@
   "kind": "pokemon",
   "evolvesFrom": [
    "b3-026",
-   "pb-058"
+   "pb-058",
+   "sp1-014"
   ],
   "evolvesTo": [
    "b3-028"
@@ -85768,7 +85792,8 @@
   "nameEn": "Drizzile",
   "kind": "pokemon",
   "evolvesFrom": [
-   "b3-048"
+   "b3-048",
+   "sp1-024"
   ],
   "evolvesTo": [
    "b3-050"
@@ -98989,7 +99014,7 @@
  },
  {
   "id": "b4-019",
-  "nameEn": "Teal MaskOgerpon",
+  "nameEn": "Teal Mask Ogerpon",
   "kind": "pokemon",
   "evolvesFrom": [],
   "evolvesTo": [],
@@ -99017,6 +99042,24 @@
     "rarity": "◊◊◊",
     "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b4/019.webp",
     "released": "2026-07-30",
+    "builderNr": 1980
+   },
+   {
+    "id": "b4b-027",
+    "set": "b4b",
+    "setName": "Deluxe Pack: Mega",
+    "rarity": "◊◊◊",
+    "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b4b/027.webp",
+    "released": "2026-09-30",
+    "builderNr": 1980
+   },
+   {
+    "id": "b4b-257",
+    "set": "b4b",
+    "setName": "Deluxe Pack: Mega",
+    "rarity": "◊◊◊",
+    "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b4b/257.webp",
+    "released": "2026-09-30",
     "builderNr": 1980
    }
   ],
@@ -99175,7 +99218,7 @@
   "attacks": [
    {
     "nameEn": "Bursting Tail",
-    "textEn": "Discard Fire[R] Energy from this Pokémon. Your opponent's Active Pokémon is now Burned.",
+    "textEn": "Discard a [R] Energy from this Pokémon. Your opponent's Active Pokémon is now Burned.",
     "tags": [],
     "cost": {
      "fire": 2
@@ -99324,7 +99367,8 @@
   "kind": "pokemon",
   "evolvesFrom": [
    "a4-027",
-   "b4-024"
+   "b4-024",
+   "sp1-005"
   ],
   "evolvesTo": [
    "a4-029",
@@ -100308,7 +100352,8 @@
   "nameEn": "Dewott",
   "kind": "pokemon",
   "evolvesFrom": [
-   "b4-042"
+   "b4-042",
+   "sp1-015"
   ],
   "evolvesTo": [
    "b4-044"
@@ -105993,7 +106038,8 @@
   "evolvesFrom": [
    "a1a-004",
    "b4a-003",
-   "pa-027"
+   "pa-027",
+   "sp1-013"
   ],
   "evolvesTo": [
    "a1a-006",
@@ -106297,7 +106343,8 @@
   "nameEn": "Braixen",
   "kind": "pokemon",
   "evolvesFrom": [
-   "pb-093"
+   "pb-093",
+   "sp1-017"
   ],
   "evolvesTo": [
    "b4a-012"
@@ -109068,56 +109115,6 @@
   }
  },
  {
-  "id": "b4b-027",
-  "nameEn": "Teal Mask Ogerpon",
-  "kind": "pokemon",
-  "evolvesFrom": [],
-  "evolvesTo": [],
-  "rule": "normal",
-  "groups": [],
-  "attacks": [
-   {
-    "nameEn": "Ogre’s Whip",
-    "textEn": "This attack does damage to your opponent's Active Pokémon equal to this Pokémon's remaining HP.",
-    "tags": [],
-    "cost": {
-     "grass": 2,
-     "colorless": 1
-    },
-    "costTotal": 3,
-    "costTyped": 2,
-    "damageVariable": false
-   }
-  ],
-  "prints": [
-   {
-    "id": "b4b-027",
-    "set": "b4b",
-    "setName": "Deluxe Pack: Mega",
-    "rarity": "◊◊◊",
-    "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b4b/027.webp",
-    "released": "2026-09-30",
-    "builderNr": 1980
-   },
-   {
-    "id": "b4b-257",
-    "set": "b4b",
-    "setName": "Deluxe Pack: Mega",
-    "rarity": "◊◊◊",
-    "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b4b/257.webp",
-    "released": "2026-09-30",
-    "builderNr": 1980
-   }
-  ],
-  "tags": [],
-  "type": "grass",
-  "stage": "basic",
-  "points": 1,
-  "hp": 90,
-  "weakness": "fire",
-  "retreat": 1
- },
- {
   "id": "c1-001",
   "nameEn": "Bulbasaur",
   "kind": "pokemon",
@@ -109151,6 +109148,15 @@
     "setName": "Dual Fusion",
     "rarity": "◊",
     "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c1/001.webp",
+    "released": "2026-10-29",
+    "builderNr": 2178
+   },
+   {
+    "id": "sp1-001",
+    "set": "sp1",
+    "setName": "First Partners",
+    "rarity": "☆",
+    "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/001.webp",
     "released": "2026-10-29",
     "builderNr": 2178
    }
@@ -109902,6 +109908,15 @@
     "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c1/016.webp",
     "released": "2026-10-29",
     "builderNr": 2193
+   },
+   {
+    "id": "sp1-002",
+    "set": "sp1",
+    "setName": "First Partners",
+    "rarity": "☆",
+    "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/002.webp",
+    "released": "2026-10-29",
+    "builderNr": 2193
    }
   ],
   "tags": [],
@@ -110218,7 +110233,8 @@
   "kind": "pokemon",
   "evolvesFrom": [
    "b2-024",
-   "c1-022"
+   "c1-022",
+   "sp1-023"
   ],
   "evolvesTo": [
    "pb-031",
@@ -110582,6 +110598,15 @@
     "setName": "Dual Fusion",
     "rarity": "◊",
     "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c1/029.webp",
+    "released": "2026-10-29",
+    "builderNr": 2206
+   },
+   {
+    "id": "sp1-003",
+    "set": "sp1",
+    "setName": "First Partners",
+    "rarity": "☆",
+    "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/003.webp",
     "released": "2026-10-29",
     "builderNr": 2206
    }
@@ -111112,6 +111137,15 @@
     "setName": "Dual Fusion",
     "rarity": "◊",
     "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c1/040.webp",
+    "released": "2026-10-29",
+    "builderNr": 2217
+   },
+   {
+    "id": "sp1-018",
+    "set": "sp1",
+    "setName": "First Partners",
+    "rarity": "☆",
+    "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/018.webp",
     "released": "2026-10-29",
     "builderNr": 2217
    }
@@ -116693,7 +116727,7 @@
   "type": "colorless",
   "stage": "basic",
   "points": 1,
-  "hp": 60,
+  "hp": 50,
   "weakness": "fighting",
   "retreat": 1
  },
@@ -126206,7 +126240,8 @@
   "kind": "pokemon",
   "evolvesFrom": [
    "pa-052",
-   "b2a-001"
+   "b2a-001",
+   "sp1-025"
   ],
   "evolvesTo": [
    "a2b-007",
@@ -127918,5 +127953,1079 @@
    "textEn": "Move all [ P ] Energy from 1 of your Benched [ P ] Pokémon to your Mega Mewtwo Y ex in the Active Spot.",
    "tags": []
   }
+ },
+ {
+  "id": "sp1-004",
+  "nameEn": "Chikorita",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [
+   "a4-009"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Razor Leaf",
+    "textEn": "",
+    "tags": [],
+    "cost": {
+     "grass": 1,
+     "colorless": 1
+    },
+    "costTotal": 2,
+    "costTyped": 1,
+    "damage": 40,
+    "damageVariable": false
+   }
+  ],
+  "prints": [
+   {
+    "id": "sp1-004",
+    "set": "sp1",
+    "setName": "First Partners",
+    "rarity": "☆",
+    "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/004.webp",
+    "released": "2026-10-29",
+    "builderNr": 2388
+   }
+  ],
+  "tags": [],
+  "type": "grass",
+  "stage": "basic",
+  "points": 1,
+  "hp": 60,
+  "weakness": "fire",
+  "retreat": 1
+ },
+ {
+  "id": "sp1-005",
+  "nameEn": "Cyndaquil",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [
+   "a4-028",
+   "b4-025"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Tackle",
+    "textEn": "",
+    "tags": [],
+    "cost": {
+     "fire": 1
+    },
+    "costTotal": 1,
+    "costTyped": 1,
+    "damage": 20,
+    "damageVariable": false
+   }
+  ],
+  "prints": [
+   {
+    "id": "sp1-005",
+    "set": "sp1",
+    "setName": "First Partners",
+    "rarity": "☆",
+    "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/005.webp",
+    "released": "2026-10-29",
+    "builderNr": 2389
+   }
+  ],
+  "tags": [],
+  "type": "fire",
+  "stage": "basic",
+  "points": 1,
+  "hp": 60,
+  "weakness": "water",
+  "retreat": 1
+ },
+ {
+  "id": "sp1-006",
+  "nameEn": "Totodile",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [
+   "a4-047"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Bite",
+    "textEn": "",
+    "tags": [],
+    "cost": {
+     "water": 2,
+     "colorless": 1
+    },
+    "costTotal": 3,
+    "costTyped": 2,
+    "damage": 60,
+    "damageVariable": false
+   }
+  ],
+  "prints": [
+   {
+    "id": "sp1-006",
+    "set": "sp1",
+    "setName": "First Partners",
+    "rarity": "☆",
+    "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/006.webp",
+    "released": "2026-10-29",
+    "builderNr": 2390
+   }
+  ],
+  "tags": [],
+  "type": "water",
+  "stage": "basic",
+  "points": 1,
+  "hp": 70,
+  "weakness": "lightning",
+  "retreat": 2
+ },
+ {
+  "id": "sp1-007",
+  "nameEn": "Treecko",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [
+   "b3-006"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Pound",
+    "textEn": "",
+    "tags": [],
+    "cost": {
+     "grass": 1,
+     "colorless": 1
+    },
+    "costTotal": 2,
+    "costTyped": 1,
+    "damage": 40,
+    "damageVariable": false
+   }
+  ],
+  "prints": [
+   {
+    "id": "sp1-007",
+    "set": "sp1",
+    "setName": "First Partners",
+    "rarity": "☆",
+    "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/007.webp",
+    "released": "2026-10-29",
+    "builderNr": 2391
+   }
+  ],
+  "tags": [],
+  "type": "grass",
+  "stage": "basic",
+  "points": 1,
+  "hp": 60,
+  "weakness": "fire",
+  "retreat": 1
+ },
+ {
+  "id": "sp1-008",
+  "nameEn": "Torchic",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [
+   "b1-034"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Peck",
+    "textEn": "",
+    "tags": [],
+    "cost": {
+     "fire": 1,
+     "colorless": 1
+    },
+    "costTotal": 2,
+    "costTyped": 1,
+    "damage": 40,
+    "damageVariable": false
+   }
+  ],
+  "prints": [
+   {
+    "id": "sp1-008",
+    "set": "sp1",
+    "setName": "First Partners",
+    "rarity": "☆",
+    "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/008.webp",
+    "released": "2026-10-29",
+    "builderNr": 2392
+   }
+  ],
+  "tags": [],
+  "type": "fire",
+  "stage": "basic",
+  "points": 1,
+  "hp": 60,
+  "weakness": "water",
+  "retreat": 1
+ },
+ {
+  "id": "sp1-009",
+  "nameEn": "Mudkip",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [
+   "b2-034"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Mud-Slap",
+    "textEn": "",
+    "tags": [],
+    "cost": {
+     "water": 1,
+     "colorless": 1
+    },
+    "costTotal": 2,
+    "costTyped": 1,
+    "damage": 40,
+    "damageVariable": false
+   }
+  ],
+  "prints": [
+   {
+    "id": "sp1-009",
+    "set": "sp1",
+    "setName": "First Partners",
+    "rarity": "☆",
+    "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/009.webp",
+    "released": "2026-10-29",
+    "builderNr": 2393
+   }
+  ],
+  "tags": [],
+  "type": "water",
+  "stage": "basic",
+  "points": 1,
+  "hp": 60,
+  "weakness": "lightning",
+  "retreat": 1
+ },
+ {
+  "id": "sp1-010",
+  "nameEn": "Turtwig",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [
+   "a2-011"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Razor Leaf",
+    "textEn": "",
+    "tags": [],
+    "cost": {
+     "grass": 2,
+     "colorless": 1
+    },
+    "costTotal": 3,
+    "costTyped": 2,
+    "damage": 60,
+    "damageVariable": false
+   }
+  ],
+  "prints": [
+   {
+    "id": "sp1-010",
+    "set": "sp1",
+    "setName": "First Partners",
+    "rarity": "☆",
+    "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/010.webp",
+    "released": "2026-10-29",
+    "builderNr": 2394
+   }
+  ],
+  "tags": [],
+  "type": "grass",
+  "stage": "basic",
+  "points": 1,
+  "hp": 70,
+  "weakness": "fire",
+  "retreat": 2
+ },
+ {
+  "id": "sp1-011",
+  "nameEn": "Chimchar",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [
+   "a2-028"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Fury Swipes",
+    "textEn": "Flip 3 coins. This attack does 10 damage for each heads.",
+    "tags": [],
+    "cost": {
+     "fire": 1
+    },
+    "costTotal": 1,
+    "costTyped": 1,
+    "damage": 10,
+    "damageVariable": true
+   }
+  ],
+  "prints": [
+   {
+    "id": "sp1-011",
+    "set": "sp1",
+    "setName": "First Partners",
+    "rarity": "☆",
+    "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/011.webp",
+    "released": "2026-10-29",
+    "builderNr": 2395
+   }
+  ],
+  "tags": [],
+  "type": "fire",
+  "stage": "basic",
+  "points": 1,
+  "hp": 60,
+  "weakness": "water",
+  "retreat": 1
+ },
+ {
+  "id": "sp1-012",
+  "nameEn": "Piplup",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [
+   "a2-036",
+   "b2b-019"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Peck",
+    "textEn": "",
+    "tags": [],
+    "cost": {
+     "water": 1
+    },
+    "costTotal": 1,
+    "costTyped": 1,
+    "damage": 20,
+    "damageVariable": false
+   }
+  ],
+  "prints": [
+   {
+    "id": "sp1-012",
+    "set": "sp1",
+    "setName": "First Partners",
+    "rarity": "☆",
+    "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/012.webp",
+    "released": "2026-10-29",
+    "builderNr": 2396
+   }
+  ],
+  "tags": [],
+  "type": "water",
+  "stage": "basic",
+  "points": 1,
+  "hp": 60,
+  "weakness": "lightning",
+  "retreat": 1
+ },
+ {
+  "id": "sp1-013",
+  "nameEn": "Snivy",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [
+   "a1a-005",
+   "b4a-004"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Vine Whip",
+    "textEn": "",
+    "tags": [],
+    "cost": {
+     "grass": 1
+    },
+    "costTotal": 1,
+    "costTyped": 1,
+    "damage": 20,
+    "damageVariable": false
+   }
+  ],
+  "prints": [
+   {
+    "id": "sp1-013",
+    "set": "sp1",
+    "setName": "First Partners",
+    "rarity": "☆",
+    "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/013.webp",
+    "released": "2026-10-29",
+    "builderNr": 2397
+   }
+  ],
+  "tags": [],
+  "type": "grass",
+  "stage": "basic",
+  "points": 1,
+  "hp": 60,
+  "weakness": "fire",
+  "retreat": 1
+ },
+ {
+  "id": "sp1-014",
+  "nameEn": "Tepig",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [
+   "b3-027"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Ember",
+    "textEn": "Discard a [R] Energy from this Pokémon.",
+    "tags": [],
+    "cost": {
+     "fire": 1
+    },
+    "costTotal": 1,
+    "costTyped": 1,
+    "damage": 30,
+    "damageVariable": false
+   }
+  ],
+  "prints": [
+   {
+    "id": "sp1-014",
+    "set": "sp1",
+    "setName": "First Partners",
+    "rarity": "☆",
+    "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/014.webp",
+    "released": "2026-10-29",
+    "builderNr": 2398
+   }
+  ],
+  "tags": [],
+  "type": "fire",
+  "stage": "basic",
+  "points": 1,
+  "hp": 70,
+  "weakness": "water",
+  "retreat": 2
+ },
+ {
+  "id": "sp1-015",
+  "nameEn": "Oshawott",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [
+   "b4-043"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Razor Shell",
+    "textEn": "Flip a coin. If heads, this attack does 30 more damage.",
+    "tags": [],
+    "cost": {
+     "water": 1,
+     "colorless": 1
+    },
+    "costTotal": 2,
+    "costTyped": 1,
+    "damage": 20,
+    "damageVariable": true
+   }
+  ],
+  "prints": [
+   {
+    "id": "sp1-015",
+    "set": "sp1",
+    "setName": "First Partners",
+    "rarity": "☆",
+    "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/015.webp",
+    "released": "2026-10-29",
+    "builderNr": 2399
+   }
+  ],
+  "tags": [],
+  "type": "water",
+  "stage": "basic",
+  "points": 1,
+  "hp": 60,
+  "weakness": "lightning",
+  "retreat": 1
+ },
+ {
+  "id": "sp1-016",
+  "nameEn": "Chespin",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [
+   "b2-009"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Pin Missile",
+    "textEn": "Flip 4 coins. This attack does 20 damage for each heads.",
+    "tags": [],
+    "cost": {
+     "grass": 1,
+     "colorless": 1
+    },
+    "costTotal": 2,
+    "costTyped": 1,
+    "damage": 20,
+    "damageVariable": true
+   }
+  ],
+  "prints": [
+   {
+    "id": "sp1-016",
+    "set": "sp1",
+    "setName": "First Partners",
+    "rarity": "☆",
+    "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/016.webp",
+    "released": "2026-10-29",
+    "builderNr": 2400
+   }
+  ],
+  "tags": [],
+  "type": "grass",
+  "stage": "basic",
+  "points": 1,
+  "hp": 60,
+  "weakness": "fire",
+  "retreat": 1
+ },
+ {
+  "id": "sp1-017",
+  "nameEn": "Fennekin",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [
+   "b4a-011"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Scratch",
+    "textEn": "",
+    "tags": [],
+    "cost": {
+     "fire": 1
+    },
+    "costTotal": 1,
+    "costTyped": 1,
+    "damage": 20,
+    "damageVariable": false
+   }
+  ],
+  "prints": [
+   {
+    "id": "sp1-017",
+    "set": "sp1",
+    "setName": "First Partners",
+    "rarity": "☆",
+    "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/017.webp",
+    "released": "2026-10-29",
+    "builderNr": 2306
+   }
+  ],
+  "tags": [],
+  "type": "fire",
+  "stage": "basic",
+  "points": 1,
+  "hp": 60,
+  "weakness": "water",
+  "retreat": 1
+ },
+ {
+  "id": "sp1-019",
+  "nameEn": "Rowlet",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [
+   "a3-011",
+   "a3a-004"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Tackle",
+    "textEn": "",
+    "tags": [],
+    "cost": {
+     "grass": 1,
+     "colorless": 1
+    },
+    "costTotal": 2,
+    "costTyped": 1,
+    "damage": 40,
+    "damageVariable": false
+   }
+  ],
+  "prints": [
+   {
+    "id": "sp1-019",
+    "set": "sp1",
+    "setName": "First Partners",
+    "rarity": "☆",
+    "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/019.webp",
+    "released": "2026-10-29",
+    "builderNr": 2401
+   }
+  ],
+  "tags": [],
+  "type": "grass",
+  "stage": "basic",
+  "points": 1,
+  "hp": 60,
+  "weakness": "fire",
+  "retreat": 1
+ },
+ {
+  "id": "sp1-020",
+  "nameEn": "Litten",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [
+   "a3-032",
+   "a3b-012"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Fire Fang",
+    "textEn": "Your opponent's Active Pokémon is now Burned.",
+    "tags": [],
+    "cost": {
+     "fire": 2,
+     "colorless": 1
+    },
+    "costTotal": 3,
+    "costTyped": 2,
+    "damage": 40,
+    "damageVariable": false
+   }
+  ],
+  "prints": [
+   {
+    "id": "sp1-020",
+    "set": "sp1",
+    "setName": "First Partners",
+    "rarity": "☆",
+    "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/020.webp",
+    "released": "2026-10-29",
+    "builderNr": 2402
+   }
+  ],
+  "tags": [],
+  "type": "fire",
+  "stage": "basic",
+  "points": 1,
+  "hp": 60,
+  "weakness": "water",
+  "retreat": 1
+ },
+ {
+  "id": "sp1-021",
+  "nameEn": "Popplio",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [
+   "a3-047",
+   "a3b-023"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Disarming Voice",
+    "textEn": "Your opponent's Active Pokémon is now Confused.",
+    "tags": [],
+    "cost": {
+     "water": 1,
+     "colorless": 1
+    },
+    "costTotal": 2,
+    "costTyped": 1,
+    "damage": 30,
+    "damageVariable": false
+   }
+  ],
+  "prints": [
+   {
+    "id": "sp1-021",
+    "set": "sp1",
+    "setName": "First Partners",
+    "rarity": "☆",
+    "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/021.webp",
+    "released": "2026-10-29",
+    "builderNr": 2403
+   }
+  ],
+  "tags": [],
+  "type": "water",
+  "stage": "basic",
+  "points": 1,
+  "hp": 60,
+  "weakness": "lightning",
+  "retreat": 1
+ },
+ {
+  "id": "sp1-022",
+  "nameEn": "Grookey",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [
+   "b1-026"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Branch Poke",
+    "textEn": "",
+    "tags": [],
+    "cost": {
+     "grass": 1,
+     "colorless": 1
+    },
+    "costTotal": 2,
+    "costTyped": 1,
+    "damage": 40,
+    "damageVariable": false
+   }
+  ],
+  "prints": [
+   {
+    "id": "sp1-022",
+    "set": "sp1",
+    "setName": "First Partners",
+    "rarity": "☆",
+    "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/022.webp",
+    "released": "2026-10-29",
+    "builderNr": 2404
+   }
+  ],
+  "tags": [],
+  "type": "grass",
+  "stage": "basic",
+  "points": 1,
+  "hp": 60,
+  "weakness": "fire",
+  "retreat": 1
+ },
+ {
+  "id": "sp1-023",
+  "nameEn": "Scorbunny",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [
+   "b2-025",
+   "c1-023"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Double Kick",
+    "textEn": "Flip 2 coins. This attack does 40 damage for each heads.",
+    "tags": [],
+    "cost": {
+     "fire": 1,
+     "colorless": 1
+    },
+    "costTotal": 2,
+    "costTyped": 1,
+    "damage": 40,
+    "damageVariable": true
+   }
+  ],
+  "prints": [
+   {
+    "id": "sp1-023",
+    "set": "sp1",
+    "setName": "First Partners",
+    "rarity": "☆",
+    "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/023.webp",
+    "released": "2026-10-29",
+    "builderNr": 2405
+   }
+  ],
+  "tags": [],
+  "type": "fire",
+  "stage": "basic",
+  "points": 1,
+  "hp": 60,
+  "weakness": "water",
+  "retreat": 1
+ },
+ {
+  "id": "sp1-024",
+  "nameEn": "Sobble",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [
+   "b3-049"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Water Gun",
+    "textEn": "",
+    "tags": [],
+    "cost": {
+     "water": 1,
+     "colorless": 1
+    },
+    "costTotal": 2,
+    "costTyped": 1,
+    "damage": 40,
+    "damageVariable": false
+   }
+  ],
+  "prints": [
+   {
+    "id": "sp1-024",
+    "set": "sp1",
+    "setName": "First Partners",
+    "rarity": "☆",
+    "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/024.webp",
+    "released": "2026-10-29",
+    "builderNr": 2406
+   }
+  ],
+  "tags": [],
+  "type": "water",
+  "stage": "basic",
+  "points": 1,
+  "hp": 60,
+  "weakness": "lightning",
+  "retreat": 1
+ },
+ {
+  "id": "sp1-025",
+  "nameEn": "Sprigatito",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [
+   "a2b-006",
+   "pb-069"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Leafage",
+    "textEn": "",
+    "tags": [],
+    "cost": {
+     "grass": 1,
+     "colorless": 1
+    },
+    "costTotal": 2,
+    "costTyped": 1,
+    "damage": 40,
+    "damageVariable": false
+   }
+  ],
+  "prints": [
+   {
+    "id": "sp1-025",
+    "set": "sp1",
+    "setName": "First Partners",
+    "rarity": "☆",
+    "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/025.webp",
+    "released": "2026-10-29",
+    "builderNr": 2407
+   }
+  ],
+  "tags": [],
+  "type": "grass",
+  "stage": "basic",
+  "points": 1,
+  "hp": 60,
+  "weakness": "fire",
+  "retreat": 1
+ },
+ {
+  "id": "sp1-026",
+  "nameEn": "Fuecoco",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [
+   "b2a-017"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Flamethrower",
+    "textEn": "Discard a [R] Energy from this Pokémon.",
+    "tags": [],
+    "cost": {
+     "fire": 1,
+     "colorless": 1
+    },
+    "costTotal": 2,
+    "costTyped": 1,
+    "damage": 50,
+    "damageVariable": false
+   }
+  ],
+  "prints": [
+   {
+    "id": "sp1-026",
+    "set": "sp1",
+    "setName": "First Partners",
+    "rarity": "☆",
+    "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/026.webp",
+    "released": "2026-10-29",
+    "builderNr": 2408
+   }
+  ],
+  "tags": [],
+  "type": "fire",
+  "stage": "basic",
+  "points": 1,
+  "hp": 70,
+  "weakness": "water",
+  "retreat": 2
+ },
+ {
+  "id": "sp1-027",
+  "nameEn": "Quaxly",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [
+   "b2a-023"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Wing Attack",
+    "textEn": "",
+    "tags": [],
+    "cost": {
+     "water": 1,
+     "colorless": 1
+    },
+    "costTotal": 2,
+    "costTyped": 1,
+    "damage": 40,
+    "damageVariable": false
+   }
+  ],
+  "prints": [
+   {
+    "id": "sp1-027",
+    "set": "sp1",
+    "setName": "First Partners",
+    "rarity": "☆",
+    "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/027.webp",
+    "released": "2026-10-29",
+    "builderNr": 2409
+   }
+  ],
+  "tags": [],
+  "type": "water",
+  "stage": "basic",
+  "points": 1,
+  "hp": 60,
+  "weakness": "lightning",
+  "retreat": 1
+ },
+ {
+  "id": "sp1-028",
+  "nameEn": "Mew",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Psychic",
+    "textEn": "This attack does 20 more damage for each Energy attached to your opponent's Active Pokémon.",
+    "tags": [],
+    "cost": {
+     "psychic": 1,
+     "colorless": 1
+    },
+    "costTotal": 2,
+    "costTyped": 1,
+    "damage": 30,
+    "damageVariable": true
+   }
+  ],
+  "prints": [
+   {
+    "id": "sp1-028",
+    "set": "sp1",
+    "setName": "First Partners",
+    "rarity": "???",
+    "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/028.webp",
+    "released": "2026-10-29",
+    "builderNr": 2410
+   },
+   {
+    "id": "sp1-029",
+    "set": "sp1",
+    "setName": "First Partners",
+    "rarity": "???",
+    "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/029.webp",
+    "released": "2026-10-29",
+    "builderNr": 2410
+   },
+   {
+    "id": "sp1-030",
+    "set": "sp1",
+    "setName": "First Partners",
+    "rarity": "???",
+    "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/030.webp",
+    "released": "2026-10-29",
+    "builderNr": 2410
+   }
+  ],
+  "tags": [],
+  "type": "psychic",
+  "stage": "basic",
+  "points": 1,
+  "hp": 70,
+  "weakness": "darkness",
+  "retreat": 1
  }
 ]

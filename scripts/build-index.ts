@@ -125,9 +125,20 @@ function fileVer(...files: string[]): string {
 }
 const versioned = (file: string) => `${file}?v=${fileVer(file)}`;
 
+// プロモの配布イベント（data/promo-events.yaml）: Game8 に無い入手方法と、配布している期間
+interface PromoEvent { nameJa: string; nameEn: string; from: string; until: string; prints: Record<string, string> }
+const promoEvents = ((loadYaml(readFileSync(join(ROOT, "data/promo-events.yaml"), "utf8")) as { events?: PromoEvent[] })?.events ?? []);
+const promoOf = new Map(promoEvents.flatMap((e) => Object.entries(e.prints).map(([id, how]) => [id, { e, how }] as const)));
+
 /** 絵柄ごとのサムネイル（基本の絵柄でない、最新のパックの再録の絵柄。scripts/thumbs.ts が作る）があれば印を付ける */
 function printOf(c: Card, p: Card["prints"][number]): AppPrint {
   const out = printOfInner(c, p);
+  const ev = promoOf.get(p.id);
+  if (ev) {
+    if (!out.how) out.how = ev.how;
+    out.from = String(ev.e.from);
+    out.until = String(ev.e.until);
+  }
   if (p.id !== c.id && existsSync(join(ROOT, "public/thumbs", `${p.id}.webp`))) {
     out.thumb = true;
     if (existsSync(join(ROOT, "public/thumbs-ja", `${p.id}.webp`))) out.jaThumb = true;

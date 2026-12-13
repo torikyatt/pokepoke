@@ -700,11 +700,26 @@ describe("最新のカード", () => {
   // 実装予定のカードを除いたデータ（全部実装されたあと）での「最新のカード」
   const released = { ...data, cards: data.cards.filter((c) => !c.upcoming) };
   const e2 = createEngine(released, {});
-  it("実装予定のカード（次の新パック）があるあいだは、それだけ", () => {
+  it("実装予定のカード（次の新パック）があるあいだは、それと、いま配っているプロモだけ", () => {
     const up = data.cards.filter((c) => c.upcoming);
     if (!up.length) return;
-    expect(new Set(engine.search("最新のカード", 9999).map((h) => h.card.id))).toEqual(new Set(up.map((c) => c.id)));
+    const today = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
+    const ev = data.cards.filter((c) => c.prints.some((p) => p.from && p.until && p.from <= today && today <= p.until));
+    expect(new Set(engine.search("最新のカード", 9999).map((h) => h.card.id))).toEqual(new Set([...up, ...ev].map((c) => c.id)));
     expect(engine.explain("最新のカード").conds.map((c) => c.label)).toEqual(["最新のカード"]);
+  });
+  it("配布イベントのプロモ（ウィンターホリデーなど）は、その期間だけ、その絵柄で最後に出る", () => {
+    const deli = data.cards.find((c) => c.prints.some((p) => p.id === "pc-012"))!;
+    const p = deli.prints.find((p) => p.id === "pc-012")!;
+    expect(p.how).toMatch(/ウィンターホリデー/);
+    expect([p.from, p.until]).toEqual(["2026-11-26", "2026-12-26"]);
+    expect(p.imageJa).toMatch(/^cards-ja\/manual\/pc-012\.webp\?v=/);
+    const today = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
+    const hits = engine.search("最新のカード", 9999);
+    const i = hits.findIndex((h) => h.card.id === deli.id);
+    if (today < p.from! || today > p.until!) return; // 期間外（テストを動かした日による）
+    expect(hits[i].print).toBe("pc-012");
+    expect(hits.slice(i).every((h) => !h.card.upcoming)).toBe(true);
   });
   it("実装予定が無ければ、いちばん新しいパックと、それ以降に出たスペシャルパック、いちばん新しいプロモ", () => {
     const setDate = new Map(released.sets.map((s) => [s.code, s.released]));
@@ -829,11 +844,12 @@ describe("検索ログから（11月）", () => {
 });
 
 describe("銀海の伝説（実装予定）", () => {
-  it("「最新のカード」は実装予定のカードだけ、番号未定の仮ID", () => {
+  it("「最新のカード」は実装予定のカード（と、いま配っているプロモ）、番号未定の仮ID", () => {
     const hits = engine.search("最新のカード", 9999);
     const up = data.cards.filter((c) => c.id.startsWith("c2-"));
     expect(up.length).toBe(21);
-    expect(hits.length).toBe(up.length);
+    expect(hits.filter((h) => h.card.upcoming).length).toBe(up.length);
+    expect(hits.filter((h) => !h.card.upcoming).every((h) => h.print || h.card.prints.some((p) => p.from))).toBe(true);
     expect(engine.explain("銀海の伝説").conds.map((c) => c.id)).toEqual(["set:c2"]);
     expect(engine.search("ルギアex", 50).some((h) => h.card.id === "c2-x01")).toBe(true);
   });
