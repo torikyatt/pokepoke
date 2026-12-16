@@ -139684,7 +139684,7 @@
     "damageVariable": true,
     "nameJa": "アクアバースト",
     "textJa": "このポケモンの水エネルギーの数×30ダメージ。",
-    "jaSource": "machine"
+    "jaSource": "official"
    }
   ],
   "prints": [
@@ -139799,7 +139799,7 @@
     "damageVariable": false,
     "nameJa": "ギャラクシーナックル",
     "textJa": "このポケモンにも20ダメージ。",
-    "jaSource": "machine"
+    "jaSource": "official"
    }
   ],
   "prints": [
@@ -141367,9 +141367,9 @@
     "costTotal": 1,
     "costTyped": 0,
     "damageVariable": false,
-    "nameJa": "ダブルドロー",
-    "textJa": "おたがいのプレイヤーは、それぞれ自分の山札を1枚引く。",
-    "jaSource": "machine"
+    "nameJa": "どっちもドロー",
+    "textJa": "おたがいのプレイヤーは、それぞれ山札を1枚引く。",
+    "jaSource": "official"
    }
   ],
   "prints": [
@@ -143371,7 +143371,7 @@
    "textEn": "Attach 2 [W] Energy from your discard pile to your Active Lugia ex.",
    "tags": [],
    "textJa": "自分のトラッシュから水エネルギーを2個、バトル場の「ルギアex」につける。",
-   "jaSource": "machine"
+   "jaSource": "official"
   }
  },
  {
@@ -143560,8 +143560,8 @@
   "text": {
    "textEn": "Prevent all damage done to Benched Pokémon (both yours and your opponent's) by the opponent's attacks and Abilities.",
    "tags": [],
-   "textJa": "おたがいのベンチポケモンは、相手のワザや特性のダメージを受けない。",
-   "jaSource": "machine"
+   "textJa": "おたがいのベンチポケモン全員は、相手のワザや特性のダメージを受けない。",
+   "jaSource": "official"
   }
  }
 ]
