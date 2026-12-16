@@ -11,4 +11,7 @@ export function orderedPrints<T extends P>(prints: T[]): T[] {
   );
 }
 
+/** 同じ格のレアリティか（◇どうし、☆どうし…）。アートレアの絵を基本の絵柄の代わりに使わないため */
+export const sameRank = (a: string, b: string) => (RANK[a] ?? 9) === (RANK[b] ?? 9);
+
 export const basePrint = <T extends P>(prints: T[]): T => orderedPrints(prints)[0];

@@ -93,7 +93,9 @@ const baseRarity = (c: AppCard) => {
 };
 
 const collator = { ja: new Intl.Collator("ja"), en: new Intl.Collator("en") };
-export function sortHits<T extends { card: AppCard; score: number }>(list: T[], key: SortKey, desc: boolean, usage: Record<string, number> = {}, lang: "ja" | "en" = "ja"): T[] {
+export function sortHits<T extends { card: AppCard; score: number; print?: string }>(list: T[], key: SortKey, desc: boolean, usage: Record<string, number> = {}, lang: "ja" | "en" = "ja"): T[] {
+  // 別の絵柄で見せるもの（「最新のカード」の再録）は、その絵柄の並び
+  const ord = (h: T) => (h.print ? h.card.prints.find((p) => p.id === h.print)?.order : undefined) ?? h.card.order;
   const val = (h: T): number | string => {
     const c = h.card;
     switch (key) {
@@ -106,14 +108,14 @@ export function sortHits<T extends { card: AppCard; score: number }>(list: T[], 
       case "rarity": return baseRarity(c);
       case "new": return c.released;
       case "name": return lang === "en" ? c.nameEn : c.nameJa;
-      default: return c.order;
+      default: return ord(h);
     }
   };
   const sign = desc ? -1 : 1;
   return [...list].sort((a, b) => {
     const x = val(a), y = val(b);
     const d = typeof x === "string" ? collator[lang].compare(x, y as string) : x - (y as number);
-    return d * sign || a.card.order - b.card.order || a.card.id.localeCompare(b.card.id, "en", { numeric: true });
+    return d * sign || ord(a) - ord(b) || (a.print ?? a.card.id).localeCompare(b.print ?? b.card.id, "en", { numeric: true });
   });
 }
 

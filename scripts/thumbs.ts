@@ -8,7 +8,7 @@ import sharp from "sharp";
 import { jaImageIndex } from "./lib/game8.ts";
 import { jaImageFile } from "./lib/ja-images.ts";
 import { latestSets } from "./lib/latest.ts";
-import { orderedPrints } from "./lib/prints.ts";
+import { orderedPrints, sameRank } from "./lib/prints.ts";
 import type { Card } from "./lib/types.ts";
 
 const ROOT = join(import.meta.dirname, "..");
@@ -63,9 +63,9 @@ for (const c of cards) {
   }
 }
 for (const c of cards) {
-  // 先行公開のカードは、先行公開の画像から作る。日本語は、日本語の画像がある絵柄（基本の絵柄に無ければ絵違い）から
+  // 先行公開のカードは、先行公開の画像から作る。日本語は、日本語の画像がある絵柄（基本の絵柄に無ければ、同じ格のレアリティの絵柄。アートレアなどは使わない）から
   if (c.upcoming) {
-    const file = prelimFile(ja ? (c.prints.find(hasJaImage) ?? c.prints[0]) : c.prints[0]);
+    const file = prelimFile(ja ? (c.prints.find((p) => sameRank(p.rarity, c.prints[0].rarity) && hasJaImage(p)) ?? c.prints[0]) : c.prints[0]);
     if (file) src.set(c.id, [file]);
     continue;
   }

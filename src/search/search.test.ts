@@ -6,6 +6,7 @@ import { describe, expect, it } from "vitest";
 import { createEngine, effectsOf, enKey } from "./engine.ts";
 import { createSynergy } from "../synergy.ts";
 import { normalize } from "./normalize.ts";
+import { sortHits } from "../pool.ts";
 import type { AppData } from "../types.ts";
 import { EXAMPLES_EN, EXAMPLES_JA, pickExamples } from "../examples.ts";
 
@@ -866,6 +867,19 @@ describe("銀海の伝説（実装済み・元データにはまだ無い）", (
     const c2 = fennekin.prints.find((p) => p.id === "c2-012")!;
     expect(fennekin.imageJa?.split("?")[0]).toBe(c2.imageJa?.split("?")[0]);
     expect(fennekin.imageJa).not.toMatch(/sp1-017/);
+  });
+  it("最新のカード（図鑑順）で、フォッコは銀海の伝説の収録番号（012）の位置", () => {
+    const hits = sortHits(engine.search("最新のカード", 9999), "order", false);
+    const i = hits.findIndex((h) => h.card.id === "sp1-017");
+    expect(hits[i - 1].card.id).toBe("c2-011");
+    expect(hits[i + 1].card.id).toBe("c2-013");
+  });
+  it("基本の絵柄に日本語の画像が無くても、アートレアの日本語画像は使わない（キレイハナ・ドラパルト）", () => {
+    for (const [id, alt] of [["c2-003", "c2-089"], ["c2-075", "c2-097"]]) {
+      const c = data.cards.find((c) => c.id === id)!;
+      expect(c.imageJa).not.toContain(alt);
+      expect(c.imageJa?.split("?")[0]).toBe(c.prints[0].imageJa?.split("?")[0]);
+    }
   });
   it("先行公開の日本語（公式の発表画像）を引き継ぐ", () => {
     const lugia = data.cards.find((c) => c.id === "c2-079")!;

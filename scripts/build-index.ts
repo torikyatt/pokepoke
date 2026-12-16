@@ -6,7 +6,7 @@ import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 
 import { basename, join } from "node:path";
 import { load as loadYaml } from "js-yaml";
 import { jaImageIndex } from "./lib/game8.ts";
-import { basePrint, orderedPrints } from "./lib/prints.ts";
+import { basePrint, orderedPrints, sameRank } from "./lib/prints.ts";
 import { requireInfoOf, selectorOf } from "./lib/targets.ts";
 import { loadTaxonomy } from "./lib/taxonomy.ts";
 import { createReader, hasKanji } from "./lib/reading.ts";
@@ -130,6 +130,9 @@ interface PromoEvent { nameJa: string; nameEn: string; from: string; until: stri
 const promoEvents = ((loadYaml(readFileSync(join(ROOT, "data/promo-events.yaml"), "utf8")) as { events?: PromoEvent[] })?.events ?? []);
 const promoOf = new Map(promoEvents.flatMap((e) => Object.entries(e.prints).map(([id, how]) => [id, { e, how }] as const)));
 
+/** 並び（アプリのデッキ編集画面の番号）。まだ番号が無い先行公開の絵柄は、元データのカードの後ろに収録番号順 */
+const printOrder = (c: Card, p: Card["prints"][number]) => p.builderNr ?? (c.upcoming || p.prelim ? 90000 + Number(p.id.split("-").pop()) : 99999);
+
 /** 絵柄ごとのサムネイル（基本の絵柄でない、最新のパックの再録の絵柄。scripts/thumbs.ts が作る）があれば印を付ける */
 function printOf(c: Card, p: Card["prints"][number]): AppPrint {
   const out = printOfInner(c, p);
@@ -143,6 +146,7 @@ function printOf(c: Card, p: Card["prints"][number]): AppPrint {
     out.thumb = true;
     if (existsSync(join(ROOT, "public/thumbs-ja", `${p.id}.webp`))) out.jaThumb = true;
     out.tv = fileVer(`thumbs/${p.id}.webp`, `thumbs-ja/${p.id}.webp`);
+    out.order = printOrder(c, p); // 「最新のカード」でその絵柄の収録番号の位置に並べる
   }
   return out;
 }
@@ -287,7 +291,7 @@ const out: AppCard[] = cards.map((c) => {
     ...(jaImageOf(c) ? { imageJa: jaImageOf(c)!.startsWith("/") ? versioned(`cards-ja/manual/${basename(jaImageOf(c)!)}`) : jaLocal(jaImageOf(c)!) } : {}),
     ...(existsSync(join(ROOT, "public/thumbs-ja", `${c.id}.webp`)) ? { jaThumb: true as const } : {}),
     tv: fileVer(`thumbs/${c.id}.webp`, `thumbs-ja/${c.id}.webp`),
-    order: Math.min(...c.prints.map((p) => p.builderNr ?? 99999)),
+    order: Math.min(...c.prints.map((p) => printOrder(c, p))),
     released: c.prints.map((p) => p.released ?? "9999").sort()[0],
     rarities: [...new Set(c.prints.map((p) => p.rarity))],
     sets: [...new Set(c.prints.map((p) => p.set))],
@@ -309,8 +313,8 @@ const out: AppCard[] = cards.map((c) => {
       const { released: _, ...u } = c.upcoming;
       card.upcoming = u;
     }
-    // 日本語の画像は、日本語の画像がある絵柄（基本の絵柄に無ければ絵違い）から
-    const jaPrint = c.prints.find((p) => existsSync(join(ROOT, "public/cards-ja/manual", `${p.id}.webp`)) || (!!p.image && !/serebii\.net/.test(p.image)));
+    // 日本語の画像は、日本語の画像がある絵柄（基本の絵柄に無ければ、同じ格のレアリティの絵柄。アートレアなどの絵違いは使わない）から
+    const jaPrint = c.prints.find((p) => sameRank(p.rarity, c.prints[0].rarity) && (existsSync(join(ROOT, "public/cards-ja/manual", `${p.id}.webp`)) || (!!p.image && !/serebii\.net/.test(p.image))));
     card.imageJa = (jaPrint && card.prints.find((p) => p.id === jaPrint.id)?.imageJa) || card.prints[0].imageJa!;
     card.image = card.prints[0].imageEn ?? card.imageJa;
   }

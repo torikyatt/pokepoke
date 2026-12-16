@@ -40,6 +40,7 @@ export interface AppPrint {
   how?: string; // パック以外の入手方法（プロモなど）
   from?: string; // 配布イベントの期間（日本時間の日付。data/promo-events.yaml）。そのあいだは「最新のカード」にも出す
   until?: string;
+  order?: number; // 絵柄ごとのサムネイルがある絵柄の並び（「最新のカード」でその絵柄で見せるとき）
   imageJa?: string; // この絵柄の日本語画像（Game8）
   imageEn?: string; // 英語画像をまだ自前で置いていないときだけ、元の URL。置いてあれば cards-en/<id>.webp
   thumb?: true; // この絵柄のサムネイルがある（thumbs/<収録ID>.webp。日本語は thumbs-ja/ にあれば）。再録の新しい絵柄
