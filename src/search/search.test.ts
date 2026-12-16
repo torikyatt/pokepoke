@@ -704,11 +704,11 @@ describe("最新のカード", () => {
     const up = data.cards.filter((c) => c.upcoming);
     if (!up.length) return;
     const today = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
-    const ev = data.cards.filter((c) => c.prints.some((p) => p.from && p.until && p.from <= today && today <= p.until));
+    const ev = data.cards.filter((c) => c.prints.some((p) => p.id === c.id && p.from && p.until && p.from <= today && today <= p.until));
     expect(new Set(engine.search("最新のカード", 9999).map((h) => h.card.id))).toEqual(new Set([...up, ...ev].map((c) => c.id)));
     expect(engine.explain("最新のカード").conds.map((c) => c.label)).toEqual(["最新のカード"]);
   });
-  it("配布イベントのプロモ（ウィンターホリデーなど）は、その期間だけ、その絵柄で最後に出る", () => {
+  it("配布イベントのプロモ（ウィンターホリデーなど）でも、前からあるカードの絵違いは出さない", () => {
     const deli = data.cards.find((c) => c.prints.some((p) => p.id === "pc-012"))!;
     const p = deli.prints.find((p) => p.id === "pc-012")!;
     expect(p.how).toMatch(/ウィンターホリデー/);
@@ -716,33 +716,32 @@ describe("最新のカード", () => {
     expect(p.imageJa).toMatch(/^cards-ja\/manual\/pc-012\.webp\?v=/);
     const today = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
     const hits = engine.search("最新のカード", 9999);
-    const i = hits.findIndex((h) => h.card.id === deli.id);
-    if (today < p.from! || today > p.until!) return; // 期間外（テストを動かした日による）
-    expect(hits[i].print).toBe("pc-012");
-    expect(hits.slice(i).every((h) => !h.card.upcoming)).toBe(true);
+    expect(hits.some((h) => h.card.id === deli.id)).toBe(false);
+    expect(hits.some((h) => h.print?.startsWith("pc-"))).toBe(false);
   });
   const today = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
-  const active = (c: (typeof data.cards)[number]) => c.prints.some((p) => p.from && p.until && p.from <= today && today <= p.until);
+  const active = (c: (typeof data.cards)[number]) => c.prints.some((p) => p.id === c.id && p.from && p.until && p.from <= today && today <= p.until);
   it("実装予定が無ければ、いちばん新しいパックと、それ以降に出たスペシャルパック、いま配っているプロモだけ（前からあるプロモは入れない）", () => {
     const setDate = new Map(released.sets.map((s) => [s.code, s.released]));
     const big = released.sets.filter((s) => !/^p/.test(s.code) && s.released && released.cards.filter((c) => c.sets.includes(s.code)).length >= 50);
     const from = big.map((s) => s.released).sort().pop()!;
-    const expected = released.cards.filter((c) => c.sets.some((code) => !/^p[a-z]$/.test(code) && (setDate.get(code) || "0") >= from) || active(c));
+    const isNew = (code: string) => !/^p[a-z]$/.test(code) && (setDate.get(code) || "0") >= from;
+    // 新しいパックのカードと、新しいパックにふつうのレアリティ（◇）で再録された前からあるカード
+    const expected = released.cards.filter((c) => isNew(c.id.slice(0, c.id.lastIndexOf("-"))) || c.prints.some((p) => isNew(p.set) && /^◊+$/.test(p.rarity)) || active(c));
     const hits = e2.search("最新のカード", 9999);
     expect(new Set(hits.map((h) => h.card.id))).toEqual(new Set(expected.map((c) => c.id)));
     const older = big.filter((s) => s.released < from).pop()!;
     expect(hits.some((h) => h.card.sets.length === 1 && h.card.sets[0] === older.code)).toBe(false);
     expect(hits.some((h) => h.card.id === "pc-002")).toBe(false); // メガミュウツーYex（前からあるプロモC）
   });
-  it("新しい絵柄だけ追加された前からあるカードは、その絵柄で、いちばん後ろ", () => {
+  it("絵違いが増えただけの前からあるカード（ホエルオーexなど）は出さない。◇で再録されたもの（フォッコ）は新しい絵柄で、新しいカードと一緒に", () => {
     const hits = e2.search("最新のカード", 9999);
-    const wailord = hits.find((h) => h.card.id === "b4-037")!; // ホエルオーex（銀海の伝説で新しい絵柄）
-    expect(wailord.print).toBe("c2-128");
-    const first = hits.findIndex((h) => h.print);
-    expect(first).toBeGreaterThan(0);
-    expect(hits.slice(first).every((h) => h.print || !h.card.prints.some((p) => p.thumb))).toBe(true);
+    for (const id of ["b4-037", "b4-055", "c1-005"]) expect(hits.some((h) => h.card.id === id)).toBe(false);
+    const i = hits.findIndex((h) => h.card.id === "sp1-017");
+    expect(hits[i].print).toBe("c2-012");
+    expect(hits.slice(0, i + 1).every((h) => h.card.id === "sp1-017" || h.card.sets.includes("c2"))).toBe(true);
     // ほかの検索ではふつうの絵柄
-    expect(e2.search(wailord.card.nameJa, 9999).find((h) => h.card.id === wailord.card.id)?.print).toBeUndefined();
+    expect(e2.search("フォッコ", 9999).find((h) => h.card.id === "sp1-017")?.print).toBeUndefined();
   });
   it("ほかの条件と組み合わせられる・英語でも", () => {
     expect(engine.explain("新弾の炎ポケモン").conds.map((c) => c.id)).toEqual(expect.arrayContaining(["latest", "type:fire"]));
@@ -848,13 +847,12 @@ describe("銀海の伝説（実装済み・元データにはまだ無い）", (
     expect(c2.filter((c) => c.id.startsWith("c2-")).length).toBe(87);
     expect(c2.every((c) => !c.upcoming)).toBe(true);
     expect(data.cards.some((c) => /^c2-x/.test(c.id))).toBe(false); // 番号未定の仮IDは無くなった
-    const latest = new Set(engine.search("最新のカード", 9999).map((h) => h.card.id));
-    for (const c of c2) expect(latest.has(c.id)).toBe(true);
-    // 新しいパックが先頭、プロモ（プロモC）はその後ろ
     const hits = engine.search("最新のカード", 9999);
-    const lastC2 = hits.findLastIndex((h) => !h.print && h.card.sets.includes("c2"));
-    const firstPromo = hits.findIndex((h) => !h.card.sets.includes("c2"));
-    expect(lastC2).toBeLessThan(firstPromo);
+    expect(new Set(hits.filter((h) => h.card.sets.includes("c2")).map((h) => h.card.id))).toEqual(new Set([...c2.filter((c) => c.id.startsWith("c2-")).map((c) => c.id), "sp1-017"]));
+    // 新しいパックが先頭、いま配っているプロモはその後ろ
+    const lastC2 = hits.findLastIndex((h) => h.card.sets.includes("c2"));
+    expect(hits.slice(lastC2 + 1).every((h) => !h.card.sets.includes("c2"))).toBe(true);
+    expect(lastC2).toBe(hits.filter((h) => h.card.sets.includes("c2")).length - 1);
     expect(engine.explain("銀海の伝説").conds.map((c) => c.id)).toEqual(["set:c2"]);
     expect(engine.search("ルギアex", 50).some((h) => h.card.id === "c2-079")).toBe(true);
   });
@@ -862,6 +860,12 @@ describe("銀海の伝説（実装済み・元データにはまだ無い）", (
     for (const [print, of] of [["c2-128", "b4-037"], ["c2-129", "b4-055"], ["c2-127", "c1-005"], ["c2-012", "sp1-017"]]) {
       expect(data.cards.find((c) => c.id === of)!.prints.some((p) => p.id === print)).toBe(true);
     }
+  });
+  it("はじまりのパートナーにもあったフォッコは、画像もサムネイルも銀海の伝説（◇）の絵柄", () => {
+    const fennekin = data.cards.find((c) => c.id === "sp1-017")!;
+    const c2 = fennekin.prints.find((p) => p.id === "c2-012")!;
+    expect(fennekin.imageJa?.split("?")[0]).toBe(c2.imageJa?.split("?")[0]);
+    expect(fennekin.imageJa).not.toMatch(/sp1-017/);
   });
   it("先行公開の日本語（公式の発表画像）を引き継ぐ", () => {
     const lugia = data.cards.find((c) => c.id === "c2-079")!;

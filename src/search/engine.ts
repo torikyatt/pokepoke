@@ -347,27 +347,28 @@ export function createEngine(data: AppData, opts: EngineOptions = {}) {
     const from = [...count].filter(([code, n]) => n >= 50 && !/^p/.test(code) && setDate.get(code)).map(([code]) => setDate.get(code)!).sort().pop() ?? "9999";
     // プロモ（プロモC など）は入れない。いま配っているプロモ（下の events）だけ
     const isNew = (code: string) => !/^p[a-z]$/.test(code) && (setDate.get(code) || "0") >= from;
-    // 前からあるカードが新しいパックに再録されたものは、新しい絵柄（サムネイルがあるもの）で見せる。性能は同じなので
+    // 前からあるカードは、新しいパックにふつうのレアリティ（◇）で再録されたものだけ（フォッコなど）。新しい絵柄で見せる。
+    // ☆・✵ などの絵違いが増えただけのもの（ホエルオーexなど）は入れない
+    const regular = (r: string) => /^◊+$/.test(r);
+    const isOwnNew = (c: (typeof data.cards)[number]) => isNew(c.id.slice(0, c.id.lastIndexOf("-")));
     const prints = new Map<string, string>();
+    const reprints = new Set<string>();
     for (const c of data.cards) {
-      if (c.upcoming || isNew(c.prints[0].set)) continue;
-      const p = c.prints.find((p) => isNew(p.set) && p.thumb);
-      if (p) prints.set(c.id, p.id);
+      if (c.upcoming || isOwnNew(c)) continue;
+      const p = c.prints.find((p) => isNew(p.set) && regular(p.rarity));
+      if (!p) continue;
+      reprints.add(c.id);
+      if (p.thumb) prints.set(c.id, p.id);
     }
-    // いま配っているプロモ（ウィンターホリデーのイベントなど。data/promo-events.yaml）は、その絵柄で
+    // いま配っているプロモ（data/promo-events.yaml）は、新しいカードのときだけ。前からあるカードの絵違いのプロモは入れない
     const today = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
-    const events = new Map<string, string>();
-    for (const c of data.cards) {
-      const p = c.prints.find((p) => p.from && p.until && p.from <= today && today <= p.until);
-      if (p) events.set(c.id, p.id !== c.id && p.thumb ? p.id : "");
-    }
+    const events = data.cards.filter((c) => c.prints.some((p) => p.id === c.id && p.from && p.until && p.from <= today && today <= p.until)).map((c) => c.id);
     // 実装予定のカード（次の新パック）があれば、それと、いま配っているプロモだけ
     const upcoming = data.cards.filter((c) => c.upcoming);
-    if (upcoming.length) return { ids: new Set([...upcoming.map((c) => c.id), ...events.keys()]), prints: new Map([...events].filter(([, p]) => p)), main: new Set<string>() };
-    for (const [id, p] of events) if (p) prints.set(id, p);
+    if (upcoming.length) return { ids: new Set([...upcoming.map((c) => c.id), ...events]), prints: new Map<string, string>(), main: new Set<string>() };
     // いちばん新しいパック（とそれ以降のパック。プロモは除く）のカードを先頭に
-    const main = new Set(data.cards.filter((c) => c.sets.some(isNew)).map((c) => c.id));
-    return { ids: new Set([...data.cards.filter((c) => c.sets.some(isNew)).map((c) => c.id), ...events.keys()]), prints, main };
+    const main = new Set([...data.cards.filter(isOwnNew).map((c) => c.id), ...reprints]);
+    return { ids: new Set([...main, ...events]), prints, main };
   })();
   const LATEST: Cond = { id: "latest", kind: "latest", label: "最新のカード", en: "Newest cards", weight: 1 };
   // パック名（カード名と同じ名前のものは除く）。日本語はひらがなで打っても当たるよう normalize した形で
@@ -1296,9 +1297,9 @@ export function createEngine(data: AppData, opts: EngineOptions = {}) {
       const print = latestCond ? latest.prints.get(card.id) : undefined;
       hits.push({ card, score, ...(print ? { print } : {}), ...(byText || toolAsItem ? { loose: true } : {}), matched: [...matched], effects: [...effectNames.keys()].filter(Boolean), effectsEn: [...effectNames.values()].filter(Boolean), ...(note ? { note, noteEn } : {}) });
     }
-    // 「最新のカード」で新しい絵柄だけ追加された前からあるカード（print あり）は、新しく出たカードの後ろに
+    // 「最新のカード」では、新しいパックのカード（再録を含む）が先頭、いま配っているプロモはその後ろに
     // 実装予定のカード（次の新パック）・いちばん新しいパックのカードは先頭に（プロモはその後ろ）
-    const rank = (h: Hit) => (h.print ? 2 : latestCond && (h.card.upcoming || latest.main.has(h.card.id)) ? 0 : 1);
+    const rank = (h: Hit) => (latestCond && (h.card.upcoming || latest.main.has(h.card.id)) ? 0 : 1);
     hits.sort((a, b) => rank(a) - rank(b) || b.score - a.score || order(a.card) - order(b.card));
     return hits.slice(0, limit);
   }

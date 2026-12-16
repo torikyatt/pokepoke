@@ -7,7 +7,6 @@ import { join } from "node:path";
 import sharp from "sharp";
 import { jaImageIndex } from "./lib/game8.ts";
 import { jaImageFile } from "./lib/ja-images.ts";
-import { load as loadYaml } from "js-yaml";
 import { latestSets } from "./lib/latest.ts";
 import { orderedPrints } from "./lib/prints.ts";
 import type { Card } from "./lib/types.ts";
@@ -48,16 +47,13 @@ const g8Print = (() => {
     return file && existsSync(file) ? file : undefined;
   };
 })();
-// 配布イベントのプロモ（data/promo-events.yaml）の絵柄も（「最新のカード」でその絵柄を見せる）
-const eventPrints = new Set(
-  ((loadYaml(readFileSync(join(ROOT, "data/promo-events.yaml"), "utf8")) as { events?: { prints: Record<string, string> }[] })?.events ?? []).flatMap((e) => Object.keys(e.prints)),
-);
 const printIds: string[] = [];
 for (const c of cards) {
   if (c.upcoming) continue;
   const oldCard = !latest.has(c.prints[0].set);
   for (const p of c.prints) {
-    if (p.id === c.id || !((oldCard && latest.has(p.set)) || eventPrints.has(p.id))) continue;
+    // 「最新のカード」で見せるのは、ふつうのレアリティ（◇）での再録だけ（絵違いは見せない）
+    if (p.id === c.id || !(oldCard && latest.has(p.set) && /^◊+$/.test(p.rarity))) continue;
     const manual = join(ROOT, "public/cards-ja/manual", `${p.id}.webp`);
     const en = p.prelim ? prelimFile(p) : p.image;
     const file = ja ? (existsSync(manual) ? manual : g8Print(c, p) ?? en) : en;
@@ -76,7 +72,9 @@ for (const c of cards) {
   if (!jaOf) src.set(c.id, orderedPrints(c.prints).map((p) => p.image));
   else {
     const url = jaOf(c);
-    if (url) src.set(c.id, [url]);
+    // 先行公開の画像（Serebii）は images-ja が置いたものから
+    const local = url && /serebii\.net/.test(url) ? join(ROOT, "public", jaImageFile(url)) : undefined;
+    if (url) src.set(c.id, [local && existsSync(local) ? local : url]);
   }
 }
 
