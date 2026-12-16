@@ -743,5 +743,181 @@
  "723b396da674": {
   "en": "Prevent all damage done to Benched Pokémon (both yours and your opponent's) by the opponent's attacks and Abilities.",
   "ja": "おたがいのベンチポケモンは、相手のワザや特性のダメージを受けない。"
+ },
+ "ed5bc8a96121": {
+  "en": "Stinging Scales",
+  "ja": "どくりんぷん"
+ },
+ "1382115a37aa": {
+  "en": "Once during your turn, you may use this Ability. Do 10 damage to each of your opponent's Pokémon that has damage on it.",
+  "ja": "自分の番に1回使える。ダメカンがのっている相手のポケモン全員に、それぞれ10ダメージ。"
+ },
+ "e9c42ca35a94": {
+  "en": "Double Whip",
+  "ja": "ダブルウィップ"
+ },
+ "534b9fc2bffd": {
+  "en": "Armor Press",
+  "ja": "アーマープレス"
+ },
+ "e286f8d8e8b1": {
+  "en": "Push Down",
+  "ja": "おしだす"
+ },
+ "1dbd9cc61d9f": {
+  "en": "Alluring Fireball",
+  "ja": "いざないのひだま"
+ },
+ "56cf483f1af7": {
+  "en": "Switch in 1 of your opponent's Benched Pokémon to the Active Spot. If you do, this attack does 40 damage to the new Active Pokémon.",
+  "ja": "相手のベンチポケモンを1匹選び、バトルポケモンと入れ替える。その場合、新しいバトルポケモンに40ダメージ。"
+ },
+ "334ff2925428": {
+  "en": "Heat Crawler",
+  "ja": "ヒートクローラー"
+ },
+ "6d2b5f7137a5": {
+  "en": "Sharp Fin",
+  "ja": "するどいヒレ"
+ },
+ "6edde0743460": {
+  "en": "Discard a [W] Energy from this Pokémon, and this attack also does 30 damage to 1 of your opponent's Benched Pokémon.",
+  "ja": "このポケモンから水エネルギーを1個トラッシュし、相手のベンチポケモン1匹にも30ダメージ。"
+ },
+ "47d96989a53a": {
+  "en": "Aqua Spark",
+  "ja": "アクアスパーク"
+ },
+ "3dd1a3103020": {
+  "en": "If this Pokémon has any [W] Energy attached, this attack does 60 more damage.",
+  "ja": "このポケモンに水エネルギーがついているなら、60ダメージ追加。"
+ },
+ "439f6cac558f": {
+  "en": "Thunder Wave",
+  "ja": "でんじは"
+ },
+ "5aca9d4ae2db": {
+  "en": "Thunderstrike Cannon",
+  "ja": "サンダーキャノン"
+ },
+ "b0cf8b9082ce": {
+  "en": "Body Trap",
+  "ja": "ボディトラップ"
+ },
+ "15f7ef01a00a": {
+  "en": "Cheering Tailwind",
+  "ja": "おいかぜエール"
+ },
+ "e74d3953fe4d": {
+  "en": "As long as this Pokémon is in play, attacks used by your Basic Pokémon do +30 damage to your opponent's Active Pokémon.",
+  "ja": "このポケモンが場にいるかぎり、自分のたねポケモンが使うワザの、相手のバトルポケモンへのダメージを+30する。"
+ },
+ "ea1cd4c3944a": {
+  "en": "Triple Strike",
+  "ja": "トリプルアタック"
+ },
+ "b4d3711dbf7b": {
+  "en": "Powerjack",
+  "ja": "パワージャック"
+ },
+ "1276a6987971": {
+  "en": "Devilish Hands",
+  "ja": "いじげんのて"
+ },
+ "d7e80e1da232": {
+  "en": "1 of your opponent's Pokémon is chosen at random 6 times. For each time a Pokémon was chosen, do 20 damage to it.",
+  "ja": "相手のポケモンがランダムに6回選ばれ、選ばれるたびに、そのポケモンに20ダメージ。"
+ },
+ "80eeb71262af": {
+  "en": "Poltergeist",
+  "ja": "ポルターガイスト"
+ },
+ "831a69ad32da": {
+  "en": "Look at your opponent's hand, and this attack does 40 damage for each Trainer card you find there.",
+  "ja": "相手の手札を見て、その中のトレーナーズの枚数×40ダメージ。"
+ },
+ "6160eec67afb": {
+  "en": "Take a [F] Energy from your Energy Zone and attach it to this Pokémon.",
+  "ja": "自分のエネルギーゾーンから闘エネルギーを1個出し、このポケモンにつける。"
+ },
+ "174dbe67d9b3": {
+  "en": "Beatdown",
+  "ja": "ぶちのめす"
+ },
+ "11c54b61573c": {
+  "en": "Goal-Saving Chop",
+  "ja": "ゴールキープチョップ"
+ },
+ "88b239eb4d73": {
+  "en": "During your opponent's next turn, they can't get any points.",
+  "ja": "次の相手の番、相手はポイントを得られない。"
+ },
+ "5ca13640a8ad": {
+  "en": "Seal in Clay",
+  "ja": "どろのふういん"
+ },
+ "16aed37582e9": {
+  "en": "As long as this Pokémon is in play, each player can't attach any Pokémon Tools from their hand.",
+  "ja": "このポケモンが場にいるかぎり、おたがいのプレイヤーは、手札から「ポケモンのどうぐ」をつけられない。"
+ },
+ "d4546c99d55d": {
+  "en": "Spooky Sand",
+  "ja": "あやしいすな"
+ },
+ "286ea11b886e": {
+  "en": "Slashing Strike",
+  "ja": "きりさきアタック"
+ },
+ "ff369b6866fe": {
+  "en": "During your next turn, this Pokémon can't use Slashing Strike.",
+  "ja": "次の自分の番、このポケモンは「きりさきアタック」が使えない。"
+ },
+ "b9f6b8603fb8": {
+  "en": "Spit Poison",
+  "ja": "どくをはく"
+ },
+ "40b93a4d33e8": {
+  "en": "Scritch-Scratch Nails",
+  "ja": "ガリガリネイル"
+ },
+ "6e0ae2cadd79": {
+  "en": "Flip 2 coins. For each heads, discard a random Energy from your opponent's Active Pokémon.",
+  "ja": "コインを2回投げ、オモテの数ぶん、相手のバトルポケモンからランダムにエネルギーをトラッシュする。"
+ },
+ "d4a2b678111c": {
+  "en": "Doom Desire",
+  "ja": "はめつのねがい"
+ },
+ "64ab741e53a3": {
+  "en": "Discard all Energy from this Pokémon. At the end of your opponent's next turn, Knock Out the Defending Pokémon.",
+  "ja": "このポケモンについているエネルギーをすべてトラッシュする。次の相手の番の終わりに、このワザを受けたポケモンをきぜつさせる。"
+ },
+ "48870fdb983b": {
+  "en": "Dragon Headbutt",
+  "ja": "ドラゴンずつき"
+ },
+ "56ccca158af1": {
+  "en": "Mach Draw",
+  "ja": "マッハドロー"
+ },
+ "1a30f73e43c7": {
+  "en": "Once during your turn, you may use this Ability. Draw a card.",
+  "ja": "自分の番に1回使える。自分の山札を1枚引く。"
+ },
+ "24728d3af46d": {
+  "en": "Giant Bomb",
+  "ja": "ジャイアントボム"
+ },
+ "24f775bef6df": {
+  "en": "If this card is attached to a Pokémon, discard it at the end of your opponent's turn. If the Pokémon this card is attached to is in the Active Spot and takes 120 or more damage from an attack of your opponent's Pokémon, do 80 damage to the Attacking Pokémon.",
+  "ja": "このカードをつけているポケモンがバトル場で、相手のポケモンからワザの120以上のダメージを受けたとき、ワザを使ったポケモンに80ダメージ。このカードは、相手の番の終わりにトラッシュする。"
+ },
+ "2fc927962180": {
+  "en": "Put 2 random Basic [L] Pokémon from your deck into your hand.",
+  "ja": "自分の山札から雷タイプのたねポケモンをランダムに2枚、手札に加える。"
+ },
+ "3a101011a468": {
+  "en": "Flip a coin. If heads, during this turn, attacks used by your Liepard or Bisharp do +100 damage to your opponent's Active Pokémon.",
+  "ja": "コインを1回投げオモテなら、この番、自分の「レパルダス」「キリキザン」が使うワザの、相手のバトルポケモンへのダメージを+100する。"
  }
 }

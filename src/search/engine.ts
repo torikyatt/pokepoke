@@ -363,9 +363,11 @@ export function createEngine(data: AppData, opts: EngineOptions = {}) {
     }
     // 実装予定のカード（次の新パック）があれば、それと、いま配っているプロモだけ
     const upcoming = data.cards.filter((c) => c.upcoming);
-    if (upcoming.length) return { ids: new Set([...upcoming.map((c) => c.id), ...events.keys()]), prints: new Map([...events].filter(([, p]) => p)) };
+    if (upcoming.length) return { ids: new Set([...upcoming.map((c) => c.id), ...events.keys()]), prints: new Map([...events].filter(([, p]) => p)), main: new Set<string>() };
     for (const [id, p] of events) if (p) prints.set(id, p);
-    return { ids: new Set([...data.cards.filter((c) => c.sets.some(isNew)).map((c) => c.id), ...events.keys()]), prints };
+    // いちばん新しいパック（とそれ以降のパック。プロモは除く）のカードを先頭に
+    const main = new Set(data.cards.filter((c) => c.sets.some((code) => isNew(code) && code !== promo)).map((c) => c.id));
+    return { ids: new Set([...data.cards.filter((c) => c.sets.some(isNew)).map((c) => c.id), ...events.keys()]), prints, main };
   })();
   const LATEST: Cond = { id: "latest", kind: "latest", label: "最新のカード", en: "Newest cards", weight: 1 };
   // パック名（カード名と同じ名前のものは除く）。日本語はひらがなで打っても当たるよう normalize した形で
@@ -1295,8 +1297,8 @@ export function createEngine(data: AppData, opts: EngineOptions = {}) {
       hits.push({ card, score, ...(print ? { print } : {}), ...(byText || toolAsItem ? { loose: true } : {}), matched: [...matched], effects: [...effectNames.keys()].filter(Boolean), effectsEn: [...effectNames.values()].filter(Boolean), ...(note ? { note, noteEn } : {}) });
     }
     // 「最新のカード」で新しい絵柄だけ追加された前からあるカード（print あり）は、新しく出たカードの後ろに
-    // 実装予定のカード（次の新パック）は先頭に
-    const rank = (h: Hit) => (h.print ? 2 : latestCond && h.card.upcoming ? 0 : 1);
+    // 実装予定のカード（次の新パック）・いちばん新しいパックのカードは先頭に（プロモはその後ろ）
+    const rank = (h: Hit) => (h.print ? 2 : latestCond && (h.card.upcoming || latest.main.has(h.card.id)) ? 0 : 1);
     hits.sort((a, b) => rank(a) - rank(b) || b.score - a.score || order(a.card) - order(b.card));
     return hits.slice(0, limit);
   }

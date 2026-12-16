@@ -418,7 +418,7 @@ describe("付ける相手が決まったトラッシュのエネ加速・ベン�
   const syn2 = createSynergy(data);
   const ps = (id: string) => syn2.partners(data.cards.find((c) => c.id === id)!);
   it("ルギアex: ハクリュー（ドラゴンにだけ）・ルザミーネ・オーリム博士は下のほうに、ぎんいろのはねがいちばん上", () => {
-    const p = ps("c2-x01");
+    const p = ps("c2-079");
     expect(p[0].card.nameEn).toBe("Silver Feather");
     const dragonair = p.find((x) => x.card.nameEn === "Dragonair");
     if (dragonair) {

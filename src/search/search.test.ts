@@ -214,7 +214,7 @@ describe("その他の検索", () => {
     expect(engine.parse("ワザのダメージを上げる").map((c) => ("tag" in c ? c.tag : c.kind))).toContain("damage.boost");
   });
   it("例の「トラッシュの枚数で変わる」は、トラッシュの枚数で変わるカードだけ（「変わる」で広いタグに広がらない）", () => {
-    expect(ids("トラッシュの枚数で変わる").sort()).toEqual(["b2-069", "b2a-053", "b3b-060", "b4-055", "c2-x08"]); // c2-x08: ロトム「ジャンクスパーク」（銀海の伝説）
+    expect(ids("トラッシュの枚数で変わる").sort()).toEqual(["b2-069", "b2a-053", "b3b-060", "b4-055", "c2-033"]); // c2-033: ロトム「ジャンクスパーク」（銀海の伝説）
   });
   it("1つの言葉が親子のタグに当たるときは両方使う（相手の手札を減らすサポート）", () => {
     expect(ids("相手の手札を減らすサポート").length).toBeGreaterThanOrEqual(5);
@@ -740,7 +740,7 @@ describe("最新のカード", () => {
     const first = hits.findIndex((h) => h.print);
     expect(first).toBeGreaterThan(0);
     expect(hits.slice(first).every((h) => h.print)).toBe(true);
-    const NEW = ["c1", "pc", "sp1"];
+    const NEW = ["c1", "c2", "pc", "sp1"];
     for (const h of hits) if (!NEW.includes(h.card.prints[0].set)) expect(h.print).toBeTruthy();
     // ほかの検索ではふつうの絵柄
     expect(e2.search(pika.card.nameJa, 9999).find((h) => h.card.id === pika.card.id)?.print).toBeUndefined();
@@ -843,14 +843,31 @@ describe("検索ログから（11月）", () => {
   });
 });
 
-describe("銀海の伝説（実装予定）", () => {
-  it("「最新のカード」は実装予定のカード（と、いま配っているプロモ）、番号未定の仮ID", () => {
+describe("銀海の伝説（実装済み・元データにはまだ無い）", () => {
+  it("Serebii のカード一覧から作ったカードが実装済みとして入り、「最新のカード」に出る", () => {
+    const c2 = data.cards.filter((c) => c.prints.some((p) => p.set === "c2"));
+    expect(c2.filter((c) => c.id.startsWith("c2-")).length).toBe(87);
+    expect(c2.every((c) => !c.upcoming)).toBe(true);
+    expect(data.cards.some((c) => /^c2-x/.test(c.id))).toBe(false); // 番号未定の仮IDは無くなった
+    const latest = new Set(engine.search("最新のカード", 9999).map((h) => h.card.id));
+    for (const c of c2) expect(latest.has(c.id)).toBe(true);
+    // 新しいパックが先頭、プロモ（プロモC）はその後ろ
     const hits = engine.search("最新のカード", 9999);
-    const up = data.cards.filter((c) => c.id.startsWith("c2-"));
-    expect(up.length).toBe(21);
-    expect(hits.filter((h) => h.card.upcoming).length).toBe(up.length);
-    expect(hits.filter((h) => !h.card.upcoming).every((h) => h.print || h.card.prints.some((p) => p.from))).toBe(true);
+    const lastC2 = hits.findLastIndex((h) => !h.print && h.card.sets.includes("c2"));
+    const firstPromo = hits.findIndex((h) => !h.card.sets.includes("c2"));
+    expect(lastC2).toBeLessThan(firstPromo);
     expect(engine.explain("銀海の伝説").conds.map((c) => c.id)).toEqual(["set:c2"]);
-    expect(engine.search("ルギアex", 50).some((h) => h.card.id === "c2-x01")).toBe(true);
+    expect(engine.search("ルギアex", 50).some((h) => h.card.id === "c2-079")).toBe(true);
+  });
+  it("既存カードの再録（ホエルオーex・ロトムex・アローラナッシーex・フォッコ）は、元のカードの新しい絵柄", () => {
+    for (const [print, of] of [["c2-128", "b4-037"], ["c2-129", "b4-055"], ["c2-127", "c1-005"], ["c2-012", "sp1-017"]]) {
+      expect(data.cards.find((c) => c.id === of)!.prints.some((p) => p.id === print)).toBe(true);
+    }
+  });
+  it("先行公開の日本語（公式の発表画像）を引き継ぐ", () => {
+    const lugia = data.cards.find((c) => c.id === "c2-079")!;
+    expect(lugia.nameJa).toBe("ルギアex");
+    expect(lugia.attacks[1].nameJa).toBe("わだつみのあらし");
+    expect(lugia.prints[0].imageJa).toMatch(/^cards-ja\/manual\/c2-079\.webp/);
   });
 });

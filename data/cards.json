@@ -427,7 +427,8 @@
   "evolvesTo": [
    "a1-012",
    "a2-002",
-   "a4-002"
+   "a4-002",
+   "c2-002"
   ],
   "rule": "normal",
   "groups": [],
@@ -474,13 +475,14 @@
   "evolvesFrom": [
    "a1-011",
    "a2-001",
-   "a4-001"
+   "a4-001",
+   "c2-001"
   ],
   "evolvesTo": [
    "a1-013",
    "a2-003",
    "a4-003",
-   "c2-x05"
+   "c2-003"
   ],
   "rule": "normal",
   "groups": [],
@@ -538,7 +540,8 @@
   "evolvesFrom": [
    "a1-012",
    "a2-002",
-   "a4-002"
+   "a4-002",
+   "c2-002"
   ],
   "evolvesTo": [],
   "rule": "normal",
@@ -692,7 +695,8 @@
   "kind": "pokemon",
   "evolvesFrom": [],
   "evolvesTo": [
-   "a1-017"
+   "a1-017",
+   "c2-005"
   ],
   "rule": "normal",
   "groups": [],
@@ -738,7 +742,7 @@
   "kind": "pokemon",
   "evolvesFrom": [
    "a1-016",
-   "c2-x17"
+   "c2-004"
   ],
   "evolvesTo": [],
   "rule": "normal",
@@ -2587,7 +2591,8 @@
   "kind": "pokemon",
   "evolvesFrom": [],
   "evolvesTo": [
-   "a1-052"
+   "a1-052",
+   "c2-016"
   ],
   "rule": "normal",
   "groups": [],
@@ -2632,7 +2637,8 @@
   "nameEn": "Centiskorch",
   "kind": "pokemon",
   "evolvesFrom": [
-   "a1-051"
+   "a1-051",
+   "c2-015"
   ],
   "evolvesTo": [],
   "rule": "normal",
@@ -3574,7 +3580,8 @@
   "evolvesFrom": [],
   "evolvesTo": [
    "a1-071",
-   "a4-042"
+   "a4-042",
+   "c2-018"
   ],
   "rule": "normal",
   "groups": [],
@@ -3621,11 +3628,12 @@
   "evolvesFrom": [
    "a1-070",
    "a4-041",
-   "pa-094"
+   "pa-094",
+   "c2-017"
   ],
   "evolvesTo": [
    "a4-043",
-   "c2-x10"
+   "c2-019"
   ],
   "rule": "normal",
   "groups": [],
@@ -3771,7 +3779,7 @@
    "a1-075",
    "a1-076",
    "b4-033",
-   "c2-x03"
+   "c2-021"
   ],
   "rule": "normal",
   "groups": [],
@@ -3844,7 +3852,8 @@
   "kind": "pokemon",
   "evolvesFrom": [
    "a1-074",
-   "b4-032"
+   "b4-032",
+   "c2-020"
   ],
   "evolvesTo": [],
   "rule": "normal",
@@ -3901,7 +3910,8 @@
   "kind": "pokemon",
   "evolvesFrom": [
    "a1-074",
-   "b4-032"
+   "b4-032",
+   "c2-020"
   ],
   "evolvesTo": [],
   "rule": "ex",
@@ -4860,7 +4870,8 @@
    "b2b-022",
    "b3b-021",
    "pb-082",
-   "pa-111"
+   "pa-111",
+   "c2-029"
   ],
   "evolvesTo": [],
   "rule": "normal",
@@ -5572,7 +5583,7 @@
    "a1-108",
    "a4a-027",
    "b4-057",
-   "c2-x12"
+   "c2-035"
   ],
   "rule": "normal",
   "groups": [],
@@ -5619,12 +5630,14 @@
   "evolvesFrom": [
    "a1-107",
    "a4a-026",
-   "b4-056"
+   "b4-056",
+   "c2-034"
   ],
   "evolvesTo": [
    "a1-109",
    "a4a-028",
-   "b4-058"
+   "b4-058",
+   "c2-036"
   ],
   "rule": "normal",
   "groups": [],
@@ -5673,7 +5686,7 @@
    "a1-108",
    "a4a-027",
    "b4-057",
-   "c2-x12"
+   "c2-035"
   ],
   "evolvesTo": [],
   "rule": "normal",
@@ -7472,7 +7485,8 @@
   "evolvesTo": [
    "a1-144",
    "a2b-038",
-   "b2-080"
+   "b2-080",
+   "c2-051"
   ],
   "rule": "normal",
   "groups": [],
@@ -7546,14 +7560,16 @@
   "evolvesFrom": [
    "a1-143",
    "a2b-037",
-   "b2-079"
+   "b2-079",
+   "c2-050"
   ],
   "evolvesTo": [
    "a1-145",
    "a1-146",
    "pa-055",
    "b2-081",
-   "pa-114"
+   "pa-114",
+   "c2-052"
   ],
   "rule": "normal",
   "groups": [],
@@ -7628,7 +7644,8 @@
   "evolvesFrom": [
    "a1-144",
    "a2b-038",
-   "b2-080"
+   "b2-080",
+   "c2-051"
   ],
   "evolvesTo": [],
   "rule": "normal",
@@ -7677,7 +7694,8 @@
   "evolvesFrom": [
    "a1-144",
    "a2b-038",
-   "b2-080"
+   "b2-080",
+   "c2-051"
   ],
   "evolvesTo": [],
   "rule": "ex",
@@ -9508,7 +9526,8 @@
   "evolvesTo": [
    "a1-180",
    "b3-120",
-   "b3a-042"
+   "b3a-042",
+   "c2-065"
   ],
   "rule": "normal",
   "groups": [],
@@ -9556,10 +9575,12 @@
    "a1-179",
    "b3-119",
    "b3a-041",
-   "pb-067"
+   "pb-067",
+   "c2-064"
   ],
   "evolvesTo": [
-   "b3a-043"
+   "b3a-043",
+   "c2-066"
   ],
   "rule": "normal",
   "groups": [],
@@ -9890,7 +9911,8 @@
    "a1-187",
    "a1a-058",
    "b1-181",
-   "c1-103"
+   "c1-103",
+   "c2-077"
   ],
   "rule": "normal",
   "groups": [],
@@ -9947,14 +9969,16 @@
    "a1-186",
    "a1a-057",
    "pb-005",
-   "c1-102"
+   "c1-102",
+   "c2-076"
   ],
   "evolvesTo": [
    "a1-188",
    "a1a-059",
    "b1-182",
    "c1-104",
-   "pb-006"
+   "pb-006",
+   "c2-078"
   ],
   "rule": "normal",
   "groups": [],
@@ -10012,7 +10036,8 @@
    "a1-187",
    "a1a-058",
    "b1-181",
-   "c1-103"
+   "c1-103",
+   "c2-077"
   ],
   "evolvesTo": [],
   "rule": "normal",
@@ -12374,7 +12399,8 @@
   "evolvesFrom": [],
   "evolvesTo": [
    "pa-028",
-   "b3-032"
+   "b3-032",
+   "c2-011"
   ],
   "rule": "normal",
   "groups": [],
@@ -13035,7 +13061,7 @@
    "pb-074",
    "b4-050",
    "pa-112",
-   "c2-x07"
+   "c2-030"
   ],
   "rule": "normal",
   "groups": [],
@@ -13089,7 +13115,8 @@
    "b2b-022",
    "b3b-021",
    "pb-082",
-   "pa-111"
+   "pa-111",
+   "c2-029"
   ],
   "evolvesTo": [],
   "rule": "normal",
@@ -14418,7 +14445,8 @@
    "a1a-052",
    "a3b-046",
    "b1a-048",
-   "b2-105"
+   "b2-105",
+   "c2-063"
   ],
   "rule": "normal",
   "groups": [],
@@ -14466,7 +14494,8 @@
    "a1a-051",
    "a3b-045",
    "b1a-047",
-   "b2-104"
+   "b2-104",
+   "c2-062"
   ],
   "evolvesTo": [],
   "rule": "normal",
@@ -14715,7 +14744,8 @@
    "a1-187",
    "a1a-058",
    "b1-181",
-   "c1-103"
+   "c1-103",
+   "c2-077"
   ],
   "rule": "normal",
   "groups": [],
@@ -14781,14 +14811,16 @@
    "a1-186",
    "a1a-057",
    "pb-005",
-   "c1-102"
+   "c1-102",
+   "c2-076"
   ],
   "evolvesTo": [
    "a1-188",
    "a1a-059",
    "b1-182",
    "c1-104",
-   "pb-006"
+   "pb-006",
+   "c2-078"
   ],
   "rule": "normal",
   "groups": [],
@@ -14855,7 +14887,8 @@
    "a1-187",
    "a1a-058",
    "b1-181",
-   "c1-103"
+   "c1-103",
+   "c2-077"
   ],
   "evolvesTo": [],
   "rule": "ex",
@@ -15296,7 +15329,8 @@
   "evolvesTo": [
    "a1-012",
    "a2-002",
-   "a4-002"
+   "a4-002",
+   "c2-002"
   ],
   "rule": "normal",
   "groups": [],
@@ -15344,13 +15378,14 @@
   "evolvesFrom": [
    "a1-011",
    "a2-001",
-   "a4-001"
+   "a4-001",
+   "c2-001"
   ],
   "evolvesTo": [
    "a1-013",
    "a2-003",
    "a4-003",
-   "c2-x05"
+   "c2-003"
   ],
   "rule": "normal",
   "groups": [],
@@ -15398,7 +15433,8 @@
   "evolvesFrom": [
    "a1-012",
    "a2-002",
-   "a4-002"
+   "a4-002",
+   "c2-002"
   ],
   "evolvesTo": [],
   "rule": "normal",
@@ -18421,11 +18457,13 @@
   "kind": "pokemon",
   "evolvesFrom": [
    "pa-041",
-   "a4-078"
+   "a4-078",
+   "c2-039"
   ],
   "evolvesTo": [
    "a2-065",
-   "a4-080"
+   "a4-080",
+   "c2-041"
   ],
   "rule": "normal",
   "groups": [],
@@ -18472,7 +18510,8 @@
   "kind": "pokemon",
   "evolvesFrom": [
    "a2-064",
-   "a4-079"
+   "a4-079",
+   "c2-040"
   ],
   "evolvesTo": [],
   "rule": "normal",
@@ -24071,7 +24110,8 @@
   "evolvesTo": [
    "a2a-017",
    "a3b-039",
-   "c1-078"
+   "c1-078",
+   "c2-054"
   ],
   "rule": "normal",
   "groups": [],
@@ -24119,7 +24159,8 @@
   "evolvesFrom": [
    "a2a-016",
    "a3b-038",
-   "c1-077"
+   "c1-077",
+   "c2-053"
   ],
   "evolvesTo": [],
   "rule": "normal",
@@ -29260,7 +29301,8 @@
   "evolvesTo": [
    "a1-144",
    "a2b-038",
-   "b2-080"
+   "b2-080",
+   "c2-051"
   ],
   "rule": "normal",
   "groups": [],
@@ -29307,14 +29349,16 @@
   "evolvesFrom": [
    "a1-143",
    "a2b-037",
-   "b2-079"
+   "b2-079",
+   "c2-050"
   ],
   "evolvesTo": [
    "a1-145",
    "a1-146",
    "pa-055",
    "b2-081",
-   "pa-114"
+   "pa-114",
+   "c2-052"
   ],
   "rule": "normal",
   "groups": [],
@@ -29879,7 +29923,8 @@
   "evolvesFrom": [],
   "evolvesTo": [
    "a2b-051",
-   "b2a-070"
+   "b2a-070",
+   "c2-082"
   ],
   "rule": "normal",
   "groups": [],
@@ -29925,7 +29970,8 @@
   "kind": "pokemon",
   "evolvesFrom": [
    "a2b-050",
-   "b2a-069"
+   "b2a-069",
+   "c2-081"
   ],
   "evolvesTo": [],
   "rule": "normal",
@@ -32169,7 +32215,8 @@
   "kind": "pokemon",
   "evolvesFrom": [],
   "evolvesTo": [
-   "a3-022"
+   "a3-022",
+   "c2-008"
   ],
   "rule": "normal",
   "groups": [],
@@ -32224,7 +32271,7 @@
   "kind": "pokemon",
   "evolvesFrom": [
    "a3-021",
-   "c2-x18"
+   "c2-007"
   ],
   "evolvesTo": [],
   "rule": "normal",
@@ -34179,7 +34226,7 @@
    "pb-074",
    "b4-050",
    "pa-112",
-   "c2-x07"
+   "c2-030"
   ],
   "rule": "normal",
   "groups": [],
@@ -34232,7 +34279,8 @@
    "b2b-022",
    "b3b-021",
    "pb-082",
-   "pa-111"
+   "pa-111",
+   "c2-029"
   ],
   "evolvesTo": [],
   "rule": "ex",
@@ -35442,7 +35490,8 @@
    "a3-082",
    "a3a-036",
    "b1-144",
-   "b3b-040"
+   "b3b-040",
+   "c2-059"
   ],
   "rule": "normal",
   "groups": [],
@@ -35501,7 +35550,7 @@
    "a3a-035",
    "b1-143",
    "b3b-039",
-   "c2-x09"
+   "c2-058"
   ],
   "evolvesTo": [],
   "rule": "normal",
@@ -37156,7 +37205,8 @@
   "evolvesTo": [
    "a3-116",
    "b1-162",
-   "b3b-047"
+   "b3b-047",
+   "c2-028"
   ],
   "rule": "normal",
   "groups": [],
@@ -37204,7 +37254,7 @@
    "a3-115",
    "b1-161",
    "b3b-046",
-   "c2-x15"
+   "c2-027"
   ],
   "evolvesTo": [],
   "rule": "normal",
@@ -39712,7 +39762,8 @@
   "evolvesFrom": [],
   "evolvesTo": [
    "a3a-012",
-   "b4-035"
+   "b4-035",
+   "c2-061"
   ],
   "rule": "normal",
   "groups": [],
@@ -39759,7 +39810,8 @@
   "evolvesFrom": [
    "a3a-011",
    "b4-034",
-   "pb-081"
+   "pb-081",
+   "c2-060"
   ],
   "evolvesTo": [],
   "rule": "normal",
@@ -40520,7 +40572,8 @@
   "kind": "pokemon",
   "evolvesFrom": [],
   "evolvesTo": [
-   "a3a-031"
+   "a3a-031",
+   "c2-056"
   ],
   "rule": "normal",
   "groups": [],
@@ -40565,7 +40618,8 @@
   "nameEn": "Claydol",
   "kind": "pokemon",
   "evolvesFrom": [
-   "a3a-030"
+   "a3a-030",
+   "c2-055"
   ],
   "evolvesTo": [],
   "rule": "normal",
@@ -40826,7 +40880,8 @@
    "a3-082",
    "a3a-036",
    "b1-144",
-   "b3b-040"
+   "b3b-040",
+   "c2-059"
   ],
   "rule": "normal",
   "groups": [],
@@ -40876,7 +40931,7 @@
    "a3a-035",
    "b1-143",
    "b3b-039",
-   "c2-x09"
+   "c2-058"
   ],
   "evolvesTo": [],
   "rule": "normal",
@@ -44661,7 +44716,8 @@
   "evolvesTo": [
    "a2a-017",
    "a3b-039",
-   "c1-078"
+   "c1-078",
+   "c2-054"
   ],
   "rule": "normal",
   "groups": [],
@@ -44709,7 +44765,8 @@
   "evolvesFrom": [
    "a2a-016",
    "a3b-038",
-   "c1-077"
+   "c1-077",
+   "c2-053"
   ],
   "evolvesTo": [],
   "rule": "normal",
@@ -45038,7 +45095,8 @@
    "a1a-052",
    "a3b-046",
    "b1a-048",
-   "b2-105"
+   "b2-105",
+   "c2-063"
   ],
   "rule": "normal",
   "groups": [],
@@ -45086,7 +45144,8 @@
    "a1a-051",
    "a3b-045",
    "b1a-047",
-   "b2-104"
+   "b2-104",
+   "c2-062"
   ],
   "evolvesTo": [],
   "rule": "normal",
@@ -46257,7 +46316,8 @@
   "evolvesTo": [
    "a1-012",
    "a2-002",
-   "a4-002"
+   "a4-002",
+   "c2-002"
   ],
   "rule": "normal",
   "groups": [],
@@ -46314,13 +46374,14 @@
   "evolvesFrom": [
    "a1-011",
    "a2-001",
-   "a4-001"
+   "a4-001",
+   "c2-001"
   ],
   "evolvesTo": [
    "a1-013",
    "a2-003",
    "a4-003",
-   "c2-x05"
+   "c2-003"
   ],
   "rule": "normal",
   "groups": [],
@@ -46377,7 +46438,8 @@
   "evolvesFrom": [
    "a1-012",
    "a2-002",
-   "a4-002"
+   "a4-002",
+   "c2-002"
   ],
   "evolvesTo": [],
   "rule": "normal",
@@ -48497,7 +48559,8 @@
   "evolvesFrom": [],
   "evolvesTo": [
    "a1-071",
-   "a4-042"
+   "a4-042",
+   "c2-018"
   ],
   "rule": "normal",
   "groups": [],
@@ -48571,11 +48634,12 @@
   "evolvesFrom": [
    "a1-070",
    "a4-041",
-   "pa-094"
+   "pa-094",
+   "c2-017"
   ],
   "evolvesTo": [
    "a4-043",
-   "c2-x10"
+   "c2-019"
   ],
   "rule": "normal",
   "groups": [],
@@ -48649,7 +48713,8 @@
   "kind": "pokemon",
   "evolvesFrom": [
    "a1-071",
-   "a4-042"
+   "a4-042",
+   "c2-018"
   ],
   "evolvesTo": [],
   "rule": "ex",
@@ -49755,7 +49820,8 @@
   "evolvesFrom": [],
   "evolvesTo": [
    "a4-065",
-   "b3-058"
+   "b3-058",
+   "c2-032"
   ],
   "rule": "normal",
   "groups": [],
@@ -49820,7 +49886,8 @@
   "evolvesFrom": [
    "a4-064",
    "b3-057",
-   "pa-095"
+   "pa-095",
+   "c2-031"
   ],
   "evolvesTo": [],
   "rule": "ex",
@@ -50437,7 +50504,8 @@
   "evolvesFrom": [],
   "evolvesTo": [
    "a2-064",
-   "a4-079"
+   "a4-079",
+   "c2-040"
   ],
   "rule": "normal",
   "groups": [],
@@ -50492,11 +50560,13 @@
   "kind": "pokemon",
   "evolvesFrom": [
    "pa-041",
-   "a4-078"
+   "a4-078",
+   "c2-039"
   ],
   "evolvesTo": [
    "a2-065",
-   "a4-080"
+   "a4-080",
+   "c2-041"
   ],
   "rule": "normal",
   "groups": [],
@@ -50543,7 +50613,8 @@
   "kind": "pokemon",
   "evolvesFrom": [
    "a2-064",
-   "a4-079"
+   "a4-079",
+   "c2-040"
   ],
   "evolvesTo": [],
   "rule": "normal",
@@ -50601,7 +50672,8 @@
   "evolvesFrom": [],
   "evolvesTo": [
    "a4-082",
-   "b1-098"
+   "b1-098",
+   "c2-043"
   ],
   "rule": "normal",
   "groups": [],
@@ -50647,7 +50719,8 @@
   "kind": "pokemon",
   "evolvesFrom": [
    "a4-081",
-   "b1-097"
+   "b1-097",
+   "c2-042"
   ],
   "evolvesTo": [],
   "rule": "normal",
@@ -55941,7 +56014,7 @@
    "a1-108",
    "a4a-027",
    "b4-057",
-   "c2-x12"
+   "c2-035"
   ],
   "rule": "normal",
   "groups": [],
@@ -55988,12 +56061,14 @@
   "evolvesFrom": [
    "a1-107",
    "a4a-026",
-   "b4-056"
+   "b4-056",
+   "c2-034"
   ],
   "evolvesTo": [
    "a1-109",
    "a4a-028",
-   "b4-058"
+   "b4-058",
+   "c2-036"
   ],
   "rule": "normal",
   "groups": [],
@@ -56043,7 +56118,7 @@
    "a1-108",
    "a4a-027",
    "b4-057",
-   "c2-x12"
+   "c2-035"
   ],
   "evolvesTo": [],
   "rule": "normal",
@@ -56535,7 +56610,8 @@
   "evolvesFrom": [],
   "evolvesTo": [
    "a4a-039",
-   "b1-069"
+   "b1-069",
+   "c2-046"
   ],
   "rule": "normal",
   "groups": [],
@@ -56583,7 +56659,7 @@
   "evolvesFrom": [
    "a4a-038",
    "b1-068",
-   "c2-x13"
+   "c2-045"
   ],
   "evolvesTo": [],
   "rule": "normal",
@@ -57148,7 +57224,8 @@
   "evolvesFrom": [],
   "evolvesTo": [
    "a4a-054",
-   "b1-160"
+   "b1-160",
+   "c2-068"
   ],
   "rule": "normal",
   "groups": [],
@@ -57194,7 +57271,8 @@
   "kind": "pokemon",
   "evolvesFrom": [
    "a4a-053",
-   "b1-159"
+   "b1-159",
+   "c2-067"
   ],
   "evolvesTo": [],
   "rule": "normal",
@@ -60871,7 +60949,8 @@
   "evolvesFrom": [],
   "evolvesTo": [
    "b1-057",
-   "b4-037"
+   "b4-037",
+   "c2-024"
   ],
   "rule": "normal",
   "groups": [],
@@ -60917,7 +60996,8 @@
   "kind": "pokemon",
   "evolvesFrom": [
    "b1-056",
-   "b4-036"
+   "b4-036",
+   "c2-023"
   ],
   "evolvesTo": [],
   "rule": "normal",
@@ -61448,7 +61528,8 @@
   "evolvesFrom": [],
   "evolvesTo": [
    "a4a-039",
-   "b1-069"
+   "b1-069",
+   "c2-046"
   ],
   "rule": "normal",
   "groups": [],
@@ -61504,7 +61585,7 @@
   "evolvesFrom": [
    "a4a-038",
    "b1-068",
-   "c2-x13"
+   "c2-045"
   ],
   "evolvesTo": [],
   "rule": "normal",
@@ -63036,7 +63117,8 @@
   "evolvesFrom": [],
   "evolvesTo": [
    "a4-082",
-   "b1-098"
+   "b1-098",
+   "c2-043"
   ],
   "rule": "normal",
   "groups": [],
@@ -63082,7 +63164,8 @@
   "kind": "pokemon",
   "evolvesFrom": [
    "a4-081",
-   "b1-097"
+   "b1-097",
+   "c2-042"
   ],
   "evolvesTo": [],
   "rule": "normal",
@@ -65361,7 +65444,8 @@
    "a3-082",
    "a3a-036",
    "b1-144",
-   "b3b-040"
+   "b3b-040",
+   "c2-059"
   ],
   "rule": "normal",
   "groups": [],
@@ -65412,7 +65496,7 @@
    "a3a-035",
    "b1-143",
    "b3b-039",
-   "c2-x09"
+   "c2-058"
   ],
   "evolvesTo": [],
   "rule": "normal",
@@ -66122,7 +66206,8 @@
   "evolvesFrom": [],
   "evolvesTo": [
    "a4a-054",
-   "b1-160"
+   "b1-160",
+   "c2-068"
   ],
   "rule": "normal",
   "groups": [],
@@ -66196,7 +66281,8 @@
   "kind": "pokemon",
   "evolvesFrom": [
    "a4a-053",
-   "b1-159"
+   "b1-159",
+   "c2-067"
   ],
   "evolvesTo": [],
   "rule": "ex",
@@ -66291,7 +66377,8 @@
   "evolvesTo": [
    "a3-116",
    "b1-162",
-   "b3b-047"
+   "b3b-047",
+   "c2-028"
   ],
   "rule": "normal",
   "groups": [],
@@ -66339,7 +66426,7 @@
    "a3-115",
    "b1-161",
    "b3b-046",
-   "c2-x15"
+   "c2-027"
   ],
   "evolvesTo": [],
   "rule": "normal",
@@ -67376,14 +67463,16 @@
    "a1-186",
    "a1a-057",
    "pb-005",
-   "c1-102"
+   "c1-102",
+   "c2-076"
   ],
   "evolvesTo": [
    "a1-188",
    "a1a-059",
    "b1-182",
    "c1-104",
-   "pb-006"
+   "pb-006",
+   "c2-078"
   ],
   "rule": "normal",
   "groups": [],
@@ -67432,7 +67521,8 @@
    "a1-187",
    "a1a-058",
    "b1-181",
-   "c1-103"
+   "c1-103",
+   "c2-077"
   ],
   "evolvesTo": [],
   "rule": "normal",
@@ -72060,7 +72150,8 @@
    "a1a-052",
    "a3b-046",
    "b1a-048",
-   "b2-105"
+   "b2-105",
+   "c2-063"
   ],
   "rule": "normal",
   "groups": [],
@@ -72109,7 +72200,8 @@
    "a1a-051",
    "a3b-045",
    "b1a-047",
-   "b2-104"
+   "b2-104",
+   "c2-062"
   ],
   "evolvesTo": [],
   "rule": "normal",
@@ -75682,7 +75774,7 @@
    "pb-074",
    "b4-050",
    "pa-112",
-   "c2-x07"
+   "c2-030"
   ],
   "rule": "normal",
   "groups": [],
@@ -75744,7 +75836,8 @@
    "b2b-022",
    "b3b-021",
    "pb-082",
-   "pa-111"
+   "pa-111",
+   "c2-029"
   ],
   "evolvesTo": [],
   "rule": "normal",
@@ -77041,7 +77134,8 @@
   "kind": "pokemon",
   "evolvesFrom": [],
   "evolvesTo": [
-   "b2-075"
+   "b2-075",
+   "c2-049"
   ],
   "rule": "normal",
   "groups": [],
@@ -77096,7 +77190,7 @@
   "kind": "pokemon",
   "evolvesFrom": [
    "b2-074",
-   "c2-x14"
+   "c2-048"
   ],
   "evolvesTo": [],
   "rule": "normal",
@@ -77324,7 +77418,8 @@
   "evolvesTo": [
    "a1-144",
    "a2b-038",
-   "b2-080"
+   "b2-080",
+   "c2-051"
   ],
   "rule": "normal",
   "groups": [],
@@ -77372,14 +77467,16 @@
   "evolvesFrom": [
    "a1-143",
    "a2b-037",
-   "b2-079"
+   "b2-079",
+   "c2-050"
   ],
   "evolvesTo": [
    "a1-145",
    "a1-146",
    "pa-055",
    "b2-081",
-   "pa-114"
+   "pa-114",
+   "c2-052"
   ],
   "rule": "normal",
   "groups": [],
@@ -77427,7 +77524,8 @@
   "evolvesFrom": [
    "a1-144",
    "a2b-038",
-   "b2-080"
+   "b2-080",
+   "c2-051"
   ],
   "evolvesTo": [],
   "rule": "normal",
@@ -78756,7 +78854,8 @@
    "a1a-052",
    "a3b-046",
    "b1a-048",
-   "b2-105"
+   "b2-105",
+   "c2-063"
   ],
   "rule": "normal",
   "groups": [],
@@ -78813,7 +78912,8 @@
    "a1a-051",
    "a3b-045",
    "b1a-047",
-   "b2-104"
+   "b2-104",
+   "c2-062"
   ],
   "evolvesTo": [],
   "rule": "normal",
@@ -79059,7 +79159,8 @@
   "kind": "pokemon",
   "evolvesFrom": [],
   "evolvesTo": [
-   "b2-111"
+   "b2-111",
+   "c2-070"
   ],
   "rule": "normal",
   "groups": [],
@@ -79131,7 +79232,8 @@
   "nameEn": "Galarian Perrserker",
   "kind": "pokemon",
   "evolvesFrom": [
-   "b2-110"
+   "b2-110",
+   "c2-069"
   ],
   "evolvesTo": [],
   "rule": "normal",
@@ -84763,7 +84865,8 @@
   "evolvesFrom": [],
   "evolvesTo": [
    "a2b-051",
-   "b2a-070"
+   "b2a-070",
+   "c2-082"
   ],
   "rule": "normal",
   "groups": [],
@@ -84809,7 +84912,8 @@
   "kind": "pokemon",
   "evolvesFrom": [
    "a2b-050",
-   "b2a-069"
+   "b2a-069",
+   "c2-081"
   ],
   "evolvesTo": [],
   "rule": "normal",
@@ -87131,7 +87235,7 @@
    "pb-074",
    "b4-050",
    "pa-112",
-   "c2-x07"
+   "c2-030"
   ],
   "rule": "normal",
   "groups": [],
@@ -87193,7 +87297,8 @@
    "b2b-022",
    "b3b-021",
    "pb-082",
-   "pa-111"
+   "pa-111",
+   "c2-029"
   ],
   "evolvesTo": [],
   "rule": "normal",
@@ -91056,7 +91161,8 @@
   "evolvesFrom": [],
   "evolvesTo": [
    "pa-028",
-   "b3-032"
+   "b3-032",
+   "c2-011"
   ],
   "rule": "normal",
   "groups": [],
@@ -91102,7 +91208,8 @@
   "kind": "pokemon",
   "evolvesFrom": [
    "a1a-013",
-   "b3-031"
+   "b3-031",
+   "c2-010"
   ],
   "evolvesTo": [],
   "rule": "normal",
@@ -92507,7 +92614,8 @@
   "evolvesFrom": [],
   "evolvesTo": [
    "a4-065",
-   "b3-058"
+   "b3-058",
+   "c2-032"
   ],
   "rule": "normal",
   "groups": [],
@@ -92554,7 +92662,8 @@
   "evolvesFrom": [
    "a4-064",
    "b3-057",
-   "pa-095"
+   "pa-095",
+   "c2-031"
   ],
   "evolvesTo": [],
   "rule": "normal",
@@ -95833,7 +95942,8 @@
   "evolvesTo": [
    "a1-180",
    "b3-120",
-   "b3a-042"
+   "b3a-042",
+   "c2-065"
   ],
   "rule": "normal",
   "groups": [],
@@ -95881,10 +95991,12 @@
    "a1-179",
    "b3-119",
    "b3a-041",
-   "pb-067"
+   "pb-067",
+   "c2-064"
   ],
   "evolvesTo": [
-   "b3a-043"
+   "b3a-043",
+   "c2-066"
   ],
   "rule": "normal",
   "groups": [],
@@ -99952,7 +100064,8 @@
   "evolvesTo": [
    "a1-180",
    "b3-120",
-   "b3a-042"
+   "b3a-042",
+   "c2-065"
   ],
   "rule": "normal",
   "groups": [],
@@ -100000,10 +100113,12 @@
    "a1-179",
    "b3-119",
    "b3a-041",
-   "pb-067"
+   "pb-067",
+   "c2-064"
   ],
   "evolvesTo": [
-   "b3a-043"
+   "b3a-043",
+   "c2-066"
   ],
   "rule": "normal",
   "groups": [],
@@ -100051,7 +100166,8 @@
   "evolvesFrom": [
    "a1-180",
    "b3-120",
-   "b3a-042"
+   "b3a-042",
+   "c2-065"
   ],
   "evolvesTo": [],
   "rule": "normal",
@@ -102662,7 +102778,7 @@
    "pb-074",
    "b4-050",
    "pa-112",
-   "c2-x07"
+   "c2-030"
   ],
   "rule": "normal",
   "groups": [],
@@ -103631,7 +103747,8 @@
    "a3-082",
    "a3a-036",
    "b1-144",
-   "b3b-040"
+   "b3b-040",
+   "c2-059"
   ],
   "rule": "normal",
   "groups": [],
@@ -103680,7 +103797,7 @@
    "a3a-035",
    "b1-143",
    "b3b-039",
-   "c2-x09"
+   "c2-058"
   ],
   "evolvesTo": [],
   "rule": "normal",
@@ -103995,7 +104112,8 @@
   "evolvesTo": [
    "a3-116",
    "b1-162",
-   "b3b-047"
+   "b3b-047",
+   "c2-028"
   ],
   "rule": "normal",
   "groups": [],
@@ -104054,7 +104172,7 @@
    "a3-115",
    "b1-161",
    "b3b-046",
-   "c2-x15"
+   "c2-027"
   ],
   "evolvesTo": [],
   "rule": "normal",
@@ -107042,7 +107160,7 @@
    "a1-075",
    "a1-076",
    "b4-033",
-   "c2-x03"
+   "c2-021"
   ],
   "rule": "normal",
   "groups": [],
@@ -107089,7 +107207,8 @@
   "kind": "pokemon",
   "evolvesFrom": [
    "a1-074",
-   "b4-032"
+   "b4-032",
+   "c2-020"
   ],
   "evolvesTo": [],
   "rule": "normal",
@@ -107140,7 +107259,8 @@
   "evolvesFrom": [],
   "evolvesTo": [
    "a3a-012",
-   "b4-035"
+   "b4-035",
+   "c2-061"
   ],
   "rule": "normal",
   "groups": [],
@@ -107205,7 +107325,8 @@
   "evolvesFrom": [
    "a3a-011",
    "b4-034",
-   "pb-081"
+   "pb-081",
+   "c2-060"
   ],
   "evolvesTo": [],
   "rule": "mega_ex",
@@ -107282,7 +107403,8 @@
   "evolvesFrom": [],
   "evolvesTo": [
    "b1-057",
-   "b4-037"
+   "b4-037",
+   "c2-024"
   ],
   "rule": "normal",
   "groups": [],
@@ -107346,7 +107468,8 @@
   "kind": "pokemon",
   "evolvesFrom": [
    "b1-056",
-   "b4-036"
+   "b4-036",
+   "c2-023"
   ],
   "evolvesTo": [],
   "rule": "ex",
@@ -107404,6 +107527,15 @@
     "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b4b/068.webp",
     "released": "2026-09-30",
     "builderNr": 1998
+   },
+   {
+    "id": "c2-128",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "✵✵",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/128.jpg",
+    "released": "2026-12-16",
+    "prelim": true
    }
   ],
   "tags": [],
@@ -107977,7 +108109,8 @@
    "b2b-022",
    "b3b-021",
    "pb-082",
-   "pa-111"
+   "pa-111",
+   "c2-029"
   ],
   "evolvesTo": [],
   "rule": "normal",
@@ -108283,6 +108416,15 @@
     "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b4b/093.webp",
     "released": "2026-09-30",
     "builderNr": 2016
+   },
+   {
+    "id": "c2-129",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "✵✵",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/129.jpg",
+    "released": "2026-12-16",
+    "prelim": true
    }
   ],
   "tags": [],
@@ -108303,7 +108445,7 @@
    "a1-108",
    "a4a-027",
    "b4-057",
-   "c2-x12"
+   "c2-035"
   ],
   "rule": "normal",
   "groups": [],
@@ -108350,12 +108492,14 @@
   "evolvesFrom": [
    "a1-107",
    "a4a-026",
-   "b4-056"
+   "b4-056",
+   "c2-034"
   ],
   "evolvesTo": [
    "a1-109",
    "a4a-028",
-   "b4-058"
+   "b4-058",
+   "c2-036"
   ],
   "rule": "normal",
   "groups": [],
@@ -108405,7 +108549,7 @@
    "a1-108",
    "a4a-027",
    "b4-057",
-   "c2-x12"
+   "c2-035"
   ],
   "evolvesTo": [],
   "rule": "normal",
@@ -114116,7 +114260,7 @@
   ],
   "evolvesTo": [
    "b4a-012",
-   "c2-x02"
+   "c2-014"
   ],
   "rule": "normal",
   "groups": [],
@@ -114162,7 +114306,8 @@
   "nameEn": "Delphox",
   "kind": "pokemon",
   "evolvesFrom": [
-   "b4a-011"
+   "b4a-011",
+   "c2-013"
   ],
   "evolvesTo": [],
   "rule": "normal",
@@ -117415,6 +117560,15 @@
     "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c1/171.webp",
     "released": "2026-10-29",
     "builderNr": 2182
+   },
+   {
+    "id": "c2-127",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "✵✵",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/127.jpg",
+    "released": "2026-12-16",
+    "prelim": true
    }
   ],
   "tags": [],
@@ -121412,7 +121566,8 @@
   "evolvesTo": [
    "a2a-017",
    "a3b-039",
-   "c1-078"
+   "c1-078",
+   "c2-054"
   ],
   "rule": "normal",
   "groups": [],
@@ -121459,7 +121614,8 @@
   "evolvesFrom": [
    "a2a-016",
    "a3b-038",
-   "c1-077"
+   "c1-077",
+   "c2-053"
   ],
   "evolvesTo": [],
   "rule": "normal",
@@ -122867,7 +123023,8 @@
    "a1-187",
    "a1a-058",
    "b1-181",
-   "c1-103"
+   "c1-103",
+   "c2-077"
   ],
   "rule": "normal",
   "groups": [],
@@ -122915,14 +123072,16 @@
    "a1-186",
    "a1a-057",
    "pb-005",
-   "c1-102"
+   "c1-102",
+   "c2-076"
   ],
   "evolvesTo": [
    "a1-188",
    "a1a-059",
    "b1-182",
    "c1-104",
-   "pb-006"
+   "pb-006",
+   "c2-078"
   ],
   "rule": "normal",
   "groups": [],
@@ -122971,7 +123130,8 @@
    "a1-187",
    "a1a-058",
    "b1-181",
-   "c1-103"
+   "c1-103",
+   "c2-077"
   ],
   "evolvesTo": [],
   "rule": "normal",
@@ -124480,7 +124640,7 @@
    "pb-074",
    "b4-050",
    "pa-112",
-   "c2-x07"
+   "c2-030"
   ],
   "rule": "normal",
   "groups": [],
@@ -125635,7 +125795,8 @@
   "kind": "pokemon",
   "evolvesFrom": [
    "a1a-013",
-   "b3-031"
+   "b3-031",
+   "c2-010"
   ],
   "evolvesTo": [],
   "rule": "normal",
@@ -126474,7 +126635,8 @@
   "evolvesFrom": [],
   "evolvesTo": [
    "a2-064",
-   "a4-079"
+   "a4-079",
+   "c2-040"
   ],
   "rule": "normal",
   "groups": [],
@@ -126689,7 +126851,8 @@
    "b2b-022",
    "b3b-021",
    "pb-082",
-   "pa-111"
+   "pa-111",
+   "c2-029"
   ],
   "evolvesTo": [],
   "rule": "normal",
@@ -127455,7 +127618,8 @@
   "evolvesFrom": [
    "a1-144",
    "a2b-038",
-   "b2-080"
+   "b2-080",
+   "c2-051"
   ],
   "evolvesTo": [],
   "rule": "normal",
@@ -129920,7 +130084,8 @@
   "evolvesFrom": [],
   "evolvesTo": [
    "a1-071",
-   "a4-042"
+   "a4-042",
+   "c2-018"
   ],
   "rule": "normal",
   "groups": [],
@@ -129966,7 +130131,8 @@
   "evolvesFrom": [],
   "evolvesTo": [
    "a4-065",
-   "b3-058"
+   "b3-058",
+   "c2-032"
   ],
   "rule": "normal",
   "groups": [],
@@ -130979,7 +131145,7 @@
    "pb-074",
    "b4-050",
    "pa-112",
-   "c2-x07"
+   "c2-030"
   ],
   "rule": "normal",
   "groups": [],
@@ -131033,7 +131199,8 @@
    "b2b-022",
    "b3b-021",
    "pb-082",
-   "pa-111"
+   "pa-111",
+   "c2-029"
   ],
   "evolvesTo": [],
   "rule": "ex",
@@ -131134,7 +131301,8 @@
   "evolvesFrom": [
    "a1-144",
    "a2b-038",
-   "b2-080"
+   "b2-080",
+   "c2-051"
   ],
   "evolvesTo": [],
   "rule": "normal",
@@ -131393,7 +131561,7 @@
    "pb-074",
    "b4-050",
    "pa-112",
-   "c2-x07"
+   "c2-030"
   ],
   "rule": "normal",
   "groups": [],
@@ -131617,7 +131785,8 @@
    "a1-187",
    "a1a-058",
    "b1-181",
-   "c1-103"
+   "c1-103",
+   "c2-077"
   ],
   "rule": "normal",
   "groups": [],
@@ -131673,7 +131842,8 @@
    "a1-187",
    "a1a-058",
    "b1-181",
-   "c1-103"
+   "c1-103",
+   "c2-077"
   ],
   "evolvesTo": [],
   "rule": "mega_ex",
@@ -135394,7 +135564,8 @@
   "evolvesTo": [
    "a1-180",
    "b3-120",
-   "b3a-042"
+   "b3a-042",
+   "c2-065"
   ],
   "rule": "normal",
   "groups": [],
@@ -135803,7 +135974,8 @@
    "b2b-022",
    "b3b-021",
    "pb-082",
-   "pa-111"
+   "pa-111",
+   "c2-029"
   ],
   "evolvesTo": [],
   "rule": "normal",
@@ -136267,7 +136439,8 @@
   "evolvesFrom": [],
   "evolvesTo": [
    "a3a-012",
-   "b4-035"
+   "b4-035",
+   "c2-061"
   ],
   "rule": "normal",
   "groups": [],
@@ -136322,7 +136495,7 @@
    "pb-074",
    "b4-050",
    "pa-112",
-   "c2-x07"
+   "c2-030"
   ],
   "rule": "normal",
   "groups": [],
@@ -137012,7 +137185,8 @@
   "kind": "pokemon",
   "evolvesFrom": [],
   "evolvesTo": [
-   "b4a-011"
+   "b4a-011",
+   "c2-013"
   ],
   "rule": "normal",
   "groups": [],
@@ -137953,7 +138127,8 @@
   "kind": "pokemon",
   "evolvesFrom": [],
   "evolvesTo": [
-   "b4a-011"
+   "b4a-011",
+   "c2-013"
   ],
   "rule": "normal",
   "groups": [],
@@ -137982,6 +138157,24 @@
     "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/sp1/017.webp",
     "released": "2026-10-29",
     "builderNr": 2306
+   },
+   {
+    "id": "c2-012",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/12.jpg",
+    "released": "2026-12-16",
+    "prelim": true
+   },
+   {
+    "id": "c2-090",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "☆",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/90.jpg",
+    "released": "2026-12-16",
+    "prelim": true
    }
   ],
   "tags": [],
@@ -138490,7 +138683,4409 @@
   "nameJa": "ミュウ"
  },
  {
-  "id": "c2-x01",
+  "id": "c2-001",
+  "nameEn": "Oddish",
+  "nameJa": "ナゾノクサ",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [
+   "a1-012",
+   "a2-002",
+   "a4-002",
+   "c2-002"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Stampede",
+    "textEn": "",
+    "tags": [],
+    "cost": {
+     "grass": 1
+    },
+    "costTotal": 1,
+    "costTyped": 1,
+    "damage": 20,
+    "damageVariable": false,
+    "nameJa": "ふむ",
+    "jaSource": "official"
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-001",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/1.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "grass",
+  "stage": "basic",
+  "points": 1,
+  "hp": 60,
+  "weakness": "fire",
+  "retreat": 1
+ },
+ {
+  "id": "c2-002",
+  "nameEn": "Gloom",
+  "nameJa": "クサイハナ",
+  "kind": "pokemon",
+  "evolvesFrom": [
+   "c2-001",
+   "a1-011",
+   "a2-001",
+   "a4-001"
+  ],
+  "evolvesTo": [
+   "a1-013",
+   "a2-003",
+   "a4-003",
+   "c2-003"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Slap",
+    "textEn": "",
+    "tags": [],
+    "cost": {
+     "grass": 1
+    },
+    "costTotal": 1,
+    "costTyped": 1,
+    "damage": 40,
+    "damageVariable": false,
+    "nameJa": "ビンタ",
+    "jaSource": "official"
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-002",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/2.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "grass",
+  "stage": "stage1",
+  "evolvesFromName": "Oddish",
+  "points": 1,
+  "hp": 70,
+  "weakness": "fire",
+  "retreat": 1
+ },
+ {
+  "id": "c2-003",
+  "nameEn": "Bellossom",
+  "nameJa": "キレイハナ",
+  "kind": "pokemon",
+  "evolvesFrom": [
+   "c2-002",
+   "a1-012",
+   "a2-002",
+   "a4-002"
+  ],
+  "evolvesTo": [],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Petal Blizzard",
+    "nameJa": "はなふぶき",
+    "textEn": "This attack does 40 damage to each of your opponent's Pokémon.",
+    "textJa": "相手のポケモン全員に40ダメージ。",
+    "jaSource": "official",
+    "tags": [],
+    "cost": {
+     "grass": 2
+    },
+    "costTotal": 2,
+    "costTyped": 2,
+    "damageVariable": false
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-003",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊◊◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/3.jpg",
+    "released": "2026-12-16"
+   },
+   {
+    "id": "c2-089",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "☆",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/89.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "grass",
+  "stage": "stage2",
+  "evolvesFromName": "Gloom",
+  "points": 1,
+  "hp": 130,
+  "weakness": "fire",
+  "retreat": 1
+ },
+ {
+  "id": "c2-004",
+  "nameEn": "Venonat",
+  "nameJa": "コンパン",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [
+   "a1-017",
+   "c2-005"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Beam",
+    "textEn": "",
+    "tags": [],
+    "cost": {
+     "colorless": 2
+    },
+    "costTotal": 2,
+    "costTyped": 0,
+    "damage": 30,
+    "damageVariable": false,
+    "nameJa": "ビーム",
+    "jaSource": "official"
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-004",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/4.jpg",
+    "released": "2026-12-16"
+   },
+   {
+    "id": "c2-117",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "✵",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/117.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "grass",
+  "stage": "basic",
+  "points": 1,
+  "hp": 60,
+  "weakness": "fire",
+  "retreat": 1
+ },
+ {
+  "id": "c2-005",
+  "nameEn": "Venomoth",
+  "nameJa": "モルフォン",
+  "kind": "pokemon",
+  "evolvesFrom": [
+   "c2-004",
+   "a1-016"
+  ],
+  "evolvesTo": [],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Flap",
+    "textEn": "",
+    "tags": [],
+    "cost": {
+     "colorless": 2
+    },
+    "costTotal": 2,
+    "costTyped": 0,
+    "damage": 50,
+    "damageVariable": false,
+    "nameJa": "はばたく",
+    "jaSource": "official"
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-005",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊◊◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/5.jpg",
+    "released": "2026-12-16"
+   },
+   {
+    "id": "c2-118",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "✵",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/118.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "grass",
+  "stage": "stage1",
+  "evolvesFromName": "Venonat",
+  "points": 1,
+  "hp": 80,
+  "weakness": "fire",
+  "retreat": 1,
+  "ability": {
+   "nameEn": "Stinging Scales",
+   "textEn": "Once during your turn, you may use this Ability. Do 10 damage to each of your opponent's Pokémon that has damage on it.",
+   "tags": [],
+   "nameJa": "どくりんぷん",
+   "textJa": "自分の番に1回使える。ダメカンがのっている相手のポケモン全員に、それぞれ10ダメージ。",
+   "jaSource": "machine"
+  }
+ },
+ {
+  "id": "c2-006",
+  "nameEn": "Shuckle",
+  "nameJa": "ツボツボ",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Double Whip",
+    "textEn": "Flip 2 coins. This attack does 30 damage for each heads.",
+    "tags": [],
+    "cost": {
+     "grass": 1
+    },
+    "costTotal": 1,
+    "costTyped": 1,
+    "damage": 30,
+    "damageVariable": true,
+    "nameJa": "ダブルウィップ",
+    "textJa": "コインを2回投げ、オモテの数×30ダメージ。",
+    "jaSource": "machine"
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-006",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/6.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "grass",
+  "stage": "basic",
+  "points": 1,
+  "hp": 80,
+  "weakness": "fire",
+  "retreat": 1
+ },
+ {
+  "id": "c2-007",
+  "nameEn": "Wimpod",
+  "nameJa": "コソクムシ",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [
+   "a3-022",
+   "c2-008"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Ram",
+    "textEn": "",
+    "tags": [],
+    "cost": {
+     "grass": 1,
+     "colorless": 1
+    },
+    "costTotal": 2,
+    "costTyped": 1,
+    "damage": 40,
+    "damageVariable": false,
+    "nameJa": "ぶつかる",
+    "jaSource": "official"
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-007",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/7.jpg",
+    "released": "2026-12-16"
+   },
+   {
+    "id": "c2-119",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "✵",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/119.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "grass",
+  "stage": "basic",
+  "points": 1,
+  "hp": 70,
+  "weakness": "fire",
+  "retreat": 2
+ },
+ {
+  "id": "c2-008",
+  "nameEn": "Golisopod",
+  "nameJa": "グソクムシャ",
+  "kind": "pokemon",
+  "evolvesFrom": [
+   "c2-007",
+   "a3-021"
+  ],
+  "evolvesTo": [],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Armor Press",
+    "textEn": "During your opponent's next turn, this Pokémon takes −30 damage from attacks.",
+    "tags": [],
+    "cost": {
+     "grass": 2,
+     "colorless": 1
+    },
+    "costTotal": 3,
+    "costTyped": 2,
+    "damage": 60,
+    "damageVariable": false,
+    "nameJa": "アーマープレス",
+    "textJa": "次の相手の番、このポケモンが受けるワザのダメージを-30する。",
+    "jaSource": "machine"
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-008",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/8.jpg",
+    "released": "2026-12-16"
+   },
+   {
+    "id": "c2-120",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "✵",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/120.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "grass",
+  "stage": "stage1",
+  "evolvesFromName": "Wimpod",
+  "points": 1,
+  "hp": 120,
+  "weakness": "fire",
+  "retreat": 2
+ },
+ {
+  "id": "c2-009",
+  "nameEn": "Dhelmise",
+  "nameJa": "ダダリン",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Push Down",
+    "textEn": "Switch out your opponent's Active Pokémon to the Bench. (Your opponent chooses the new Active Pokémon.)",
+    "tags": [],
+    "cost": {
+     "grass": 2
+    },
+    "costTotal": 2,
+    "costTyped": 2,
+    "damage": 50,
+    "damageVariable": false,
+    "nameJa": "おしだす",
+    "textJa": "相手のバトルポケモンをベンチポケモンと入れ替える。(バトル場に出すポケモンは相手が選ぶ。)",
+    "jaSource": "machine"
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-009",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/9.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "grass",
+  "stage": "basic",
+  "points": 1,
+  "hp": 100,
+  "weakness": "fire",
+  "retreat": 2
+ },
+ {
+  "id": "c2-010",
+  "nameEn": "Larvesta",
+  "nameJa": "メラルバ",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [
+   "b3-032",
+   "pa-028",
+   "c2-011"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Ram",
+    "textEn": "",
+    "tags": [],
+    "cost": {
+     "colorless": 1
+    },
+    "costTotal": 1,
+    "costTyped": 0,
+    "damage": 10,
+    "damageVariable": false,
+    "nameJa": "ぶつかる",
+    "jaSource": "official"
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-010",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/10.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "fire",
+  "stage": "basic",
+  "points": 1,
+  "hp": 70,
+  "weakness": "water",
+  "retreat": 2
+ },
+ {
+  "id": "c2-011",
+  "nameEn": "Volcarona",
+  "nameJa": "ウルガモス",
+  "kind": "pokemon",
+  "evolvesFrom": [
+   "c2-010",
+   "a1a-013",
+   "b3-031"
+  ],
+  "evolvesTo": [],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Heat Wave",
+    "textEn": "Your opponent's Active Pokémon is now Burned.",
+    "tags": [],
+    "cost": {
+     "colorless": 2
+    },
+    "costTotal": 2,
+    "costTyped": 0,
+    "damage": 30,
+    "damageVariable": false,
+    "nameJa": "ねっぷう",
+    "textJa": "相手のバトルポケモンをやけどにする。",
+    "jaSource": "official"
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-011",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/11.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "fire",
+  "stage": "stage1",
+  "evolvesFromName": "Larvesta",
+  "points": 1,
+  "hp": 120,
+  "weakness": "water",
+  "retreat": 2
+ },
+ {
+  "id": "c2-013",
+  "nameEn": "Braixen",
+  "nameJa": "テールナー",
+  "kind": "pokemon",
+  "evolvesFrom": [
+   "pb-093",
+   "sp1-017"
+  ],
+  "evolvesTo": [
+   "b4a-012",
+   "c2-014"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Alluring Fireball",
+    "textEn": "Switch in 1 of your opponent's Benched Pokémon to the Active Spot. If you do, this attack does 40 damage to the new Active Pokémon.",
+    "tags": [],
+    "cost": {
+     "fire": 2
+    },
+    "costTotal": 2,
+    "costTyped": 2,
+    "damageVariable": false,
+    "nameJa": "いざないのひだま",
+    "textJa": "相手のベンチポケモンを1匹選び、バトルポケモンと入れ替える。その場合、新しいバトルポケモンに40ダメージ。",
+    "jaSource": "machine"
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-013",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/13.jpg",
+    "released": "2026-12-16"
+   },
+   {
+    "id": "c2-091",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "☆",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/91.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "fire",
+  "stage": "stage1",
+  "evolvesFromName": "Fennekin",
+  "points": 1,
+  "hp": 90,
+  "weakness": "water",
+  "retreat": 1
+ },
+ {
+  "id": "c2-014",
+  "nameEn": "Mega Delphox ex",
+  "nameJa": "メガマフォクシーex",
+  "kind": "pokemon",
+  "evolvesFrom": [
+   "c2-013",
+   "b4a-011"
+  ],
+  "evolvesTo": [],
+  "rule": "mega_ex",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Mystic Flare",
+    "nameJa": "ミスティックフレア",
+    "textEn": "Your opponent's Active Pokémon is now Burned and Confused.",
+    "textJa": "相手のバトルポケモンをやけどとこんらんにする。",
+    "jaSource": "official",
+    "tags": [],
+    "cost": {
+     "fire": 2,
+     "colorless": 1
+    },
+    "costTotal": 3,
+    "costTyped": 2,
+    "damage": 110,
+    "damageVariable": false
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-014",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊◊◊◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/14.jpg",
+    "released": "2026-12-16"
+   },
+   {
+    "id": "c2-100",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "☆☆",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/100.jpg",
+    "released": "2026-12-16"
+   },
+   {
+    "id": "c2-109",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "☆☆",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/109.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "fire",
+  "type2": "psychic",
+  "stage": "stage2",
+  "evolvesFromName": "Braixen",
+  "points": 3,
+  "hp": 210,
+  "weakness": "water",
+  "retreat": 1
+ },
+ {
+  "id": "c2-015",
+  "nameEn": "Sizzlipede",
+  "nameJa": "ヤクデ",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [
+   "a1-052",
+   "c2-016"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Flare",
+    "textEn": "",
+    "tags": [],
+    "cost": {
+     "fire": 1,
+     "colorless": 1
+    },
+    "costTotal": 2,
+    "costTyped": 1,
+    "damage": 40,
+    "damageVariable": false,
+    "nameJa": "ほのお",
+    "jaSource": "official"
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-015",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/15.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "fire",
+  "stage": "basic",
+  "points": 1,
+  "hp": 70,
+  "weakness": "water",
+  "retreat": 2
+ },
+ {
+  "id": "c2-016",
+  "nameEn": "Centiskorch",
+  "nameJa": "マルヤクデ",
+  "kind": "pokemon",
+  "evolvesFrom": [
+   "c2-015",
+   "a1-051"
+  ],
+  "evolvesTo": [],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Heat Crawler",
+    "textEn": "",
+    "tags": [],
+    "cost": {
+     "fire": 3,
+     "colorless": 1
+    },
+    "costTotal": 4,
+    "costTyped": 3,
+    "damage": 120,
+    "damageVariable": false,
+    "nameJa": "ヒートクローラー",
+    "jaSource": "machine"
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-016",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/16.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "fire",
+  "stage": "stage1",
+  "evolvesFromName": "Sizzlipede",
+  "points": 1,
+  "hp": 120,
+  "weakness": "water",
+  "retreat": 3
+ },
+ {
+  "id": "c2-017",
+  "nameEn": "Horsea",
+  "nameJa": "タッツー",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [
+   "a1-071",
+   "a4-042",
+   "c2-018"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Razor Fin",
+    "textEn": "",
+    "tags": [],
+    "cost": {
+     "water": 1
+    },
+    "costTotal": 1,
+    "costTyped": 1,
+    "damage": 20,
+    "damageVariable": false,
+    "nameJa": "ひれカッター",
+    "jaSource": "official"
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-017",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/17.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "water",
+  "stage": "basic",
+  "points": 1,
+  "hp": 60,
+  "weakness": "lightning",
+  "retreat": 1
+ },
+ {
+  "id": "c2-018",
+  "nameEn": "Seadra",
+  "nameJa": "シードラ",
+  "kind": "pokemon",
+  "evolvesFrom": [
+   "c2-017",
+   "a1-070",
+   "a4-041",
+   "pa-094"
+  ],
+  "evolvesTo": [
+   "a4-043",
+   "c2-019"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Sharp Fin",
+    "textEn": "",
+    "tags": [],
+    "cost": {
+     "water": 1
+    },
+    "costTotal": 1,
+    "costTyped": 1,
+    "damage": 30,
+    "damageVariable": false,
+    "nameJa": "するどいヒレ",
+    "jaSource": "machine"
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-018",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/18.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "water",
+  "stage": "stage1",
+  "evolvesFromName": "Horsea",
+  "points": 1,
+  "hp": 80,
+  "weakness": "lightning",
+  "retreat": 1
+ },
+ {
+  "id": "c2-019",
+  "nameEn": "Kingdra",
+  "nameJa": "キングドラ",
+  "kind": "pokemon",
+  "evolvesFrom": [
+   "c2-018",
+   "a1-071",
+   "a4-042"
+  ],
+  "evolvesTo": [],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Aqua Burst",
+    "textEn": "This attack does 30 damage for each [W] Energy attached to this Pokémon.",
+    "tags": [],
+    "cost": {
+     "water": 1
+    },
+    "costTotal": 1,
+    "costTyped": 1,
+    "damage": 30,
+    "damageVariable": true,
+    "nameJa": "アクアバースト",
+    "textJa": "このポケモンの水エネルギーの数×30ダメージ。",
+    "jaSource": "machine"
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-019",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊◊◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/19.jpg",
+    "released": "2026-12-16"
+   },
+   {
+    "id": "c2-121",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "✵",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/121.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "water",
+  "stage": "stage2",
+  "evolvesFromName": "Seadra",
+  "points": 1,
+  "hp": 150,
+  "weakness": "lightning",
+  "retreat": 1
+ },
+ {
+  "id": "c2-020",
+  "nameEn": "Staryu",
+  "nameJa": "ヒトデマン",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [
+   "a1-075",
+   "a1-076",
+   "b4-033",
+   "c2-021"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Spinning Attack",
+    "textEn": "",
+    "tags": [],
+    "cost": {
+     "water": 2
+    },
+    "costTotal": 2,
+    "costTyped": 2,
+    "damage": 40,
+    "damageVariable": false,
+    "nameJa": "かいてんアタック",
+    "jaSource": "official"
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-020",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/20.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "water",
+  "stage": "basic",
+  "points": 1,
+  "hp": 60,
+  "weakness": "lightning",
+  "retreat": 1
+ },
+ {
+  "id": "c2-021",
+  "nameEn": "Mega Starmie ex",
+  "nameJa": "メガスターミーex",
+  "kind": "pokemon",
+  "evolvesFrom": [
+   "c2-020",
+   "a1-074",
+   "b4-032"
+  ],
+  "evolvesTo": [],
+  "rule": "mega_ex",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Galaxy Knuckle",
+    "textEn": "This Pokémon also does 20 damage to itself.",
+    "tags": [],
+    "cost": {
+     "water": 3
+    },
+    "costTotal": 3,
+    "costTyped": 3,
+    "damage": 150,
+    "damageVariable": false,
+    "nameJa": "ギャラクシーナックル",
+    "textJa": "このポケモンにも20ダメージ。",
+    "jaSource": "machine"
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-021",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊◊◊◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/21.jpg",
+    "released": "2026-12-16"
+   },
+   {
+    "id": "c2-101",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "☆☆",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/101.jpg",
+    "released": "2026-12-16"
+   },
+   {
+    "id": "c2-110",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "☆☆",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/110.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "water",
+  "stage": "stage1",
+  "evolvesFromName": "Staryu",
+  "points": 3,
+  "hp": 190,
+  "weakness": "lightning",
+  "retreat": 1
+ },
+ {
+  "id": "c2-022",
+  "nameEn": "Lapras",
+  "nameJa": "ラプラス",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Tornado Shot",
+    "textEn": "Discard a [W] Energy from this Pokémon, and this attack also does 30 damage to 1 of your opponent's Benched Pokémon.",
+    "tags": [],
+    "cost": {
+     "water": 2
+    },
+    "costTotal": 2,
+    "costTyped": 2,
+    "damage": 40,
+    "damageVariable": false,
+    "nameJa": "トルネードショット",
+    "textJa": "このポケモンから水エネルギーを1個トラッシュし、相手のベンチポケモン1匹にも30ダメージ。",
+    "jaSource": "machine"
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-022",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/22.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "water",
+  "stage": "basic",
+  "points": 1,
+  "hp": 100,
+  "weakness": "lightning",
+  "retreat": 2
+ },
+ {
+  "id": "c2-023",
+  "nameEn": "Wailmer",
+  "nameJa": "ホエルコ",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [
+   "b1-057",
+   "b4-037",
+   "c2-024"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Hold Still",
+    "textEn": "Heal 30 damage from this Pokémon.",
+    "tags": [],
+    "cost": {
+     "colorless": 2
+    },
+    "costTotal": 2,
+    "costTyped": 0,
+    "damageVariable": false,
+    "nameJa": "じっとする",
+    "textJa": "このポケモンのHPを30回復。",
+    "jaSource": "official"
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-023",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/23.jpg",
+    "released": "2026-12-16"
+   },
+   {
+    "id": "c2-122",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "✵",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/122.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "water",
+  "stage": "basic",
+  "points": 1,
+  "hp": 100,
+  "weakness": "lightning",
+  "retreat": 3
+ },
+ {
+  "id": "c2-024",
+  "nameEn": "Wailord",
+  "nameJa": "ホエルオー",
+  "kind": "pokemon",
+  "evolvesFrom": [
+   "c2-023",
+   "b1-056",
+   "b4-036"
+  ],
+  "evolvesTo": [],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Heavy Impact",
+    "textEn": "",
+    "tags": [],
+    "cost": {
+     "water": 2,
+     "colorless": 2
+    },
+    "costTotal": 4,
+    "costTyped": 2,
+    "damage": 100,
+    "damageVariable": false,
+    "nameJa": "ヘビーインパクト",
+    "jaSource": "official"
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-024",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/24.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "water",
+  "stage": "stage1",
+  "evolvesFromName": "Wailmer",
+  "points": 1,
+  "hp": 200,
+  "weakness": "lightning",
+  "retreat": 4
+ },
+ {
+  "id": "c2-025",
+  "nameEn": "Piplup ex",
+  "nameJa": "ポッチャマex",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [],
+  "rule": "ex",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Bratty Bubble",
+    "nameJa": "わんぱくバブル",
+    "textEn": "Take a [W] Energy from your Energy Zone and attach it to 1 of your Benched Pokémon.",
+    "textJa": "自分のエネルギーゾーンから水エネルギーを1個出し、ベンチポケモンにつける。",
+    "jaSource": "official",
+    "tags": [],
+    "cost": {
+     "water": 1
+    },
+    "costTotal": 1,
+    "costTyped": 1,
+    "damage": 40,
+    "damageVariable": false
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-025",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊◊◊◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/25.jpg",
+    "released": "2026-12-16"
+   },
+   {
+    "id": "c2-102",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "☆☆",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/102.jpg",
+    "released": "2026-12-16"
+   },
+   {
+    "id": "c2-111",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "☆☆",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/111.jpg",
+    "released": "2026-12-16"
+   },
+   {
+    "id": "c2-131",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "Crown Rare",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/131.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "water",
+  "stage": "basic",
+  "points": 2,
+  "hp": 120,
+  "weakness": "lightning",
+  "retreat": 1
+ },
+ {
+  "id": "c2-026",
+  "nameEn": "Wishiwashi",
+  "nameJa": "ヨワシ",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Dive",
+    "textEn": "Flip a coin. If heads, during your opponent's next turn, prevent all damage from—and effects of—attacks done to this Pokémon.",
+    "tags": [],
+    "cost": {
+     "water": 1
+    },
+    "costTotal": 1,
+    "costTyped": 1,
+    "damage": 40,
+    "damageVariable": false,
+    "nameJa": "ダイビング",
+    "textJa": "コインを1回投げオモテなら、次の相手の番、このポケモンはワザのダメージや効果を受けない。",
+    "jaSource": "official"
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-026",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/26.jpg",
+    "released": "2026-12-16"
+   },
+   {
+    "id": "c2-092",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "☆",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/92.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "water",
+  "stage": "basic",
+  "points": 1,
+  "hp": 30,
+  "weakness": "lightning",
+  "retreat": 1
+ },
+ {
+  "id": "c2-027",
+  "nameEn": "Mareanie",
+  "nameJa": "ヒドイデ",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [
+   "a3-116",
+   "b1-162",
+   "b3b-047",
+   "c2-028"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Peck",
+    "textEn": "",
+    "tags": [],
+    "cost": {
+     "water": 1
+    },
+    "costTotal": 1,
+    "costTyped": 1,
+    "damage": 20,
+    "damageVariable": false,
+    "nameJa": "つつく",
+    "jaSource": "official"
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-027",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/27.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "water",
+  "stage": "basic",
+  "points": 1,
+  "hp": 60,
+  "weakness": "lightning",
+  "retreat": 1
+ },
+ {
+  "id": "c2-028",
+  "nameEn": "Toxapex",
+  "nameJa": "ドヒドイデ",
+  "kind": "pokemon",
+  "evolvesFrom": [
+   "c2-027",
+   "a3-115",
+   "b1-161",
+   "b3b-046"
+  ],
+  "evolvesTo": [],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Pin Missile",
+    "textEn": "Flip 4 coins. This attack does 40 damage for each heads.",
+    "tags": [],
+    "cost": {
+     "water": 2
+    },
+    "costTotal": 2,
+    "costTyped": 2,
+    "damage": 40,
+    "damageVariable": true,
+    "nameJa": "ミサイルばり",
+    "textJa": "コインを4回投げ、オモテの数×40ダメージ。",
+    "jaSource": "official"
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-028",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/28.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "water",
+  "stage": "stage1",
+  "evolvesFromName": "Mareanie",
+  "points": 1,
+  "hp": 110,
+  "weakness": "lightning",
+  "retreat": 3
+ },
+ {
+  "id": "c2-029",
+  "nameEn": "Pikachu",
+  "nameJa": "ピカチュウ",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [
+   "a1-095",
+   "a1a-026",
+   "a3-058",
+   "b2-050",
+   "b2b-023",
+   "b4-050",
+   "pa-044",
+   "pa-112",
+   "pb-074",
+   "c2-030"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Volt Switch",
+    "textEn": "Switch this Pokémon with 1 of your Benched [L] Pokémon.",
+    "tags": [],
+    "cost": {
+     "lightning": 1
+    },
+    "costTotal": 1,
+    "costTyped": 1,
+    "damage": 20,
+    "damageVariable": false,
+    "nameJa": "ボルトチェンジ",
+    "textJa": "このポケモンをベンチの雷ポケモンと入れ替える。",
+    "jaSource": "official"
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-029",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/29.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "lightning",
+  "stage": "basic",
+  "points": 1,
+  "hp": 60,
+  "weakness": "fighting",
+  "retreat": 1
+ },
+ {
+  "id": "c2-030",
+  "nameEn": "Alolan Raichu",
+  "nameJa": "アローラライチュウ",
+  "kind": "pokemon",
+  "evolvesFrom": [
+   "c2-029",
+   "a1a-025",
+   "a3-057",
+   "b2-049",
+   "b2b-022",
+   "b3b-021",
+   "pa-009",
+   "pa-111",
+   "pb-001",
+   "pb-082"
+  ],
+  "evolvesTo": [],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Zip-Zap Surfing",
+    "nameJa": "ビリビリサーフ",
+    "textEn": "During this turn, if this Pokémon moved from your Bench to the Active Spot, your opponent's Active Pokémon is now Paralyzed.",
+    "textJa": "この番、このポケモンがベンチからバトル場に出ていたなら、相手のバトルポケモンをマヒにする。",
+    "jaSource": "official",
+    "tags": [],
+    "cost": {
+     "lightning": 3
+    },
+    "costTotal": 3,
+    "costTyped": 3,
+    "damage": 80,
+    "damageVariable": false
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-030",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊◊◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/30.jpg",
+    "released": "2026-12-16"
+   },
+   {
+    "id": "c2-115",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "☆☆☆",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/115.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "lightning",
+  "stage": "stage1",
+  "evolvesFromName": "Pikachu",
+  "points": 1,
+  "hp": 110,
+  "weakness": "fighting",
+  "retreat": 2
+ },
+ {
+  "id": "c2-031",
+  "nameEn": "Chinchou",
+  "nameJa": "チョンチー",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [
+   "a4-065",
+   "b3-058",
+   "c2-032"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Gentle Slap",
+    "textEn": "",
+    "tags": [],
+    "cost": {
+     "colorless": 2
+    },
+    "costTotal": 2,
+    "costTyped": 0,
+    "damage": 30,
+    "damageVariable": false,
+    "nameJa": "ひっぱたく",
+    "jaSource": "official"
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-031",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/31.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "lightning",
+  "stage": "basic",
+  "points": 1,
+  "hp": 70,
+  "weakness": "fighting",
+  "retreat": 1
+ },
+ {
+  "id": "c2-032",
+  "nameEn": "Lanturn",
+  "nameJa": "ランターン",
+  "kind": "pokemon",
+  "evolvesFrom": [
+   "c2-031",
+   "a4-064",
+   "b3-057",
+   "pa-095"
+  ],
+  "evolvesTo": [],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Aqua Spark",
+    "textEn": "If this Pokémon has any [W] Energy attached, this attack does 60 more damage.",
+    "tags": [],
+    "cost": {
+     "lightning": 1,
+     "colorless": 2
+    },
+    "costTotal": 3,
+    "costTyped": 1,
+    "damage": 60,
+    "damageVariable": true,
+    "nameJa": "アクアスパーク",
+    "textJa": "このポケモンに水エネルギーがついているなら、60ダメージ追加。",
+    "jaSource": "machine"
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-032",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/32.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "lightning",
+  "stage": "stage1",
+  "evolvesFromName": "Chinchou",
+  "points": 1,
+  "hp": 120,
+  "weakness": "fighting",
+  "retreat": 3
+ },
+ {
+  "id": "c2-033",
+  "nameEn": "Rotom",
+  "nameJa": "ロトム",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Junk Spark",
+    "nameJa": "ジャンクスパーク",
+    "textEn": "This attack does 10 more damage for each Item card in your discard pile.",
+    "textJa": "自分のトラッシュにあるグッズの枚数×10ダメージ追加。",
+    "jaSource": "official",
+    "tags": [],
+    "cost": {
+     "lightning": 2
+    },
+    "costTotal": 2,
+    "costTyped": 2,
+    "damage": 10,
+    "damageVariable": true
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-033",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/33.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "lightning",
+  "stage": "basic",
+  "points": 1,
+  "hp": 70,
+  "weakness": "fighting",
+  "retreat": 1
+ },
+ {
+  "id": "c2-034",
+  "nameEn": "Tynamo",
+  "nameJa": "シビシラス",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [
+   "a1-108",
+   "a4a-027",
+   "b4-057",
+   "c2-035"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Thunder Wave",
+    "textEn": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed.",
+    "tags": [],
+    "cost": {
+     "lightning": 1
+    },
+    "costTotal": 1,
+    "costTyped": 1,
+    "damage": 10,
+    "damageVariable": false,
+    "nameJa": "でんじは",
+    "textJa": "コインを1回投げオモテなら、相手のバトルポケモンをマヒにする。",
+    "jaSource": "machine"
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-034",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/34.jpg",
+    "released": "2026-12-16"
+   },
+   {
+    "id": "c2-123",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "✵",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/123.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "lightning",
+  "stage": "basic",
+  "points": 1,
+  "hp": 40,
+  "weakness": "fighting",
+  "retreat": 1
+ },
+ {
+  "id": "c2-035",
+  "nameEn": "Eelektrik",
+  "nameJa": "シビビール",
+  "kind": "pokemon",
+  "evolvesFrom": [
+   "c2-034",
+   "a1-107",
+   "a4a-026",
+   "b4-056"
+  ],
+  "evolvesTo": [
+   "a1-109",
+   "a4a-028",
+   "b4-058",
+   "c2-036"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Static Shock",
+    "textEn": "",
+    "tags": [],
+    "cost": {
+     "lightning": 1
+    },
+    "costTotal": 1,
+    "costTyped": 1,
+    "damage": 30,
+    "damageVariable": false,
+    "nameJa": "バチバチ",
+    "jaSource": "official"
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-035",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/35.jpg",
+    "released": "2026-12-16"
+   },
+   {
+    "id": "c2-124",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "✵",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/124.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "lightning",
+  "stage": "stage1",
+  "evolvesFromName": "Tynamo",
+  "points": 1,
+  "hp": 80,
+  "weakness": "fighting",
+  "retreat": 1
+ },
+ {
+  "id": "c2-036",
+  "nameEn": "Mega Eelektross ex",
+  "nameJa": "メガシビルドンex",
+  "kind": "pokemon",
+  "evolvesFrom": [
+   "c2-035",
+   "a1-108",
+   "a4a-027",
+   "b4-057"
+  ],
+  "evolvesTo": [],
+  "rule": "mega_ex",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Thunderstrike Cannon",
+    "textEn": "If this Pokémon has at least 2 extra [L] Energy attached, this attack does 80 more damage.",
+    "tags": [],
+    "cost": {
+     "lightning": 3
+    },
+    "costTotal": 3,
+    "costTyped": 3,
+    "damage": 120,
+    "damageVariable": true,
+    "nameJa": "サンダーキャノン",
+    "textJa": "追加で雷エネルギーが2個ついているなら、80ダメージ追加。",
+    "jaSource": "machine"
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-036",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊◊◊◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/36.jpg",
+    "released": "2026-12-16"
+   },
+   {
+    "id": "c2-103",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "☆☆",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/103.jpg",
+    "released": "2026-12-16"
+   },
+   {
+    "id": "c2-112",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "☆☆",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/112.jpg",
+    "released": "2026-12-16"
+   },
+   {
+    "id": "c2-130",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "✵✵",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/130.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "lightning",
+  "stage": "stage2",
+  "evolvesFromName": "Eelektrik",
+  "points": 3,
+  "hp": 220,
+  "weakness": "fighting",
+  "retreat": 3
+ },
+ {
+  "id": "c2-037",
+  "nameEn": "Stunfisk",
+  "nameJa": "マッギョ",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Flop",
+    "textEn": "",
+    "tags": [],
+    "cost": {
+     "lightning": 1
+    },
+    "costTotal": 1,
+    "costTyped": 1,
+    "damage": 20,
+    "damageVariable": false,
+    "nameJa": "はねまわる",
+    "jaSource": "official"
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-037",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/37.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "lightning",
+  "stage": "basic",
+  "points": 1,
+  "hp": 90,
+  "weakness": "fighting",
+  "retreat": 2,
+  "ability": {
+   "nameEn": "Body Trap",
+   "textEn": "If this Pokémon is in the Active Spot and is damaged by an attack from your opponent's Pokémon, do 20 damage to the Attacking Pokémon.",
+   "tags": [],
+   "nameJa": "ボディトラップ",
+   "textJa": "このポケモンが、バトル場で相手のポケモンからワザのダメージを受けたとき、ワザを使ったポケモンに20ダメージ。",
+   "jaSource": "machine"
+  }
+ },
+ {
+  "id": "c2-038",
+  "nameEn": "Morpeko",
+  "nameJa": "モルペコ",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Electro Ball",
+    "textEn": "",
+    "tags": [],
+    "cost": {
+     "lightning": 1
+    },
+    "costTotal": 1,
+    "costTyped": 1,
+    "damage": 40,
+    "damageVariable": false,
+    "nameJa": "エレキボール",
+    "jaSource": "official"
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-038",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/38.jpg",
+    "released": "2026-12-16"
+   },
+   {
+    "id": "c2-125",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "✵",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/125.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "lightning",
+  "stage": "basic",
+  "points": 1,
+  "hp": 60,
+  "weakness": "fighting",
+  "retreat": 1
+ },
+ {
+  "id": "c2-039",
+  "nameEn": "Togepi",
+  "nameJa": "トゲピー",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [
+   "a2-064",
+   "a4-079",
+   "c2-040"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Fairy Wind",
+    "textEn": "",
+    "tags": [],
+    "cost": {
+     "colorless": 1
+    },
+    "costTotal": 1,
+    "costTyped": 0,
+    "damage": 10,
+    "damageVariable": false,
+    "nameJa": "ようせいのかぜ",
+    "jaSource": "official"
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-039",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/39.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "psychic",
+  "stage": "basic",
+  "points": 1,
+  "hp": 60,
+  "weakness": "metal",
+  "retreat": 1
+ },
+ {
+  "id": "c2-040",
+  "nameEn": "Togetic",
+  "nameJa": "トゲチック",
+  "kind": "pokemon",
+  "evolvesFrom": [
+   "c2-039",
+   "a4-078",
+   "pa-041"
+  ],
+  "evolvesTo": [
+   "a2-065",
+   "a4-080",
+   "c2-041"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Flap",
+    "textEn": "",
+    "tags": [],
+    "cost": {
+     "colorless": 1
+    },
+    "costTotal": 1,
+    "costTyped": 0,
+    "damage": 20,
+    "damageVariable": false,
+    "nameJa": "はばたく",
+    "jaSource": "official"
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-040",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/40.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "psychic",
+  "stage": "stage1",
+  "evolvesFromName": "Togepi",
+  "points": 1,
+  "hp": 90,
+  "weakness": "metal",
+  "retreat": 1
+ },
+ {
+  "id": "c2-041",
+  "nameEn": "Togekiss",
+  "nameJa": "トゲキッス",
+  "kind": "pokemon",
+  "evolvesFrom": [
+   "c2-040",
+   "a2-064",
+   "a4-079"
+  ],
+  "evolvesTo": [],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Speed Wing",
+    "textEn": "",
+    "tags": [],
+    "cost": {
+     "colorless": 2
+    },
+    "costTotal": 2,
+    "costTyped": 0,
+    "damage": 60,
+    "damageVariable": false,
+    "nameJa": "スピードウイング",
+    "jaSource": "official"
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-041",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊◊◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/41.jpg",
+    "released": "2026-12-16"
+   },
+   {
+    "id": "c2-093",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "☆",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/93.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "psychic",
+  "stage": "stage2",
+  "evolvesFromName": "Togetic",
+  "points": 1,
+  "hp": 140,
+  "weakness": "metal",
+  "retreat": 1,
+  "ability": {
+   "nameEn": "Cheering Tailwind",
+   "textEn": "As long as this Pokémon is in play, attacks used by your Basic Pokémon do +30 damage to your opponent's Active Pokémon.",
+   "tags": [],
+   "nameJa": "おいかぜエール",
+   "textJa": "このポケモンが場にいるかぎり、自分のたねポケモンが使うワザの、相手のバトルポケモンへのダメージを+30する。",
+   "jaSource": "machine"
+  }
+ },
+ {
+  "id": "c2-042",
+  "nameEn": "Natu",
+  "nameJa": "ネイティ",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [
+   "a4-082",
+   "b1-098",
+   "c2-043"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Triple Strike",
+    "textEn": "Flip 3 coins. This attack does 10 damage for each heads.",
+    "tags": [],
+    "cost": {
+     "psychic": 1
+    },
+    "costTotal": 1,
+    "costTyped": 1,
+    "damage": 10,
+    "damageVariable": true,
+    "nameJa": "トリプルアタック",
+    "textJa": "コインを3回投げ、オモテの数×10ダメージ。",
+    "jaSource": "machine"
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-042",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/42.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "psychic",
+  "stage": "basic",
+  "points": 1,
+  "hp": 60,
+  "weakness": "darkness",
+  "retreat": 1
+ },
+ {
+  "id": "c2-043",
+  "nameEn": "Xatu",
+  "nameJa": "ネイティオ",
+  "kind": "pokemon",
+  "evolvesFrom": [
+   "c2-042",
+   "a4-081",
+   "b1-097"
+  ],
+  "evolvesTo": [],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Psychic",
+    "textEn": "This attack does 40 more damage for each Energy attached to your opponent's Active Pokémon.",
+    "tags": [],
+    "cost": {
+     "psychic": 2
+    },
+    "costTotal": 2,
+    "costTyped": 2,
+    "damage": 10,
+    "damageVariable": true,
+    "nameJa": "サイコキネシス",
+    "textJa": "相手のバトルポケモンのエネルギーの数x40ダメージ追加。",
+    "jaSource": "official"
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-043",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/43.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "psychic",
+  "stage": "stage1",
+  "evolvesFromName": "Natu",
+  "points": 1,
+  "hp": 80,
+  "weakness": "darkness",
+  "retreat": 1
+ },
+ {
+  "id": "c2-044",
+  "nameEn": "Sigilyph",
+  "nameJa": "シンボラー",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Powerjack",
+    "textEn": "If your opponent's Active Pokémon has an Ability, this attack does 40 more damage.",
+    "tags": [],
+    "cost": {
+     "colorless": 1
+    },
+    "costTotal": 1,
+    "costTyped": 0,
+    "damage": 10,
+    "damageVariable": true,
+    "nameJa": "パワージャック",
+    "textJa": "相手のバトルポケモンが特性を持っているなら、40ダメージ追加。",
+    "jaSource": "machine"
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-044",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/44.jpg",
+    "released": "2026-12-16"
+   },
+   {
+    "id": "c2-126",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "✵",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/126.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "psychic",
+  "stage": "basic",
+  "points": 1,
+  "hp": 80,
+  "weakness": "darkness",
+  "retreat": 1
+ },
+ {
+  "id": "c2-045",
+  "nameEn": "Frillish",
+  "nameJa": "プルリル",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [
+   "a4a-039",
+   "b1-069",
+   "c2-046"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Rain Splash",
+    "textEn": "",
+    "tags": [],
+    "cost": {
+     "colorless": 2
+    },
+    "costTotal": 2,
+    "costTyped": 0,
+    "damage": 30,
+    "damageVariable": false,
+    "nameJa": "みずかけ",
+    "jaSource": "official"
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-045",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/45.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "psychic",
+  "stage": "basic",
+  "points": 1,
+  "hp": 60,
+  "weakness": "darkness",
+  "retreat": 1
+ },
+ {
+  "id": "c2-046",
+  "nameEn": "Jellicent",
+  "nameJa": "ブルンゲル",
+  "kind": "pokemon",
+  "evolvesFrom": [
+   "c2-045",
+   "a4a-038",
+   "b1-068"
+  ],
+  "evolvesTo": [],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Wave Splash",
+    "textEn": "",
+    "tags": [],
+    "cost": {
+     "colorless": 3
+    },
+    "costTotal": 3,
+    "costTyped": 0,
+    "damage": 70,
+    "damageVariable": false,
+    "nameJa": "スプラッシュ",
+    "jaSource": "official"
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-046",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/46.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "psychic",
+  "stage": "stage1",
+  "evolvesFromName": "Frillish",
+  "points": 1,
+  "hp": 120,
+  "weakness": "darkness",
+  "retreat": 2
+ },
+ {
+  "id": "c2-047",
+  "nameEn": "Hoopa",
+  "nameJa": "フーパ",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Devilish Hands",
+    "textEn": "1 of your opponent's Pokémon is chosen at random 6 times. For each time a Pokémon was chosen, do 20 damage to it.",
+    "tags": [],
+    "cost": {
+     "psychic": 3
+    },
+    "costTotal": 3,
+    "costTyped": 3,
+    "damageVariable": false,
+    "nameJa": "いじげんのて",
+    "textJa": "相手のポケモンがランダムに6回選ばれ、選ばれるたびに、そのポケモンに20ダメージ。",
+    "jaSource": "machine"
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-047",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊◊◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/47.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "psychic",
+  "stage": "basic",
+  "points": 1,
+  "hp": 120,
+  "weakness": "darkness",
+  "retreat": 2
+ },
+ {
+  "id": "c2-048",
+  "nameEn": "Sinistea",
+  "nameJa": "ヤバチャ",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [
+   "b2-075",
+   "c2-049"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Dual Draw",
+    "textEn": "Each player draws a card.",
+    "tags": [],
+    "cost": {
+     "colorless": 1
+    },
+    "costTotal": 1,
+    "costTyped": 0,
+    "damageVariable": false,
+    "nameJa": "ダブルドロー",
+    "textJa": "おたがいのプレイヤーは、それぞれ自分の山札を1枚引く。",
+    "jaSource": "machine"
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-048",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/48.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "psychic",
+  "stage": "basic",
+  "points": 1,
+  "hp": 30,
+  "weakness": "darkness",
+  "retreat": 1
+ },
+ {
+  "id": "c2-049",
+  "nameEn": "Polteageist",
+  "nameJa": "ポットデス",
+  "kind": "pokemon",
+  "evolvesFrom": [
+   "c2-048",
+   "b2-074"
+  ],
+  "evolvesTo": [],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Poltergeist",
+    "textEn": "Look at your opponent's hand, and this attack does 40 damage for each Trainer card you find there.",
+    "tags": [],
+    "cost": {
+     "psychic": 1
+    },
+    "costTotal": 1,
+    "costTyped": 1,
+    "damage": 40,
+    "damageVariable": true,
+    "nameJa": "ポルターガイスト",
+    "textJa": "相手の手札を見て、その中のトレーナーズの枚数×40ダメージ。",
+    "jaSource": "machine"
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-049",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/49.jpg",
+    "released": "2026-12-16"
+   },
+   {
+    "id": "c2-094",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "☆",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/94.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "psychic",
+  "stage": "stage1",
+  "evolvesFromName": "Sinistea",
+  "points": 1,
+  "hp": 80,
+  "weakness": "darkness",
+  "retreat": 1
+ },
+ {
+  "id": "c2-050",
+  "nameEn": "Machop",
+  "nameJa": "ワンリキー",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [
+   "a1-144",
+   "a2b-038",
+   "b2-080",
+   "c2-051"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Training",
+    "textEn": "Take a [F] Energy from your Energy Zone and attach it to this Pokémon.",
+    "tags": [],
+    "cost": {
+     "fighting": 1
+    },
+    "costTotal": 1,
+    "costTyped": 1,
+    "damageVariable": false,
+    "nameJa": "たんれん",
+    "textJa": "自分のエネルギーゾーンから闘エネルギーを1個出し、このポケモンにつける。",
+    "jaSource": "machine"
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-050",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/50.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "fighting",
+  "stage": "basic",
+  "points": 1,
+  "hp": 70,
+  "weakness": "psychic",
+  "retreat": 2
+ },
+ {
+  "id": "c2-051",
+  "nameEn": "Machoke",
+  "nameJa": "ゴーリキー",
+  "kind": "pokemon",
+  "evolvesFrom": [
+   "c2-050",
+   "a1-143",
+   "a2b-037",
+   "b2-079"
+  ],
+  "evolvesTo": [
+   "a1-145",
+   "a1-146",
+   "b2-081",
+   "pa-055",
+   "pa-114",
+   "c2-052"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Beatdown",
+    "textEn": "",
+    "tags": [],
+    "cost": {
+     "fighting": 3
+    },
+    "costTotal": 3,
+    "costTyped": 3,
+    "damage": 70,
+    "damageVariable": false,
+    "nameJa": "ぶちのめす",
+    "jaSource": "machine"
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-051",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/51.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "fighting",
+  "stage": "stage1",
+  "evolvesFromName": "Machop",
+  "points": 1,
+  "hp": 100,
+  "weakness": "psychic",
+  "retreat": 2
+ },
+ {
+  "id": "c2-052",
+  "nameEn": "Machamp",
+  "nameJa": "カイリキー",
+  "kind": "pokemon",
+  "evolvesFrom": [
+   "c2-051",
+   "a1-144",
+   "a2b-038",
+   "b2-080"
+  ],
+  "evolvesTo": [],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Goal-Saving Chop",
+    "textEn": "During your opponent's next turn, they can't get any points.",
+    "tags": [],
+    "cost": {
+     "fighting": 3,
+     "colorless": 1
+    },
+    "costTotal": 4,
+    "costTyped": 3,
+    "damage": 100,
+    "damageVariable": false,
+    "nameJa": "ゴールキープチョップ",
+    "textJa": "次の相手の番、相手はポイントを得られない。",
+    "jaSource": "machine"
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-052",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊◊◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/52.jpg",
+    "released": "2026-12-16"
+   },
+   {
+    "id": "c2-095",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "☆",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/95.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "fighting",
+  "stage": "stage2",
+  "evolvesFromName": "Machoke",
+  "points": 1,
+  "hp": 150,
+  "weakness": "psychic",
+  "retreat": 3
+ },
+ {
+  "id": "c2-053",
+  "nameEn": "Barboach",
+  "nameJa": "ドジョッチ",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [
+   "a2a-017",
+   "a3b-039",
+   "c1-078",
+   "c2-054"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Slight Intrusion",
+    "textEn": "This Pokémon also does 10 damage to itself.",
+    "tags": [],
+    "cost": {
+     "fighting": 1
+    },
+    "costTotal": 1,
+    "costTyped": 1,
+    "damage": 30,
+    "damageVariable": false,
+    "nameJa": "ちょっとつっこむ",
+    "textJa": "このポケモンにも10ダメージ。",
+    "jaSource": "official"
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-053",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/53.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "fighting",
+  "stage": "basic",
+  "points": 1,
+  "hp": 70,
+  "weakness": "grass",
+  "retreat": 2
+ },
+ {
+  "id": "c2-054",
+  "nameEn": "Whiscash",
+  "nameJa": "ナマズン",
+  "kind": "pokemon",
+  "evolvesFrom": [
+   "c2-053",
+   "a2a-016",
+   "a3b-038",
+   "c1-077"
+  ],
+  "evolvesTo": [],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Fight Back",
+    "textEn": "If this Pokémon has damage on it, this attack does 60 more damage.",
+    "tags": [],
+    "cost": {
+     "fighting": 2
+    },
+    "costTotal": 2,
+    "costTyped": 2,
+    "damage": 40,
+    "damageVariable": true,
+    "nameJa": "やりかえす",
+    "textJa": "このポケモンがダメージを受けているなら、60ダメージ追加。",
+    "jaSource": "official"
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-054",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/54.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "fighting",
+  "stage": "stage1",
+  "evolvesFromName": "Barboach",
+  "points": 1,
+  "hp": 120,
+  "weakness": "grass",
+  "retreat": 3
+ },
+ {
+  "id": "c2-055",
+  "nameEn": "Baltoy",
+  "nameJa": "ヤジロン",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [
+   "a3a-031",
+   "c2-056"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Sand Spray",
+    "textEn": "",
+    "tags": [],
+    "cost": {
+     "colorless": 1
+    },
+    "costTotal": 1,
+    "costTyped": 0,
+    "damage": 20,
+    "damageVariable": false,
+    "nameJa": "すなしぶき",
+    "jaSource": "official"
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-055",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/55.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "fighting",
+  "stage": "basic",
+  "points": 1,
+  "hp": 60,
+  "weakness": "grass",
+  "retreat": 1
+ },
+ {
+  "id": "c2-056",
+  "nameEn": "Claydol",
+  "nameJa": "ネンドール",
+  "kind": "pokemon",
+  "evolvesFrom": [
+   "c2-055",
+   "a3a-030"
+  ],
+  "evolvesTo": [],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Spinning Attack",
+    "textEn": "",
+    "tags": [],
+    "cost": {
+     "colorless": 2
+    },
+    "costTotal": 2,
+    "costTyped": 0,
+    "damage": 40,
+    "damageVariable": false,
+    "nameJa": "かいてんアタック",
+    "jaSource": "official"
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-056",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/56.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "fighting",
+  "stage": "stage1",
+  "evolvesFromName": "Baltoy",
+  "points": 1,
+  "hp": 100,
+  "weakness": "grass",
+  "retreat": 2,
+  "ability": {
+   "nameEn": "Seal in Clay",
+   "textEn": "As long as this Pokémon is in play, each player can't attach any Pokémon Tools from their hand.",
+   "tags": [],
+   "nameJa": "どろのふういん",
+   "textJa": "このポケモンが場にいるかぎり、おたがいのプレイヤーは、手札から「ポケモンのどうぐ」をつけられない。",
+   "jaSource": "machine"
+  }
+ },
+ {
+  "id": "c2-057",
+  "nameEn": "Relicanth",
+  "nameJa": "ジーランス",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Dive",
+    "textEn": "Flip a coin. If heads, during your opponent's next turn, prevent all damage from—and effects of—attacks done to this Pokémon.",
+    "tags": [],
+    "cost": {
+     "colorless": 3
+    },
+    "costTotal": 3,
+    "costTyped": 0,
+    "damage": 50,
+    "damageVariable": false,
+    "nameJa": "ダイビング",
+    "textJa": "コインを1回投げオモテなら、次の相手の番、このポケモンはワザのダメージや効果を受けない。",
+    "jaSource": "official"
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-057",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/57.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "fighting",
+  "stage": "basic",
+  "points": 1,
+  "hp": 90,
+  "weakness": "grass",
+  "retreat": 1
+ },
+ {
+  "id": "c2-058",
+  "nameEn": "Sandygast",
+  "nameJa": "スナバァ",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [
+   "a3-082",
+   "a3a-036",
+   "b1-144",
+   "b3b-040",
+   "c2-059"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Hook",
+    "nameJa": "ひっかける",
+    "textEn": "",
+    "jaSource": "official",
+    "tags": [],
+    "cost": {
+     "fighting": 1,
+     "colorless": 2
+    },
+    "costTotal": 3,
+    "costTyped": 1,
+    "damage": 50,
+    "damageVariable": false
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-058",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/58.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "fighting",
+  "stage": "basic",
+  "points": 1,
+  "hp": 80,
+  "weakness": "grass",
+  "retreat": 2
+ },
+ {
+  "id": "c2-059",
+  "nameEn": "Palossand",
+  "nameJa": "シロデスナ",
+  "kind": "pokemon",
+  "evolvesFrom": [
+   "c2-058",
+   "a3-081",
+   "a3a-035",
+   "b1-143",
+   "b3b-039"
+  ],
+  "evolvesTo": [],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Spooky Sand",
+    "textEn": "",
+    "tags": [],
+    "cost": {
+     "fighting": 1,
+     "colorless": 3
+    },
+    "costTotal": 4,
+    "costTyped": 1,
+    "damage": 100,
+    "damageVariable": false,
+    "nameJa": "あやしいすな",
+    "jaSource": "machine"
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-059",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/59.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "fighting",
+  "stage": "stage1",
+  "evolvesFromName": "Sandygast",
+  "points": 1,
+  "hp": 140,
+  "weakness": "grass",
+  "retreat": 4
+ },
+ {
+  "id": "c2-060",
+  "nameEn": "Carvanha",
+  "nameJa": "キバニア",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [
+   "a3a-012",
+   "b4-035",
+   "c2-061"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Darkness Fang",
+    "textEn": "",
+    "tags": [],
+    "cost": {
+     "darkness": 2
+    },
+    "costTotal": 2,
+    "costTyped": 2,
+    "damage": 40,
+    "damageVariable": false,
+    "nameJa": "やみのキバ",
+    "jaSource": "official"
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-060",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/60.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "darkness",
+  "stage": "basic",
+  "points": 1,
+  "hp": 60,
+  "weakness": "grass",
+  "retreat": 1
+ },
+ {
+  "id": "c2-061",
+  "nameEn": "Sharpedo",
+  "nameJa": "サメハダー",
+  "kind": "pokemon",
+  "evolvesFrom": [
+   "c2-060",
+   "a3a-011",
+   "b4-034",
+   "pb-081"
+  ],
+  "evolvesTo": [],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Crunch",
+    "textEn": "Discard a random Energy from your opponent's Active Pokémon.",
+    "tags": [],
+    "cost": {
+     "darkness": 3
+    },
+    "costTotal": 3,
+    "costTyped": 3,
+    "damage": 70,
+    "damageVariable": false,
+    "nameJa": "かみくだく",
+    "textJa": "相手のバトルポケモンからエネルギーをランダムに1個トラッシュ。",
+    "jaSource": "official"
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-061",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/61.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "darkness",
+  "stage": "stage1",
+  "evolvesFromName": "Carvanha",
+  "points": 1,
+  "hp": 100,
+  "weakness": "grass",
+  "retreat": 1
+ },
+ {
+  "id": "c2-062",
+  "nameEn": "Purrloin",
+  "nameJa": "チョロネコ",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [
+   "a1a-052",
+   "a3b-046",
+   "b1a-048",
+   "b2-105",
+   "c2-063"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Cat Kick",
+    "textEn": "",
+    "tags": [],
+    "cost": {
+     "darkness": 1
+    },
+    "costTotal": 1,
+    "costTyped": 1,
+    "damage": 30,
+    "damageVariable": false,
+    "nameJa": "ねこキック",
+    "jaSource": "official"
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-062",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/62.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "darkness",
+  "stage": "basic",
+  "points": 1,
+  "hp": 50,
+  "weakness": "grass",
+  "retreat": 1
+ },
+ {
+  "id": "c2-063",
+  "nameEn": "Liepard",
+  "nameJa": "レパルダス",
+  "kind": "pokemon",
+  "evolvesFrom": [
+   "c2-062",
+   "a1a-051",
+   "a3b-045",
+   "b1a-047",
+   "b2-104"
+  ],
+  "evolvesTo": [],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Spike Draw",
+    "textEn": "Draw a card.",
+    "tags": [],
+    "cost": {
+     "darkness": 1
+    },
+    "costTotal": 1,
+    "costTyped": 1,
+    "damage": 30,
+    "damageVariable": false,
+    "nameJa": "スパイクドロー",
+    "textJa": "自分の山札を1枚引く。",
+    "jaSource": "official"
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-063",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/63.jpg",
+    "released": "2026-12-16"
+   },
+   {
+    "id": "c2-096",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "☆",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/96.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "darkness",
+  "stage": "stage1",
+  "evolvesFromName": "Purrloin",
+  "points": 1,
+  "hp": 90,
+  "weakness": "grass",
+  "retreat": 1
+ },
+ {
+  "id": "c2-064",
+  "nameEn": "Pawniard",
+  "nameJa": "コマタナ",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [
+   "a1-180",
+   "b3-120",
+   "b3a-042",
+   "c2-065"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Cut",
+    "textEn": "",
+    "tags": [],
+    "cost": {
+     "darkness": 1
+    },
+    "costTotal": 1,
+    "costTyped": 1,
+    "damage": 20,
+    "damageVariable": false,
+    "nameJa": "いあいぎり",
+    "jaSource": "official"
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-064",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/64.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "darkness",
+  "stage": "basic",
+  "points": 1,
+  "hp": 60,
+  "weakness": "grass",
+  "retreat": 1
+ },
+ {
+  "id": "c2-065",
+  "nameEn": "Bisharp",
+  "nameJa": "キリキザン",
+  "kind": "pokemon",
+  "evolvesFrom": [
+   "c2-064",
+   "a1-179",
+   "b3-119",
+   "b3a-041",
+   "pb-067"
+  ],
+  "evolvesTo": [
+   "b3a-043",
+   "c2-066"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Slashing Strike",
+    "textEn": "During your next turn, this Pokémon can't use Slashing Strike.",
+    "tags": [],
+    "cost": {
+     "darkness": 1,
+     "colorless": 1
+    },
+    "costTotal": 2,
+    "costTyped": 1,
+    "damage": 90,
+    "damageVariable": false,
+    "nameJa": "きりさきアタック",
+    "textJa": "次の自分の番、このポケモンは「きりさきアタック」が使えない。",
+    "jaSource": "machine"
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-065",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/65.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "darkness",
+  "stage": "stage1",
+  "evolvesFromName": "Pawniard",
+  "points": 1,
+  "hp": 90,
+  "weakness": "grass",
+  "retreat": 1
+ },
+ {
+  "id": "c2-066",
+  "nameEn": "Kingambit",
+  "nameJa": "ドドゲザン",
+  "kind": "pokemon",
+  "evolvesFrom": [
+   "c2-065",
+   "a1-180",
+   "b3-120",
+   "b3a-042"
+  ],
+  "evolvesTo": [],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Slashing Strike",
+    "textEn": "During your next turn, this Pokémon can't use Slashing Strike.",
+    "tags": [],
+    "cost": {
+     "darkness": 1,
+     "colorless": 2
+    },
+    "costTotal": 3,
+    "costTyped": 1,
+    "damage": 130,
+    "damageVariable": false,
+    "nameJa": "きりさきアタック",
+    "textJa": "次の自分の番、このポケモンは「きりさきアタック」が使えない。",
+    "jaSource": "machine"
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-066",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊◊◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/66.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "darkness",
+  "stage": "stage2",
+  "evolvesFromName": "Bisharp",
+  "points": 1,
+  "hp": 150,
+  "weakness": "grass",
+  "retreat": 3
+ },
+ {
+  "id": "c2-067",
+  "nameEn": "Skrelp",
+  "nameJa": "クズモー",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [
+   "a4a-054",
+   "b1-160",
+   "c2-068"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Spit Poison",
+    "textEn": "Your opponent's Active Pokémon is now Poisoned.",
+    "tags": [],
+    "cost": {
+     "darkness": 1
+    },
+    "costTotal": 1,
+    "costTyped": 1,
+    "damageVariable": false,
+    "nameJa": "どくをはく",
+    "textJa": "相手のバトルポケモンをどくにする。",
+    "jaSource": "machine"
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-067",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/67.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "darkness",
+  "stage": "basic",
+  "points": 1,
+  "hp": 60,
+  "weakness": "fighting",
+  "retreat": 1
+ },
+ {
+  "id": "c2-068",
+  "nameEn": "Dragalge",
+  "nameJa": "ドラミドロ",
+  "kind": "pokemon",
+  "evolvesFrom": [
+   "c2-067",
+   "a4a-053",
+   "b1-159"
+  ],
+  "evolvesTo": [],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Smokescreen",
+    "textEn": "During your opponent's next turn, if the Defending Pokémon tries to use an attack, your opponent flips a coin. If tails, that attack doesn't happen.",
+    "tags": [],
+    "cost": {
+     "darkness": 1
+    },
+    "costTotal": 1,
+    "costTyped": 1,
+    "damage": 40,
+    "damageVariable": false,
+    "nameJa": "えんまく",
+    "textJa": "次の相手の番、このワザを受けたポケモンがワザを使うとき、相手はコインを1回投げる。ウラならそのワザは失敗。",
+    "jaSource": "official"
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-068",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/68.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "darkness",
+  "stage": "stage1",
+  "evolvesFromName": "Skrelp",
+  "points": 1,
+  "hp": 90,
+  "weakness": "fighting",
+  "retreat": 1
+ },
+ {
+  "id": "c2-069",
+  "nameEn": "Galarian Meowth",
+  "nameJa": "ガラルニャース",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [
+   "b2-111",
+   "c2-070"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Metal Claw",
+    "textEn": "",
+    "tags": [],
+    "cost": {
+     "metal": 1
+    },
+    "costTotal": 1,
+    "costTyped": 1,
+    "damage": 20,
+    "damageVariable": false,
+    "nameJa": "メタルクロー",
+    "jaSource": "official"
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-069",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/69.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "metal",
+  "stage": "basic",
+  "points": 1,
+  "hp": 70,
+  "weakness": "fire",
+  "retreat": 2
+ },
+ {
+  "id": "c2-070",
+  "nameEn": "Galarian Perrserker ex",
+  "nameJa": "ガラルニャイキングex",
+  "kind": "pokemon",
+  "evolvesFrom": [
+   "c2-069",
+   "b2-110"
+  ],
+  "evolvesTo": [],
+  "rule": "ex",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Scritch-Scratch Nails",
+    "textEn": "Flip 2 coins. For each heads, discard a random Energy from your opponent's Active Pokémon.",
+    "tags": [],
+    "cost": {
+     "metal": 1,
+     "colorless": 1
+    },
+    "costTotal": 2,
+    "costTyped": 1,
+    "damage": 70,
+    "damageVariable": false,
+    "nameJa": "ガリガリネイル",
+    "textJa": "コインを2回投げ、オモテの数ぶん、相手のバトルポケモンからランダムにエネルギーをトラッシュする。",
+    "jaSource": "machine"
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-070",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊◊◊◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/70.jpg",
+    "released": "2026-12-16"
+   },
+   {
+    "id": "c2-104",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "☆☆",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/104.jpg",
+    "released": "2026-12-16"
+   },
+   {
+    "id": "c2-113",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "☆☆",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/113.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "metal",
+  "stage": "stage1",
+  "evolvesFromName": "Galarian Meowth",
+  "points": 2,
+  "hp": 150,
+  "weakness": "fire",
+  "retreat": 2
+ },
+ {
+  "id": "c2-071",
+  "nameEn": "Mawile",
+  "nameJa": "クチート",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Surprise Attack",
+    "textEn": "Flip a coin. If tails, this attack does nothing.",
+    "tags": [],
+    "cost": {
+     "metal": 1
+    },
+    "costTotal": 1,
+    "costTyped": 1,
+    "damage": 60,
+    "damageVariable": false,
+    "nameJa": "ふいをつく",
+    "textJa": "コインを1回投げウラなら、このワザは失敗。",
+    "jaSource": "official"
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-071",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/71.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "metal",
+  "stage": "basic",
+  "points": 1,
+  "hp": 70,
+  "weakness": "fire",
+  "retreat": 1
+ },
+ {
+  "id": "c2-072",
+  "nameEn": "Jirachi",
+  "nameJa": "ジラーチ",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Doom Desire",
+    "textEn": "Discard all Energy from this Pokémon. At the end of your opponent's next turn, Knock Out the Defending Pokémon.",
+    "tags": [],
+    "cost": {
+     "metal": 1,
+     "colorless": 1
+    },
+    "costTotal": 2,
+    "costTyped": 1,
+    "damageVariable": false,
+    "nameJa": "はめつのねがい",
+    "textJa": "このポケモンについているエネルギーをすべてトラッシュする。次の相手の番の終わりに、このワザを受けたポケモンをきぜつさせる。",
+    "jaSource": "machine"
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-072",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊◊◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/72.jpg",
+    "released": "2026-12-16"
+   },
+   {
+    "id": "c2-132",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "Crown Rare",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/132.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "metal",
+  "stage": "basic",
+  "points": 1,
+  "hp": 60,
+  "weakness": "fire",
+  "retreat": 1
+ },
+ {
+  "id": "c2-073",
+  "nameEn": "Dreepy",
+  "nameJa": "ドラメシヤ",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [
+   "c2-074"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Bite",
+    "textEn": "",
+    "tags": [],
+    "cost": {
+     "colorless": 1
+    },
+    "costTotal": 1,
+    "costTyped": 0,
+    "damage": 20,
+    "damageVariable": false,
+    "nameJa": "かみつく",
+    "jaSource": "official"
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-073",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/73.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "dragon",
+  "stage": "basic",
+  "points": 1,
+  "hp": 60,
+  "retreat": 1
+ },
+ {
+  "id": "c2-074",
+  "nameEn": "Drakloak",
+  "nameJa": "ドロンチ",
+  "kind": "pokemon",
+  "evolvesFrom": [
+   "c2-073"
+  ],
+  "evolvesTo": [
+   "c2-075"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Dragon Headbutt",
+    "textEn": "",
+    "tags": [],
+    "cost": {
+     "fire": 1,
+     "psychic": 1
+    },
+    "costTotal": 2,
+    "costTyped": 2,
+    "damage": 60,
+    "damageVariable": false,
+    "nameJa": "ドラゴンずつき",
+    "jaSource": "machine"
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-074",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/74.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "dragon",
+  "stage": "stage1",
+  "evolvesFromName": "Dreepy",
+  "points": 1,
+  "hp": 90,
+  "retreat": 1
+ },
+ {
+  "id": "c2-075",
+  "nameEn": "Dragapult",
+  "nameJa": "ドラパルト",
+  "kind": "pokemon",
+  "evolvesFrom": [
+   "c2-074"
+  ],
+  "evolvesTo": [],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Dragon Darts",
+    "nameJa": "ドラゴンアロー",
+    "textEn": "This attack does 60 damage to 2 of your opponent's Pokémon.",
+    "textJa": "相手のポケモン2匹に60ダメージ。",
+    "jaSource": "official",
+    "tags": [],
+    "cost": {
+     "fire": 1,
+     "psychic": 1,
+     "colorless": 1
+    },
+    "costTotal": 3,
+    "costTyped": 2,
+    "damageVariable": false
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-075",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊◊◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/75.jpg",
+    "released": "2026-12-16"
+   },
+   {
+    "id": "c2-097",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "☆",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/97.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "dragon",
+  "stage": "stage2",
+  "evolvesFromName": "Drakloak",
+  "points": 1,
+  "hp": 150,
+  "retreat": 1
+ },
+ {
+  "id": "c2-076",
+  "nameEn": "Pidgey",
+  "nameJa": "ポッポ",
+  "kind": "pokemon",
+  "evolvesFrom": [],
+  "evolvesTo": [
+   "a1-187",
+   "a1a-058",
+   "b1-181",
+   "c1-103",
+   "c2-077"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Quick Attack",
+    "textEn": "Flip a coin. If heads, this attack does 20 more damage.",
+    "tags": [],
+    "cost": {
+     "colorless": 1
+    },
+    "costTotal": 1,
+    "costTyped": 0,
+    "damage": 10,
+    "damageVariable": true,
+    "nameJa": "でんこうせっか",
+    "textJa": "コインを1回投げオモテなら、20ダメージ追加。",
+    "jaSource": "official"
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-076",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/76.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "colorless",
+  "stage": "basic",
+  "points": 1,
+  "hp": 50,
+  "weakness": "lightning",
+  "retreat": 1
+ },
+ {
+  "id": "c2-077",
+  "nameEn": "Pidgeotto",
+  "nameJa": "ピジョン",
+  "kind": "pokemon",
+  "evolvesFrom": [
+   "c2-076",
+   "a1-186",
+   "a1a-057",
+   "c1-102",
+   "pb-005"
+  ],
+  "evolvesTo": [
+   "a1-188",
+   "a1a-059",
+   "b1-182",
+   "c1-104",
+   "pb-006",
+   "c2-078"
+  ],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Peck Bugs",
+    "textEn": "If your opponent's Active Pokémon is a [G] Pokémon, this attack does 40 more damage.",
+    "tags": [],
+    "cost": {
+     "colorless": 2
+    },
+    "costTotal": 2,
+    "costTyped": 0,
+    "damage": 30,
+    "damageVariable": true,
+    "nameJa": "むしをついばむ",
+    "textJa": "相手のバトルポケモンが草ポケモンなら、40ダメージ追加。",
+    "jaSource": "official"
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-077",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/77.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "colorless",
+  "stage": "stage1",
+  "evolvesFromName": "Pidgey",
+  "points": 1,
+  "hp": 80,
+  "weakness": "lightning",
+  "retreat": 1
+ },
+ {
+  "id": "c2-078",
+  "nameEn": "Pidgeot",
+  "nameJa": "ピジョット",
+  "kind": "pokemon",
+  "evolvesFrom": [
+   "c2-077",
+   "a1-187",
+   "a1a-058",
+   "b1-181",
+   "c1-103"
+  ],
+  "evolvesTo": [],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Wing Attack",
+    "textEn": "",
+    "tags": [],
+    "cost": {
+     "colorless": 2
+    },
+    "costTotal": 2,
+    "costTyped": 0,
+    "damage": 70,
+    "damageVariable": false,
+    "nameJa": "つばさでうつ",
+    "jaSource": "official"
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-078",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/78.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "colorless",
+  "stage": "stage2",
+  "evolvesFromName": "Pidgeotto",
+  "points": 1,
+  "hp": 130,
+  "weakness": "lightning",
+  "retreat": 1,
+  "ability": {
+   "nameEn": "Mach Draw",
+   "textEn": "Once during your turn, you may use this Ability. Draw a card.",
+   "tags": [],
+   "nameJa": "マッハドロー",
+   "textJa": "自分の番に1回使える。自分の山札を1枚引く。",
+   "jaSource": "machine"
+  }
+ },
+ {
+  "id": "c2-079",
   "nameEn": "Lugia ex",
   "nameJa": "ルギアex",
   "kind": "pokemon",
@@ -138531,18 +143126,43 @@
   ],
   "prints": [
    {
-    "id": "c2-x01",
+    "id": "c2-079",
     "set": "c2",
     "setName": "Legend of the Silver Ocean",
     "rarity": "◊◊◊◊",
-    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/lugiaex.jpg",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/79.jpg",
+    "released": "2026-12-16"
+   },
+   {
+    "id": "c2-105",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "☆☆",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/105.jpg",
+    "released": "2026-12-16"
+   },
+   {
+    "id": "c2-114",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "☆☆",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/114.jpg",
+    "released": "2026-12-16"
+   },
+   {
+    "id": "c2-116",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "☆☆☆",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/116.jpg",
     "released": "2026-12-16"
    }
   ],
   "tags": [],
   "upcoming": {
    "date": "2026-12-16",
-   "source": "https://www.inside-games.jp/article/2026/12/02/191979.html"
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
   },
   "type": "colorless",
   "stage": "basic",
@@ -138552,727 +143172,7 @@
   "retreat": 2
  },
  {
-  "id": "c2-x02",
-  "nameEn": "Mega Delphox ex",
-  "nameJa": "メガマフォクシーex",
-  "kind": "pokemon",
-  "evolvesFrom": [
-   "b4a-011"
-  ],
-  "evolvesTo": [],
-  "rule": "mega_ex",
-  "groups": [],
-  "attacks": [
-   {
-    "nameEn": "Mystic Flare",
-    "nameJa": "ミスティックフレア",
-    "textEn": "Your opponent's Active Pokémon is now Burned and Confused.",
-    "textJa": "相手のバトルポケモンをやけどとこんらんにする。",
-    "jaSource": "official",
-    "tags": [],
-    "cost": {
-     "fire": 2,
-     "colorless": 1
-    },
-    "costTotal": 3,
-    "costTyped": 2,
-    "damage": 110,
-    "damageVariable": false
-   }
-  ],
-  "prints": [
-   {
-    "id": "c2-x02",
-    "set": "c2",
-    "setName": "Legend of the Silver Ocean",
-    "rarity": "◊◊◊◊",
-    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/megadelphoxex.jpg",
-    "released": "2026-12-16"
-   }
-  ],
-  "tags": [],
-  "upcoming": {
-   "date": "2026-12-16",
-   "source": "https://www.inside-games.jp/article/2026/12/02/191979.html"
-  },
-  "type": "fire",
-  "type2": "psychic",
-  "stage": "stage2",
-  "evolvesFromName": "Braixen",
-  "points": 3,
-  "hp": 210,
-  "weakness": "water",
-  "retreat": 1
- },
- {
-  "id": "c2-x03",
-  "nameEn": "Mega Starmie ex",
-  "nameJa": "メガスターミーex",
-  "kind": "pokemon",
-  "evolvesFrom": [
-   "a1-074",
-   "b4-032"
-  ],
-  "evolvesTo": [],
-  "rule": "mega_ex",
-  "groups": [],
-  "attacks": [
-   {
-    "nameEn": "Galaxy Knuckle",
-    "textEn": "This Pokémon also does 20 damage to itself.",
-    "tags": [],
-    "cost": {
-     "water": 3
-    },
-    "costTotal": 3,
-    "costTyped": 3,
-    "damage": 150,
-    "damageVariable": false,
-    "nameJa": "ギャラクシーナックル",
-    "textJa": "このポケモンにも20ダメージ。",
-    "jaSource": "machine"
-   }
-  ],
-  "prints": [
-   {
-    "id": "c2-x03",
-    "set": "c2",
-    "setName": "Legend of the Silver Ocean",
-    "rarity": "◊◊◊◊",
-    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/megastarmieex.jpg",
-    "released": "2026-12-16"
-   }
-  ],
-  "tags": [],
-  "upcoming": {
-   "date": "2026-12-16",
-   "source": "https://www.inside-games.jp/article/2026/12/02/191979.html"
-  },
-  "type": "water",
-  "stage": "stage1",
-  "evolvesFromName": "Staryu",
-  "points": 3,
-  "hp": 190,
-  "weakness": "lightning",
-  "retreat": 1
- },
- {
-  "id": "c2-x04",
-  "nameEn": "Piplup ex",
-  "nameJa": "ポッチャマex",
-  "kind": "pokemon",
-  "evolvesFrom": [],
-  "evolvesTo": [],
-  "rule": "ex",
-  "groups": [],
-  "attacks": [
-   {
-    "nameEn": "Bratty Bubble",
-    "nameJa": "わんぱくバブル",
-    "textEn": "Take a [W] Energy from your Energy Zone and attach it to 1 of your Benched Pokémon.",
-    "textJa": "自分のエネルギーゾーンから水エネルギーを1個出し、ベンチポケモンにつける。",
-    "jaSource": "official",
-    "tags": [],
-    "cost": {
-     "water": 1
-    },
-    "costTotal": 1,
-    "costTyped": 1,
-    "damage": 40,
-    "damageVariable": false
-   }
-  ],
-  "prints": [
-   {
-    "id": "c2-x04",
-    "set": "c2",
-    "setName": "Legend of the Silver Ocean",
-    "rarity": "◊◊◊◊",
-    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/piplupex.jpg",
-    "released": "2026-12-16"
-   }
-  ],
-  "tags": [],
-  "upcoming": {
-   "date": "2026-12-16",
-   "source": "https://www.inside-games.jp/article/2026/12/02/191979.html"
-  },
-  "type": "water",
-  "stage": "basic",
-  "points": 2,
-  "hp": 120,
-  "weakness": "lightning",
-  "retreat": 1
- },
- {
-  "id": "c2-x05",
-  "nameEn": "Bellossom",
-  "nameJa": "キレイハナ",
-  "kind": "pokemon",
-  "evolvesFrom": [
-   "a1-012",
-   "a2-002",
-   "a4-002"
-  ],
-  "evolvesTo": [],
-  "rule": "normal",
-  "groups": [],
-  "attacks": [
-   {
-    "nameEn": "Petal Blizzard",
-    "nameJa": "はなふぶき",
-    "textEn": "This attack does 40 damage to each of your opponent's Pokémon.",
-    "textJa": "相手のポケモン全員に40ダメージ。",
-    "jaSource": "official",
-    "tags": [],
-    "cost": {
-     "grass": 2
-    },
-    "costTotal": 2,
-    "costTyped": 2,
-    "damageVariable": false
-   }
-  ],
-  "prints": [
-   {
-    "id": "c2-x05",
-    "set": "c2",
-    "setName": "Legend of the Silver Ocean",
-    "rarity": "☆",
-    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/bellossom.jpg",
-    "released": "2026-12-16"
-   }
-  ],
-  "tags": [],
-  "upcoming": {
-   "date": "2026-12-16",
-   "source": "https://www.inside-games.jp/article/2026/12/02/191979.html"
-  },
-  "type": "grass",
-  "stage": "stage2",
-  "evolvesFromName": "Gloom",
-  "points": 1,
-  "hp": 130,
-  "weakness": "fire",
-  "retreat": 1
- },
- {
-  "id": "c2-x06",
-  "nameEn": "Dragapult",
-  "nameJa": "ドラパルト",
-  "kind": "pokemon",
-  "evolvesFrom": [],
-  "evolvesTo": [],
-  "rule": "normal",
-  "groups": [],
-  "attacks": [
-   {
-    "nameEn": "Dragon Darts",
-    "nameJa": "ドラゴンアロー",
-    "textEn": "This attack does 60 damage to 2 of your opponent's Pokémon.",
-    "textJa": "相手のポケモン2匹に60ダメージ。",
-    "jaSource": "official",
-    "tags": [],
-    "cost": {
-     "fire": 1,
-     "psychic": 1,
-     "colorless": 1
-    },
-    "costTotal": 3,
-    "costTyped": 2,
-    "damageVariable": false
-   }
-  ],
-  "prints": [
-   {
-    "id": "c2-x06",
-    "set": "c2",
-    "setName": "Legend of the Silver Ocean",
-    "rarity": "☆",
-    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/dragapult.jpg",
-    "released": "2026-12-16"
-   }
-  ],
-  "tags": [],
-  "upcoming": {
-   "date": "2026-12-16",
-   "source": "https://www.inside-games.jp/article/2026/12/02/191979.html"
-  },
-  "type": "dragon",
-  "stage": "stage2",
-  "evolvesFromName": "Drakloak",
-  "points": 1,
-  "hp": 150,
-  "retreat": 1
- },
- {
-  "id": "c2-x07",
-  "nameEn": "Alolan Raichu",
-  "nameJa": "アローラライチュウ",
-  "kind": "pokemon",
-  "evolvesFrom": [
-   "a1a-025",
-   "a3-057",
-   "b2-049",
-   "b2b-022",
-   "b3b-021",
-   "pa-009",
-   "pa-111",
-   "pb-001",
-   "pb-082"
-  ],
-  "evolvesTo": [],
-  "rule": "normal",
-  "groups": [],
-  "attacks": [
-   {
-    "nameEn": "Zip-Zap Surfing",
-    "nameJa": "ビリビリサーフ",
-    "textEn": "During this turn, if this Pokémon moved from your Bench to the Active Spot, your opponent's Active Pokémon is now Paralyzed.",
-    "textJa": "この番、このポケモンがベンチからバトル場に出ていたなら、相手のバトルポケモンをマヒにする。",
-    "jaSource": "official",
-    "tags": [],
-    "cost": {
-     "lightning": 3
-    },
-    "costTotal": 3,
-    "costTyped": 3,
-    "damage": 80,
-    "damageVariable": false
-   }
-  ],
-  "prints": [
-   {
-    "id": "c2-x07",
-    "set": "c2",
-    "setName": "Legend of the Silver Ocean",
-    "rarity": "◊◊◊",
-    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/alolanraichu.jpg",
-    "released": "2026-12-16"
-   }
-  ],
-  "tags": [],
-  "upcoming": {
-   "date": "2026-12-16",
-   "source": "https://www.inside-games.jp/article/2026/12/02/191979.html"
-  },
-  "type": "lightning",
-  "stage": "stage1",
-  "evolvesFromName": "Pikachu",
-  "points": 1,
-  "hp": 110,
-  "weakness": "fighting",
-  "retreat": 2
- },
- {
-  "id": "c2-x08",
-  "nameEn": "Rotom",
-  "nameJa": "ロトム",
-  "kind": "pokemon",
-  "evolvesFrom": [],
-  "evolvesTo": [],
-  "rule": "normal",
-  "groups": [],
-  "attacks": [
-   {
-    "nameEn": "Junk Spark",
-    "nameJa": "ジャンクスパーク",
-    "textEn": "This attack does 10 more damage for each Item card in your discard pile.",
-    "textJa": "自分のトラッシュにあるグッズの枚数×10ダメージ追加。",
-    "jaSource": "official",
-    "tags": [],
-    "cost": {
-     "lightning": 2
-    },
-    "costTotal": 2,
-    "costTyped": 2,
-    "damage": 10,
-    "damageVariable": true
-   }
-  ],
-  "prints": [
-   {
-    "id": "c2-x08",
-    "set": "c2",
-    "setName": "Legend of the Silver Ocean",
-    "rarity": "◊◊",
-    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/rotom.jpg",
-    "released": "2026-12-16"
-   }
-  ],
-  "tags": [],
-  "upcoming": {
-   "date": "2026-12-16",
-   "source": "https://www.inside-games.jp/article/2026/12/02/191979.html"
-  },
-  "type": "lightning",
-  "stage": "basic",
-  "points": 1,
-  "hp": 70,
-  "weakness": "fighting",
-  "retreat": 1
- },
- {
-  "id": "c2-x09",
-  "nameEn": "Sandygast",
-  "nameJa": "スナバァ",
-  "kind": "pokemon",
-  "evolvesFrom": [],
-  "evolvesTo": [
-   "a3-082",
-   "a3a-036",
-   "b1-144",
-   "b3b-040"
-  ],
-  "rule": "normal",
-  "groups": [],
-  "attacks": [
-   {
-    "nameEn": "Hook",
-    "nameJa": "ひっかける",
-    "textEn": "",
-    "jaSource": "official",
-    "tags": [],
-    "cost": {
-     "fighting": 1,
-     "colorless": 2
-    },
-    "costTotal": 3,
-    "costTyped": 1,
-    "damage": 50,
-    "damageVariable": false
-   }
-  ],
-  "prints": [
-   {
-    "id": "c2-x09",
-    "set": "c2",
-    "setName": "Legend of the Silver Ocean",
-    "rarity": "◊",
-    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/sandygast.jpg",
-    "released": "2026-12-16"
-   }
-  ],
-  "tags": [],
-  "upcoming": {
-   "date": "2026-12-16",
-   "source": "https://www.inside-games.jp/article/2026/12/02/191979.html"
-  },
-  "type": "fighting",
-  "stage": "basic",
-  "points": 1,
-  "hp": 80,
-  "weakness": "grass",
-  "retreat": 2
- },
- {
-  "id": "c2-x10",
-  "nameEn": "Kingdra",
-  "nameJa": "キングドラ",
-  "kind": "pokemon",
-  "evolvesFrom": [
-   "a1-071",
-   "a4-042"
-  ],
-  "evolvesTo": [],
-  "rule": "normal",
-  "groups": [],
-  "attacks": [
-   {
-    "nameEn": "Aqua Burst",
-    "textEn": "This attack does 30 damage for each [W] Energy attached to this Pokémon.",
-    "tags": [],
-    "cost": {
-     "water": 1
-    },
-    "costTotal": 1,
-    "costTyped": 1,
-    "damage": 30,
-    "damageVariable": true,
-    "nameJa": "アクアバースト",
-    "textJa": "このポケモンの水エネルギーの数×30ダメージ。",
-    "jaSource": "machine"
-   }
-  ],
-  "prints": [
-   {
-    "id": "c2-x10",
-    "set": "c2",
-    "setName": "Legend of the Silver Ocean",
-    "rarity": "◊◊◊",
-    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/kingdra.jpg",
-    "released": "2026-12-16"
-   }
-  ],
-  "tags": [],
-  "upcoming": {
-   "date": "2026-12-16",
-   "source": "https://www.inside-games.jp/article/2026/12/02/191979.html"
-  },
-  "type": "water",
-  "stage": "stage2",
-  "evolvesFromName": "Seadra",
-  "points": 1,
-  "hp": 150,
-  "weakness": "lightning",
-  "retreat": 1
- },
- {
-  "id": "c2-x11",
-  "nameEn": "Relicanth",
-  "nameJa": "ジーランス",
-  "kind": "pokemon",
-  "evolvesFrom": [],
-  "evolvesTo": [],
-  "rule": "normal",
-  "groups": [],
-  "attacks": [
-   {
-    "nameEn": "Dive",
-    "textEn": "Flip a coin. If heads, during your opponent's next turn, prevent all damage from—and effects of—attacks done to this Pokémon.",
-    "tags": [],
-    "cost": {
-     "colorless": 3
-    },
-    "costTotal": 3,
-    "costTyped": 0,
-    "damage": 50,
-    "damageVariable": false,
-    "nameJa": "ダイビング",
-    "textJa": "コインを1回投げオモテなら、次の相手の番、このポケモンはワザのダメージや効果を受けない。",
-    "jaSource": "official"
-   }
-  ],
-  "prints": [
-   {
-    "id": "c2-x11",
-    "set": "c2",
-    "setName": "Legend of the Silver Ocean",
-    "rarity": "◊◊",
-    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/relicanth.jpg",
-    "released": "2026-12-16"
-   }
-  ],
-  "tags": [],
-  "upcoming": {
-   "date": "2026-12-16",
-   "source": "https://www.inside-games.jp/article/2026/12/02/191979.html"
-  },
-  "type": "fighting",
-  "stage": "basic",
-  "points": 1,
-  "hp": 90,
-  "weakness": "grass",
-  "retreat": 1
- },
- {
-  "id": "c2-x12",
-  "nameEn": "Eelektrik",
-  "nameJa": "シビビール",
-  "kind": "pokemon",
-  "evolvesFrom": [
-   "a1-107",
-   "a4a-026",
-   "b4-056"
-  ],
-  "evolvesTo": [
-   "a1-109",
-   "a4a-028",
-   "b4-058"
-  ],
-  "rule": "normal",
-  "groups": [],
-  "attacks": [
-   {
-    "nameEn": "Static Shock",
-    "textEn": "",
-    "tags": [],
-    "cost": {
-     "lightning": 1
-    },
-    "costTotal": 1,
-    "costTyped": 1,
-    "damage": 30,
-    "damageVariable": false,
-    "nameJa": "バチバチ",
-    "jaSource": "official"
-   }
-  ],
-  "prints": [
-   {
-    "id": "c2-x12",
-    "set": "c2",
-    "setName": "Legend of the Silver Ocean",
-    "rarity": "◊◊",
-    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/eelektrik.jpg",
-    "released": "2026-12-16"
-   }
-  ],
-  "tags": [],
-  "upcoming": {
-   "date": "2026-12-16",
-   "source": "https://www.inside-games.jp/article/2026/12/02/191979.html"
-  },
-  "type": "lightning",
-  "stage": "stage1",
-  "evolvesFromName": "Tynamo",
-  "points": 1,
-  "hp": 80,
-  "weakness": "fighting",
-  "retreat": 1
- },
- {
-  "id": "c2-x13",
-  "nameEn": "Frillish",
-  "nameJa": "プルリル",
-  "kind": "pokemon",
-  "evolvesFrom": [],
-  "evolvesTo": [
-   "a4a-039",
-   "b1-069"
-  ],
-  "rule": "normal",
-  "groups": [],
-  "attacks": [
-   {
-    "nameEn": "Rain Splash",
-    "textEn": "",
-    "tags": [],
-    "cost": {
-     "colorless": 2
-    },
-    "costTotal": 2,
-    "costTyped": 0,
-    "damage": 30,
-    "damageVariable": false,
-    "nameJa": "みずかけ",
-    "jaSource": "official"
-   }
-  ],
-  "prints": [
-   {
-    "id": "c2-x13",
-    "set": "c2",
-    "setName": "Legend of the Silver Ocean",
-    "rarity": "◊",
-    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/frillish.jpg",
-    "released": "2026-12-16"
-   }
-  ],
-  "tags": [],
-  "upcoming": {
-   "date": "2026-12-16",
-   "source": "https://www.inside-games.jp/article/2026/12/02/191979.html"
-  },
-  "type": "psychic",
-  "stage": "basic",
-  "points": 1,
-  "hp": 60,
-  "weakness": "darkness",
-  "retreat": 1
- },
- {
-  "id": "c2-x14",
-  "nameEn": "Sinistea",
-  "nameJa": "ヤバチャ",
-  "kind": "pokemon",
-  "evolvesFrom": [],
-  "evolvesTo": [
-   "b2-075"
-  ],
-  "rule": "normal",
-  "groups": [],
-  "attacks": [
-   {
-    "nameEn": "Dual Draw",
-    "textEn": "Each player draws a card.",
-    "tags": [],
-    "cost": {
-     "colorless": 1
-    },
-    "costTotal": 1,
-    "costTyped": 0,
-    "damageVariable": false,
-    "nameJa": "ダブルドロー",
-    "textJa": "おたがいのプレイヤーは、それぞれ自分の山札を1枚引く。",
-    "jaSource": "machine"
-   }
-  ],
-  "prints": [
-   {
-    "id": "c2-x14",
-    "set": "c2",
-    "setName": "Legend of the Silver Ocean",
-    "rarity": "◊",
-    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/sinistea.jpg",
-    "released": "2026-12-16"
-   }
-  ],
-  "tags": [],
-  "upcoming": {
-   "date": "2026-12-16",
-   "source": "https://www.inside-games.jp/article/2026/12/02/191979.html"
-  },
-  "type": "psychic",
-  "stage": "basic",
-  "points": 1,
-  "hp": 30,
-  "weakness": "darkness",
-  "retreat": 1
- },
- {
-  "id": "c2-x15",
-  "nameEn": "Mareanie",
-  "nameJa": "ヒドイデ",
-  "kind": "pokemon",
-  "evolvesFrom": [],
-  "evolvesTo": [
-   "a3-116",
-   "b1-162",
-   "b3b-047"
-  ],
-  "rule": "normal",
-  "groups": [],
-  "attacks": [
-   {
-    "nameEn": "Peck",
-    "textEn": "",
-    "tags": [],
-    "cost": {
-     "water": 1
-    },
-    "costTotal": 1,
-    "costTyped": 1,
-    "damage": 20,
-    "damageVariable": false,
-    "nameJa": "つつく",
-    "jaSource": "official"
-   }
-  ],
-  "prints": [
-   {
-    "id": "c2-x15",
-    "set": "c2",
-    "setName": "Legend of the Silver Ocean",
-    "rarity": "◊",
-    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/mareanie.jpg",
-    "released": "2026-12-16"
-   }
-  ],
-  "tags": [],
-  "upcoming": {
-   "date": "2026-12-16",
-   "source": "https://www.inside-games.jp/article/2026/12/02/191979.html"
-  },
-  "type": "water",
-  "stage": "basic",
-  "points": 1,
-  "hp": 60,
-  "weakness": "lightning",
-  "retreat": 1
- },
- {
-  "id": "c2-x16",
+  "id": "c2-080",
   "nameEn": "Oranguru",
   "nameJa": "ヤレユータン",
   "kind": "pokemon",
@@ -139298,18 +143198,19 @@
   ],
   "prints": [
    {
-    "id": "c2-x16",
+    "id": "c2-080",
     "set": "c2",
     "setName": "Legend of the Silver Ocean",
     "rarity": "◊",
-    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/oranguru.jpg",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/80.jpg",
     "released": "2026-12-16"
    }
   ],
   "tags": [],
   "upcoming": {
    "date": "2026-12-16",
-   "source": "https://www.inside-games.jp/article/2026/12/02/191979.html"
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
   },
   "type": "colorless",
   "stage": "basic",
@@ -139319,138 +143220,121 @@
   "retreat": 2
  },
  {
-  "id": "c2-x17",
-  "nameEn": "Venonat",
-  "nameJa": "コンパン",
+  "id": "c2-081",
+  "nameEn": "Shroodle",
+  "nameJa": "シルシュルー",
   "kind": "pokemon",
   "evolvesFrom": [],
   "evolvesTo": [
-   "a1-017"
+   "a2b-051",
+   "b2a-070",
+   "c2-082"
   ],
   "rule": "normal",
   "groups": [],
   "attacks": [
    {
-    "nameEn": "Beam",
+    "nameEn": "Spray Fluid",
     "textEn": "",
+    "tags": [],
+    "cost": {
+     "colorless": 1
+    },
+    "costTotal": 1,
+    "costTyped": 0,
+    "damage": 20,
+    "damageVariable": false,
+    "nameJa": "しるをとばす",
+    "jaSource": "official"
+   }
+  ],
+  "prints": [
+   {
+    "id": "c2-081",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/81.jpg",
+    "released": "2026-12-16"
+   },
+   {
+    "id": "c2-098",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "☆",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/98.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "type": "colorless",
+  "stage": "basic",
+  "points": 1,
+  "hp": 60,
+  "weakness": "fighting",
+  "retreat": 1
+ },
+ {
+  "id": "c2-082",
+  "nameEn": "Grafaiai",
+  "nameJa": "タギングル",
+  "kind": "pokemon",
+  "evolvesFrom": [
+   "c2-081",
+   "a2b-050",
+   "b2a-069"
+  ],
+  "evolvesTo": [],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [
+   {
+    "nameEn": "Venomous Hit",
+    "textEn": "Your opponent's Active Pokémon is now Poisoned.",
     "tags": [],
     "cost": {
      "colorless": 2
     },
     "costTotal": 2,
     "costTyped": 0,
-    "damage": 30,
+    "damage": 50,
     "damageVariable": false,
-    "nameJa": "ビーム",
+    "nameJa": "ベノムヒット",
+    "textJa": "相手のバトルポケモンをどくにする。",
     "jaSource": "official"
    }
   ],
   "prints": [
    {
-    "id": "c2-x17",
-    "set": "c2",
-    "setName": "Legend of the Silver Ocean",
-    "rarity": "◊",
-    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/venonat.jpg",
-    "released": "2026-12-16"
-   }
-  ],
-  "tags": [],
-  "upcoming": {
-   "date": "2026-12-16",
-   "source": "https://www.inside-games.jp/article/2026/12/02/191979.html"
-  },
-  "type": "grass",
-  "stage": "basic",
-  "points": 1,
-  "hp": 60,
-  "weakness": "fire",
-  "retreat": 1
- },
- {
-  "id": "c2-x18",
-  "nameEn": "Wimpod",
-  "nameJa": "コソクムシ",
-  "kind": "pokemon",
-  "evolvesFrom": [],
-  "evolvesTo": [
-   "a3-022"
-  ],
-  "rule": "normal",
-  "groups": [],
-  "attacks": [
-   {
-    "nameEn": "Ram",
-    "textEn": "",
-    "tags": [],
-    "cost": {
-     "grass": 1,
-     "colorless": 1
-    },
-    "costTotal": 2,
-    "costTyped": 1,
-    "damage": 40,
-    "damageVariable": false,
-    "nameJa": "ぶつかる",
-    "jaSource": "official"
-   }
-  ],
-  "prints": [
-   {
-    "id": "c2-x18",
-    "set": "c2",
-    "setName": "Legend of the Silver Ocean",
-    "rarity": "◊",
-    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/wimpod.jpg",
-    "released": "2026-12-16"
-   }
-  ],
-  "tags": [],
-  "upcoming": {
-   "date": "2026-12-16",
-   "source": "https://www.inside-games.jp/article/2026/12/02/191979.html"
-  },
-  "type": "grass",
-  "stage": "basic",
-  "points": 1,
-  "hp": 70,
-  "weakness": "fire",
-  "retreat": 2
- },
- {
-  "id": "c2-x19",
-  "nameEn": "Young Expeditioner",
-  "nameJa": "若手調査員",
-  "kind": "supporter",
-  "evolvesFrom": [],
-  "evolvesTo": [],
-  "rule": "normal",
-  "groups": [],
-  "attacks": [],
-  "prints": [
-   {
-    "id": "c2-x19",
+    "id": "c2-082",
     "set": "c2",
     "setName": "Legend of the Silver Ocean",
     "rarity": "◊◊",
-    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/youngexpeditioner.jpg",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/82.jpg",
     "released": "2026-12-16"
    }
   ],
   "tags": [],
   "upcoming": {
    "date": "2026-12-16",
-   "source": "https://www.inside-games.jp/article/2026/12/02/191979.html"
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
   },
-  "text": {
-   "textEn": "During your opponent's next turn, all of your Basic Pokémon take −20 damage from attacks from your opponent's Pokémon.",
-   "textJa": "次の相手の番、自分のたねポケモン全員が、相手のポケモンから受けるワザのダメージを-20する。",
-   "jaSource": "official",
-   "tags": []
-  }
+  "type": "colorless",
+  "stage": "stage1",
+  "evolvesFromName": "Shroodle",
+  "points": 1,
+  "hp": 90,
+  "weakness": "fighting",
+  "retreat": 1
  },
  {
-  "id": "c2-x20",
+  "id": "c2-083",
   "nameEn": "Silver Feather",
   "nameJa": "ぎんいろのはね",
   "kind": "item",
@@ -139461,18 +143345,27 @@
   "attacks": [],
   "prints": [
    {
-    "id": "c2-x20",
+    "id": "c2-083",
     "set": "c2",
     "setName": "Legend of the Silver Ocean",
     "rarity": "◊◊",
-    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/silverfeather.jpg",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/83.jpg",
+    "released": "2026-12-16"
+   },
+   {
+    "id": "c2-099",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "☆",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/99.jpg",
     "released": "2026-12-16"
    }
   ],
   "tags": [],
   "upcoming": {
    "date": "2026-12-16",
-   "source": "https://www.inside-games.jp/article/2026/12/02/191979.html"
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
   },
   "text": {
    "textEn": "Attach 2 [W] Energy from your discard pile to your Active Lugia ex.",
@@ -139482,7 +143375,164 @@
   }
  },
  {
-  "id": "c2-x21",
+  "id": "c2-084",
+  "nameEn": "Giant Bomb",
+  "kind": "tool",
+  "evolvesFrom": [],
+  "evolvesTo": [],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [],
+  "prints": [
+   {
+    "id": "c2-084",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/84.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "text": {
+   "textEn": "If this card is attached to a Pokémon, discard it at the end of your opponent's turn. If the Pokémon this card is attached to is in the Active Spot and takes 120 or more damage from an attack of your opponent's Pokémon, do 80 damage to the Attacking Pokémon.",
+   "tags": [],
+   "textJa": "このカードをつけているポケモンがバトル場で、相手のポケモンからワザの120以上のダメージを受けたとき、ワザを使ったポケモンに80ダメージ。このカードは、相手の番の終わりにトラッシュする。",
+   "jaSource": "machine"
+  },
+  "nameJa": "ジャイアントボム",
+  "nameJaMachine": true
+ },
+ {
+  "id": "c2-085",
+  "nameEn": "Canari",
+  "nameJa": "カナリィ",
+  "kind": "supporter",
+  "evolvesFrom": [],
+  "evolvesTo": [],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [],
+  "prints": [
+   {
+    "id": "c2-085",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/85.jpg",
+    "released": "2026-12-16"
+   },
+   {
+    "id": "c2-106",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "☆☆",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/106.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "text": {
+   "textEn": "Put 2 random Basic [L] Pokémon from your deck into your hand.",
+   "tags": [],
+   "textJa": "自分の山札から雷タイプのたねポケモンをランダムに2枚、手札に加える。",
+   "jaSource": "machine"
+  }
+ },
+ {
+  "id": "c2-086",
+  "nameEn": "Grimsley",
+  "nameJa": "ギーマ",
+  "kind": "supporter",
+  "evolvesFrom": [],
+  "evolvesTo": [],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [],
+  "prints": [
+   {
+    "id": "c2-086",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/86.jpg",
+    "released": "2026-12-16"
+   },
+   {
+    "id": "c2-107",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "☆☆",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/107.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "text": {
+   "textEn": "Flip a coin. If heads, during this turn, attacks used by your Liepard or Bisharp do +100 damage to your opponent's Active Pokémon.",
+   "tags": [],
+   "textJa": "コインを1回投げオモテなら、この番、自分の「レパルダス」「キリキザン」が使うワザの、相手のバトルポケモンへのダメージを+100する。",
+   "jaSource": "machine"
+  }
+ },
+ {
+  "id": "c2-087",
+  "nameEn": "Young Expeditioner",
+  "nameJa": "若手調査員",
+  "kind": "supporter",
+  "evolvesFrom": [],
+  "evolvesTo": [],
+  "rule": "normal",
+  "groups": [],
+  "attacks": [],
+  "prints": [
+   {
+    "id": "c2-087",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "◊◊",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/87.jpg",
+    "released": "2026-12-16"
+   },
+   {
+    "id": "c2-108",
+    "set": "c2",
+    "setName": "Legend of the Silver Ocean",
+    "rarity": "☆☆",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/108.jpg",
+    "released": "2026-12-16"
+   }
+  ],
+  "tags": [],
+  "upcoming": {
+   "date": "2026-12-16",
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
+  },
+  "text": {
+   "textEn": "During your opponent's next turn, all of your Basic Pokémon take −20 damage from attacks from your opponent's Pokémon.",
+   "textJa": "次の相手の番、自分のたねポケモン全員が、相手のポケモンから受けるワザのダメージを-20する。",
+   "jaSource": "official",
+   "tags": []
+  }
+ },
+ {
+  "id": "c2-088",
   "nameEn": "Sunken Temple",
   "nameJa": "しずんだ神殿",
   "kind": "stadium",
@@ -139493,18 +143543,19 @@
   "attacks": [],
   "prints": [
    {
-    "id": "c2-x21",
+    "id": "c2-088",
     "set": "c2",
     "setName": "Legend of the Silver Ocean",
     "rarity": "◊◊",
-    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/sunkentemple.jpg",
+    "image": "https://www.serebii.net/tcgpocket/legendofthesilverocean/88.jpg",
     "released": "2026-12-16"
    }
   ],
   "tags": [],
   "upcoming": {
    "date": "2026-12-16",
-   "source": "https://www.inside-games.jp/article/2026/12/02/191979.html"
+   "source": "https://www.serebii.net/tcgpocket/legendofthesilverocean/",
+   "released": true
   },
   "text": {
    "textEn": "Prevent all damage done to Benched Pokémon (both yours and your opponent's) by the opponent's attacks and Abilities.",

@@ -405,13 +405,13 @@
       match:
         - 'damage to the Attacking Pokémon'
         - 'the Attacking Pokémon is (now|Knocked)'
-        - 'damage to the new Active Pokémon'
+        - '(?<!If you do, this attack does \d+ )damage to the new Active Pokémon'
     - id: defense.survive
       ja: きぜつしない
       en: Survive a Knock Out
       match:
         - 'is not Knocked Out'
-        - 'can.t get any points for it'
+        - 'can.t get any points'
     - id: defense.no_weakness
       ja: 弱点なし
       en: No Weakness
