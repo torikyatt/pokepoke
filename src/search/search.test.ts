@@ -721,29 +721,28 @@ describe("最新のカード", () => {
     expect(hits[i].print).toBe("pc-012");
     expect(hits.slice(i).every((h) => !h.card.upcoming)).toBe(true);
   });
-  it("実装予定が無ければ、いちばん新しいパックと、それ以降に出たスペシャルパック、いちばん新しいプロモ", () => {
+  const today = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
+  const active = (c: (typeof data.cards)[number]) => c.prints.some((p) => p.from && p.until && p.from <= today && today <= p.until);
+  it("実装予定が無ければ、いちばん新しいパックと、それ以降に出たスペシャルパック、いま配っているプロモだけ（前からあるプロモは入れない）", () => {
     const setDate = new Map(released.sets.map((s) => [s.code, s.released]));
     const big = released.sets.filter((s) => !/^p/.test(s.code) && s.released && released.cards.filter((c) => c.sets.includes(s.code)).length >= 50);
     const from = big.map((s) => s.released).sort().pop()!;
-    const promo = [...new Set(released.cards.flatMap((c) => c.sets))].filter((s) => /^p[a-z]$/.test(s)).sort().pop(); // いちばん新しいプロモ
-    const expected = released.cards.filter((c) => c.sets.some((code) => (setDate.get(code) || "0") >= from || code === promo));
+    const expected = released.cards.filter((c) => c.sets.some((code) => !/^p[a-z]$/.test(code) && (setDate.get(code) || "0") >= from) || active(c));
     const hits = e2.search("最新のカード", 9999);
     expect(new Set(hits.map((h) => h.card.id))).toEqual(new Set(expected.map((c) => c.id)));
     const older = big.filter((s) => s.released < from).pop()!;
     expect(hits.some((h) => h.card.sets.length === 1 && h.card.sets[0] === older.code)).toBe(false);
+    expect(hits.some((h) => h.card.id === "pc-002")).toBe(false); // メガミュウツーYex（前からあるプロモC）
   });
-  it("実装予定が無ければ、プロモCも入り、新しい絵柄だけ追加された前からあるカードは全部その絵柄で、いちばん後ろ", () => {
+  it("新しい絵柄だけ追加された前からあるカードは、その絵柄で、いちばん後ろ", () => {
     const hits = e2.search("最新のカード", 9999);
-    expect(hits.some((h) => h.card.id === "pc-002")).toBe(true); // メガミュウツーYex（プロモC）
-    const pika = hits.find((h) => h.card.prints.some((p) => p.id === "pc-001"))!; // ピカチュウ（夢幻パレード → プロモCで新しい絵柄）
-    expect(pika.print).toBe("pc-001");
+    const wailord = hits.find((h) => h.card.id === "b4-037")!; // ホエルオーex（銀海の伝説で新しい絵柄）
+    expect(wailord.print).toBe("c2-128");
     const first = hits.findIndex((h) => h.print);
     expect(first).toBeGreaterThan(0);
-    expect(hits.slice(first).every((h) => h.print)).toBe(true);
-    const NEW = ["c1", "c2", "pc", "sp1"];
-    for (const h of hits) if (!NEW.includes(h.card.prints[0].set)) expect(h.print).toBeTruthy();
+    expect(hits.slice(first).every((h) => h.print || !h.card.prints.some((p) => p.thumb))).toBe(true);
     // ほかの検索ではふつうの絵柄
-    expect(e2.search(pika.card.nameJa, 9999).find((h) => h.card.id === pika.card.id)?.print).toBeUndefined();
+    expect(e2.search(wailord.card.nameJa, 9999).find((h) => h.card.id === wailord.card.id)?.print).toBeUndefined();
   });
   it("ほかの条件と組み合わせられる・英語でも", () => {
     expect(engine.explain("新弾の炎ポケモン").conds.map((c) => c.id)).toEqual(expect.arrayContaining(["latest", "type:fire"]));

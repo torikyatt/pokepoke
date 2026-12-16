@@ -1,5 +1,5 @@
 // 「最新のカード」に入るパック（アプリの検索エンジン src/search/engine.ts の latest と同じ決め方）:
-//   いちばん新しい拡張パック（50種以上）の発売日以降に出たパックと、いちばん新しいプロモ（プロモC など）
+//   いちばん新しい拡張パック（50種以上）の発売日以降に出たパック（プロモは除く。いま配っているプロモは thumbs.ts が data/promo-events.yaml から足す）
 import type { Card } from "./types.ts";
 
 export function latestSets(cards: Card[]): Set<string> {
@@ -11,6 +11,5 @@ export function latestSets(cards: Card[]): Set<string> {
     for (const s of new Set(c.prints.map((p) => p.set))) count.set(s, (count.get(s) ?? 0) + 1);
   }
   const from = [...count].filter(([s, n]) => n >= 50 && !/^p/.test(s) && date.get(s)).map(([s]) => date.get(s)!).sort().pop() ?? "9999";
-  const promo = [...count.keys()].filter((s) => /^p[a-z]$/.test(s)).sort().pop();
-  return new Set([...count.keys()].filter((s) => (date.get(s) ?? "0") >= from || s === promo));
+  return new Set([...count.keys()].filter((s) => !/^p[a-z]$/.test(s) && (date.get(s) ?? "0") >= from));
 }

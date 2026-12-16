@@ -338,15 +338,15 @@ export function createEngine(data: AppData, opts: EngineOptions = {}) {
   };
   const usage = data.meta?.usage ?? {};
   // 最新のカード: いちばん新しいパック（プロモ・スペシャルパックのような小さいものは除く）と、その発売日以降に出たカード
-  // （スペシャルパック）、いちばん新しいプロモ（プロモC など）（scripts/lib/latest.ts と同じ決め方）。
+  // （スペシャルパック）、いま配っているプロモ（data/promo-events.yaml）（scripts/lib/latest.ts と同じ決め方）。
   // 実装予定のカード（次の新パック）があるあいだは、それだけ
   const latest = (() => {
     const setDate = new Map(data.sets.map((s) => [s.code, s.released]));
     const count = new Map<string, number>();
     for (const c of data.cards) if (!c.upcoming) for (const code of c.sets) count.set(code, (count.get(code) ?? 0) + 1);
     const from = [...count].filter(([code, n]) => n >= 50 && !/^p/.test(code) && setDate.get(code)).map(([code]) => setDate.get(code)!).sort().pop() ?? "9999";
-    const promo = [...count.keys()].filter((s) => /^p[a-z]$/.test(s)).sort().pop();
-    const isNew = (code: string) => (setDate.get(code) || "0") >= from || code === promo;
+    // プロモ（プロモC など）は入れない。いま配っているプロモ（下の events）だけ
+    const isNew = (code: string) => !/^p[a-z]$/.test(code) && (setDate.get(code) || "0") >= from;
     // 前からあるカードが新しいパックに再録されたものは、新しい絵柄（サムネイルがあるもの）で見せる。性能は同じなので
     const prints = new Map<string, string>();
     for (const c of data.cards) {
@@ -366,7 +366,7 @@ export function createEngine(data: AppData, opts: EngineOptions = {}) {
     if (upcoming.length) return { ids: new Set([...upcoming.map((c) => c.id), ...events.keys()]), prints: new Map([...events].filter(([, p]) => p)), main: new Set<string>() };
     for (const [id, p] of events) if (p) prints.set(id, p);
     // いちばん新しいパック（とそれ以降のパック。プロモは除く）のカードを先頭に
-    const main = new Set(data.cards.filter((c) => c.sets.some((code) => isNew(code) && code !== promo)).map((c) => c.id));
+    const main = new Set(data.cards.filter((c) => c.sets.some(isNew)).map((c) => c.id));
     return { ids: new Set([...data.cards.filter((c) => c.sets.some(isNew)).map((c) => c.id), ...events.keys()]), prints, main };
   })();
   const LATEST: Cond = { id: "latest", kind: "latest", label: "最新のカード", en: "Newest cards", weight: 1 };
