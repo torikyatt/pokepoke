@@ -881,6 +881,10 @@ describe("銀海の伝説（実装済み）", () => {
       expect(c.imageJa?.split("?")[0]).toBe(c.prints[0].imageJa?.split("?")[0]);
     }
   });
+  it("パックの日本語名（Game8 に無いスペシャルパック・プロモCも）", () => {
+    const ja = new Map(data.sets.map((s) => [s.code, s.nameJa]));
+    expect([ja.get("c2"), ja.get("sp1"), ja.get("pc")]).toEqual(["銀海の伝説", "はじまりのパートナー", "プロモ-C"]);
+  });
   it("先行公開の日本語（公式の発表画像）を引き継ぐ", () => {
     const lugia = data.cards.find((c) => c.id === "c2-079")!;
     expect(lugia.nameJa).toBe("ルギアex");

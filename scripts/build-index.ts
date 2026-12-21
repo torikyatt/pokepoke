@@ -73,7 +73,10 @@ const upcomingSets = new Map(
 );
 function setJaOf(code: string): string {
   if (upcomingSets.has(code) && !packNames.has(code.charAt(0).toUpperCase() + code.slice(1))) return upcomingSets.get(code)!;
-  const g8code = ({ pa: "PROMO-A", pb: "PROMO-B" } as Record<string, string>)[code] ?? code.charAt(0).toUpperCase() + code.slice(1);
+  // Game8 に無いパック（スペシャルパック）の名前
+  const fixed: Record<string, string> = { sp1: "はじまりのパートナー" };
+  if (fixed[code]) return fixed[code];
+  const g8code = ({ pa: "PROMO-A", pb: "PROMO-B", pc: "PROMO-C" } as Record<string, string>)[code] ?? code.charAt(0).toUpperCase() + code.slice(1);
   const top = [...(packNames.get(g8code) ?? [])].sort((a, b) => b[1] - a[1]).map(([n]) => n);
   if (g8code.startsWith("PROMO") || !top.length) return g8code.replace("PROMO", "プロモ");
   return top.length > 1 && commonPrefix(top[0], top[1]).length >= 3 ? commonPrefix(top[0], top[1]) : top[0];
