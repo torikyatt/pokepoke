@@ -842,8 +842,8 @@ describe("検索ログから（11月）", () => {
   });
 });
 
-describe("銀海の伝説（実装済み・元データにはまだ無い）", () => {
-  it("Serebii のカード一覧から作ったカードが実装済みとして入り、「最新のカード」に出る", () => {
+describe("銀海の伝説（実装済み）", () => {
+  it("実装済みのカードとして入り、「最新のカード」に出る", () => {
     const c2 = data.cards.filter((c) => c.prints.some((p) => p.set === "c2"));
     expect(c2.filter((c) => c.id.startsWith("c2-")).length).toBe(87);
     expect(c2.every((c) => !c.upcoming)).toBe(true);

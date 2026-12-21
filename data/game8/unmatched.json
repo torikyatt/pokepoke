@@ -106,7 +106,7 @@
    "id": "pc-002",
    "nameEn": "Mega Mewtwo Y ex",
    "nameJa": "メガミュウツーYex",
-   "reason": "Game8に該当カードが見つからない"
+   "reason": "Game8に合う行が無い: ワザ「Psychic Blaster」"
   },
   {
    "id": "pc-004",
@@ -202,12 +202,6 @@
    "nameEn": "Chespin",
    "nameJa": "ハリマロン",
    "reason": "Game8に合う行が無い: ワザ「Pin Missile」"
-  },
-  {
-   "id": "sp1-017",
-   "nameEn": "Fennekin",
-   "nameJa": "フォッコ",
-   "reason": "Game8に合う行が無い: ワザ「Scratch」"
   },
   {
    "id": "sp1-019",
@@ -363,6 +357,42 @@
   {
    "g8Id": 2197164,
    "title": "ガバイト(PROMO-B-098/P-B)"
+  },
+  {
+   "g8Id": 2273421,
+   "title": "デオキシス(PROMO-C-003/P-C)"
+  },
+  {
+   "g8Id": 2273424,
+   "title": "コスモッグ(PROMO-C-006/P-C)"
+  },
+  {
+   "g8Id": 2273425,
+   "title": "コスモウム(PROMO-C-007/P-C)"
+  },
+  {
+   "g8Id": 2273426,
+   "title": "ルナアーラ(PROMO-C-008/P-C)"
+  },
+  {
+   "g8Id": 2273427,
+   "title": "ゲノムコンバーターY(PROMO-C-009/P-C)"
+  },
+  {
+   "g8Id": 2343151,
+   "title": "オドシシ(PROMO-C-010/P-C)"
+  },
+  {
+   "g8Id": 2343152,
+   "title": "マホイップ(PROMO-C-011/P-C)"
+  },
+  {
+   "g8Id": 2343153,
+   "title": "デリバード(PROMO-C-012/P-C)"
+  },
+  {
+   "g8Id": 2343171,
+   "title": "メガカイリューex(PROMO-C-013/P-C)"
   }
  ]
 }

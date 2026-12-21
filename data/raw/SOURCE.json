@@ -1,17 +1,17 @@
 {
   "pocketdecks": {
     "repo": "PocketDecks/pokemon-tcg-pocket-cards",
-    "sha": "be754add384bb9857a40369bbc01352e771dd1be",
-    "fetchedAt": "2026-12-16T01:41:05.182Z"
+    "sha": "435bcc1372be98b93210a1fe4c54f2b43617e771",
+    "fetchedAt": "2026-12-21T09:09:53.448Z"
   },
   "flibustier": {
     "repo": "flibustier/pokemon-tcg-pocket-database",
-    "sha": "bd3ee91d204daf94b490b6fb182b2d19ad298fce",
-    "fetchedAt": "2026-12-16T01:41:05.545Z"
+    "sha": "5888424d0d6806c5a070a3e3a6931579e477f027",
+    "fetchedAt": "2026-12-21T09:09:53.851Z"
   },
   "pokeapi": {
     "repo": "PokeAPI/pokeapi",
-    "sha": "8ad646541e6b13fd4a51734ea7444bfd4da224be",
-    "fetchedAt": "2026-12-16T01:41:05.924Z"
+    "sha": "acf7a9d3a061c6865648e8dc6ce970ae664962fc",
+    "fetchedAt": "2026-12-21T09:09:54.133Z"
   }
 }
